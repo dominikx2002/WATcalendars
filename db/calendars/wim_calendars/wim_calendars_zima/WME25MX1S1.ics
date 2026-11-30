@@ -32,6 +32,13 @@ LOCATION:5/ 20
 DESCRIPTION:Rozwój układów napędowych pojazdów 64\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/4\nProwadzący: prof. dr hab. inż. Walentynowicz Jerzy 65
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20261207T070000Z
+DTEND:20261207T083500Z
+SUMMARY:CAD (L)
+LOCATION:9/ 54; 18/ 54
+DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 1/12
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20261228T070000Z
 DTEND:20261228T083500Z
 SUMMARY:I 
@@ -848,7 +855,7 @@ DTSTART:20261013T075000Z
 DTEND:20261013T092500Z
 SUMMARY:CAD (L)
 LOCATION:29/ 54; 30/ 54
-DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 1/12\nProwadzący: dr inż. Grzelak Krzysztof 2
+DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/12\nProwadzący: dr inż. Grzelak Krzysztof 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261020T075000Z
@@ -869,7 +876,7 @@ DTSTART:20261103T085000Z
 DTEND:20261103T102500Z
 SUMMARY:CAD (L)
 LOCATION:29/ 54
-DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/12
+DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3/12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261110T085000Z
@@ -883,14 +890,14 @@ DTSTART:20261117T085000Z
 DTEND:20261117T102500Z
 SUMMARY:CAD (L)
 LOCATION:9/ 54; 18/ 54
-DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3/12
+DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4/12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261124T085000Z
 DTEND:20261124T102500Z
 SUMMARY:CAD (L)
 LOCATION:9/ 54; 18/ 54
-DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4/12
+DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5/12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261201T085000Z
@@ -911,7 +918,7 @@ DTSTART:20261215T085000Z
 DTEND:20261215T102500Z
 SUMMARY:CAD (L)
 LOCATION:9/ 54; 18/ 54
-DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5/12\nProwadzący: dr inż. Grzelak Krzysztof 2
+DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6/12\nProwadzący: dr inż. Grzelak Krzysztof 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261222T085000Z
@@ -1002,7 +1009,7 @@ DTSTART:20261103T104000Z
 DTEND:20261103T121500Z
 SUMMARY:CAD (L)
 LOCATION:29/ 54
-DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6/12
+DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 7/12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261110T104000Z
@@ -1024,13 +1031,6 @@ DTEND:20261124T121500Z
 SUMMARY:Mp (L)
 LOCATION:05/ 54A
 DESCRIPTION:Mechanika płynów 36\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3/18\nProwadzący: dr inż. Rubiec Arkadiusz 37
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261201T104000Z
-DTEND:20261201T121500Z
-SUMMARY:CAD (L)
-LOCATION:9/ 54; 18/ 54
-DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 7/12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261208T104000Z
@@ -1166,13 +1166,6 @@ LOCATION:42/ 54A
 DESCRIPTION:Mt\nRodzaj zajęć: -\nNumer zajęć: 5/24\nProwadzący: prof.dr hab.inż. Rutkowski Jarosław 12
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261201T123000Z
-DTEND:20261201T140500Z
-SUMMARY:CAD (L)
-LOCATION:9/ 54; 18/ 54
-DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 10/12
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261208T123000Z
 DTEND:20261208T140500Z
 SUMMARY:SpO (i)
@@ -1247,7 +1240,7 @@ DTSTART:20261020T140000Z
 DTEND:20261020T153500Z
 SUMMARY:CAD (L)
 LOCATION:29/ 54
-DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 11/12\nProwadzący: dr inż. Grzelak Krzysztof 2
+DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 10/12\nProwadzący: dr inż. Grzelak Krzysztof 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261110T150000Z
@@ -1471,7 +1464,7 @@ DTSTART:20260127T070000Z
 DTEND:20260127T083500Z
 SUMMARY:CAD (L)
 LOCATION:116/ 54; 13/ 54
-DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 12/12
+DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 11/12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260203T070000Z
@@ -2515,6 +2508,13 @@ DTEND:20260527T130500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 68/154
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261210T150000Z
+DTEND:20261210T163500Z
+SUMMARY:CAD (L)
+LOCATION:9/ 54; 18/ 54
+DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 12/12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261217T150000Z

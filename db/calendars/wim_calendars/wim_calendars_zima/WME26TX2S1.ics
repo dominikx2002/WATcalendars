@@ -326,6 +326,13 @@ LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 11/161
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260118T123000Z
+DTEND:20260118T140500Z
+SUMMARY:PZiP (ć)
+LOCATION:1/ 21
+DESCRIPTION:Podstawy zarządzania i przedsiębiorczości 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/8
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260329T113000Z
 DTEND:20260329T130500Z
 SUMMARY:P.św 
@@ -953,7 +960,7 @@ DTSTART:20261027T150000Z
 DTEND:20261027T163500Z
 SUMMARY:PZiP (ć)
 LOCATION:301/ S
-DESCRIPTION:Podstawy zarządzania i przedsiębiorczości 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/8
+DESCRIPTION:Podstawy zarządzania i przedsiębiorczości 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261103T150000Z
@@ -974,14 +981,14 @@ DTSTART:20261117T150000Z
 DTEND:20261117T163500Z
 SUMMARY:PZiP (ć)
 LOCATION:301/ S
-DESCRIPTION:Podstawy zarządzania i przedsiębiorczości 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/8
+DESCRIPTION:Podstawy zarządzania i przedsiębiorczości 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261124T150000Z
 DTEND:20261124T163500Z
 SUMMARY:PZiP (ć)
 LOCATION:301/ S
-DESCRIPTION:Podstawy zarządzania i przedsiębiorczości 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/8
+DESCRIPTION:Podstawy zarządzania i przedsiębiorczości 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261201T150000Z
@@ -1030,14 +1037,14 @@ DTSTART:20260112T150000Z
 DTEND:20260112T163500Z
 SUMMARY:PZiP (ć)
 LOCATION:301/ S
-DESCRIPTION:Podstawy zarządzania i przedsiębiorczości 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/8
+DESCRIPTION:Podstawy zarządzania i przedsiębiorczości 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260119T150000Z
 DTEND:20260119T163500Z
 SUMMARY:PZiP (ć)
 LOCATION:8/ 62
-DESCRIPTION:Podstawy zarządzania i przedsiębiorczości 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/8
+DESCRIPTION:Podstawy zarządzania i przedsiębiorczości 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260330T140000Z
@@ -1437,13 +1444,6 @@ DTEND:20261111T163500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 48/161
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261202T150000Z
-DTEND:20261202T163500Z
-SUMMARY:PZiP (ć)
-LOCATION:55/ 62
-DESCRIPTION:Podstawy zarządzania i przedsiębiorczości 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261216T150000Z
