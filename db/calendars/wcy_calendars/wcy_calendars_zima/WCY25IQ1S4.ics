@@ -541,13 +541,6 @@ LOCATION:228 S
 DESCRIPTION:Wybrane elementy obliczeń kwantowych\nRodzaj zajęć: Laboratorium\nNumer zajęć: 1\nProwadzący: dr inż. Joanna Wiśniewska
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261202T095000
-DTEND;TZID=Europe/Warsaw:20261202T112500
-SUMMARY:Erp (w)
-LOCATION:203 65
-DESCRIPTION:Elementy rachunku prawdopodobieństwa\nRodzaj zajęć: Wykład\nNumer zajęć: 5\nProwadzący: dr Ryszard Kopiecki
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261202T133000
 DTEND;TZID=Europe/Warsaw:20261202T150500
 SUMMARY:Eaa (ć)
@@ -616,6 +609,13 @@ DTEND;TZID=Europe/Warsaw:20261204T150500
 SUMMARY:Wok (L)
 LOCATION:128 47
 DESCRIPTION:Wprowadzenie do optyki klasycznej\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4\nProwadzący: mgr inż. Waldemar Grabiec
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20261207T133000
+DTEND;TZID=Europe/Warsaw:20261207T150500
+SUMMARY:Erp (w)
+LOCATION:314 S
+DESCRIPTION:Elementy rachunku prawdopodobieństwa\nRodzaj zajęć: Wykład\nNumer zajęć: 5\nProwadzący: dr Ryszard Kopiecki
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261208T080000

@@ -505,4 +505,11 @@ SUMMARY:IRz (L)
 LOCATION:227 S
 DESCRIPTION:Technologie Internetu Rzeczy\nRodzaj zajęć: Laboratorium\nNumer zajęć: 9\nProwadzący: dr inż. Tomasz Gutowski
 END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20261204T095000
+DTEND;TZID=Europe/Warsaw:20261204T112500
+SUMMARY:Orr (Zp)
+LOCATION:309 S
+DESCRIPTION:Obliczenia równoległe i rozproszone\nRodzaj zajęć: zal popr\nNumer zajęć: 1\nProwadzący: mgr inż. Patryk Serafin
+END:VEVENT
 END:VCALENDAR
