@@ -46,6 +46,13 @@ LOCATION:
 DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 4/237
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20261221T070000Z
+DTEND:20261221T083500Z
+SUMMARY:App (S)
+LOCATION:15/ 23A
+DESCRIPTION:Aspekty praktyczne projektowania uniwersalnego w obszarze transportu indywidualnego 1\nRodzaj zajęć: Seminarium\nNumer zajęć: 1/4\nProwadzący: dr inż. Ziubiński Mateusz 2
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20261228T070000Z
 DTEND:20261228T083500Z
 SUMMARY:I 
@@ -1555,7 +1562,7 @@ DTSTART:20260120T085000Z
 DTEND:20260120T102500Z
 SUMMARY:App (S)
 LOCATION:5/ 23A
-DESCRIPTION:Aspekty praktyczne projektowania uniwersalnego w obszarze transportu indywidualnego 1\nRodzaj zajęć: Seminarium\nNumer zajęć: 1/4\nProwadzący: dr inż. Ziubiński Mateusz 2
+DESCRIPTION:Aspekty praktyczne projektowania uniwersalnego w obszarze transportu indywidualnego 1\nRodzaj zajęć: Seminarium\nNumer zajęć: 2/4\nProwadzący: dr inż. Ziubiński Mateusz 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260203T085000Z
@@ -1681,7 +1688,7 @@ DTSTART:20260120T104000Z
 DTEND:20260120T121500Z
 SUMMARY:App (S)
 LOCATION:5/ 23A
-DESCRIPTION:Aspekty praktyczne projektowania uniwersalnego w obszarze transportu indywidualnego 1\nRodzaj zajęć: Seminarium\nNumer zajęć: 2/4\nProwadzący: dr inż. Ziubiński Mateusz 2
+DESCRIPTION:Aspekty praktyczne projektowania uniwersalnego w obszarze transportu indywidualnego 1\nRodzaj zajęć: Seminarium\nNumer zajęć: 3/4\nProwadzący: dr inż. Ziubiński Mateusz 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260210T104000Z
@@ -2062,13 +2069,6 @@ LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 61/157
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20260107T085000Z
-DTEND:20260107T102500Z
-SUMMARY:App (S)
-LOCATION:5/ 23A
-DESCRIPTION:Aspekty praktyczne projektowania uniwersalnego w obszarze transportu indywidualnego 1\nRodzaj zajęć: Seminarium\nNumer zajęć: 3/4\nProwadzący: dr inż. Ziubiński Mateusz 2
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20260114T085000Z
 DTEND:20260114T102500Z
 SUMMARY:Pkm 
@@ -2165,13 +2165,6 @@ DTEND:20261231T121500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 64/157
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20260107T104000Z
-DTEND:20260107T121500Z
-SUMMARY:Pkm 
-LOCATION:109/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 26/28\nProwadzący: mgr inż. Malesa Piotr 24
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260204T104000Z
@@ -2298,6 +2291,13 @@ DTEND:20261119T163500Z
 SUMMARY:Kszm1 (L)
 LOCATION:6/ 62
 DESCRIPTION:Komputerowa symulacja zagadnień mechaniki 1 31\nRodzaj zajęć: Laboratorium\nNumer zajęć: 16/16\nProwadzący: dr hab. inż.(prof. ucz.) Krasoń Wiesław 32
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261217T150000Z
+DTEND:20261217T163500Z
+SUMMARY:Pkm 
+LOCATION:09/ 54A
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 26/28\nProwadzący: mgr inż. Malesa Piotr 24
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261224T150000Z
