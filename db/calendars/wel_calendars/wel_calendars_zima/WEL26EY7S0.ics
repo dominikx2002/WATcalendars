@@ -914,13 +914,6 @@ LOCATION:
 DESCRIPTION:Inauguracja R.A. 10\nRodzaj zajęć: -
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261203T104000Z
-DTEND:20261203T121500Z
-SUMMARY:PGI 
-LOCATION:11747
-DESCRIPTION:Podstawy grafiki inżynierskiej 38\nRodzaj zajęć: -\nProwadzący: dr hab. inż. (prof. ucz.) Hutsaylyuk Volodymyr 39
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261210T104000Z
 DTEND:20261210T121500Z
 SUMMARY:WF 
@@ -1000,6 +993,13 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261029T150000Z
 DTEND:20261029T163500Z
+SUMMARY:PGI 
+LOCATION:
+DESCRIPTION:Podstawy grafiki inżynierskiej 38\nRodzaj zajęć: -\nProwadzący: dr hab. inż. (prof. ucz.) Hutsaylyuk Volodymyr 39
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261203T150000Z
+DTEND:20261203T163500Z
 SUMMARY:PGI 
 LOCATION:
 DESCRIPTION:Podstawy grafiki inżynierskiej 38\nRodzaj zajęć: -\nProwadzący: dr hab. inż. (prof. ucz.) Hutsaylyuk Volodymyr 39

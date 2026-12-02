@@ -1103,6 +1103,13 @@ LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 31/161
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260112T150000Z
+DTEND:20260112T163500Z
+SUMMARY:Wdi. (w)
+LOCATION:51/ 62
+DESCRIPTION:Wprowadzenie do informatyki. 38\nRodzaj zajęć: Wykład\nNumer zajęć: 1/8\nProwadzący: dr inż. Konarzewski Marcin 39
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260126T150000Z
 DTEND:20260126T163500Z
 SUMMARY:PZiP (w)
@@ -1177,7 +1184,7 @@ DTSTART:20261007T060000Z
 DTEND:20261007T073500Z
 SUMMARY:Wdi. (w)
 LOCATION:51/ 62
-DESCRIPTION:Wprowadzenie do informatyki. 38\nRodzaj zajęć: Wykład\nNumer zajęć: 1/8\nProwadzący: dr inż. Konarzewski Marcin 39
+DESCRIPTION:Wprowadzenie do informatyki. 38\nRodzaj zajęć: Wykład\nNumer zajęć: 2/8\nProwadzący: dr inż. Konarzewski Marcin 39
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261021T060000Z
@@ -1191,14 +1198,14 @@ DTSTART:20261028T070000Z
 DTEND:20261028T083500Z
 SUMMARY:Wdi. (w)
 LOCATION:51/ 62
-DESCRIPTION:Wprowadzenie do informatyki. 38\nRodzaj zajęć: Wykład\nNumer zajęć: 2/8\nProwadzący: dr inż. Konarzewski Marcin 39
+DESCRIPTION:Wprowadzenie do informatyki. 38\nRodzaj zajęć: Wykład\nNumer zajęć: 3/8\nProwadzący: dr inż. Konarzewski Marcin 39
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261104T070000Z
 DTEND:20261104T083500Z
 SUMMARY:Wdi. (w)
 LOCATION:51/ 62
-DESCRIPTION:Wprowadzenie do informatyki. 38\nRodzaj zajęć: Wykład\nNumer zajęć: 3/8\nProwadzący: dr inż. Konarzewski Marcin 39
+DESCRIPTION:Wprowadzenie do informatyki. 38\nRodzaj zajęć: Wykład\nNumer zajęć: 4/8\nProwadzący: dr inż. Konarzewski Marcin 39
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261111T070000Z
@@ -1212,18 +1219,11 @@ DTSTART:20261118T070000Z
 DTEND:20261118T083500Z
 SUMMARY:Wdi. (w)
 LOCATION:51/ 62
-DESCRIPTION:Wprowadzenie do informatyki. 38\nRodzaj zajęć: Wykład\nNumer zajęć: 4/8\nProwadzący: dr inż. Konarzewski Marcin 39
+DESCRIPTION:Wprowadzenie do informatyki. 38\nRodzaj zajęć: Wykład\nNumer zajęć: 5/8\nProwadzący: dr inż. Konarzewski Marcin 39
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261125T070000Z
 DTEND:20261125T083500Z
-SUMMARY:Wdi. (w)
-LOCATION:51/ 62
-DESCRIPTION:Wprowadzenie do informatyki. 38\nRodzaj zajęć: Wykład\nNumer zajęć: 5/8\nProwadzący: dr inż. Konarzewski Marcin 39
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261202T070000Z
-DTEND:20261202T083500Z
 SUMMARY:Wdi. (w)
 LOCATION:51/ 62
 DESCRIPTION:Wprowadzenie do informatyki. 38\nRodzaj zajęć: Wykład\nNumer zajęć: 6/8\nProwadzący: dr inż. Konarzewski Marcin 39

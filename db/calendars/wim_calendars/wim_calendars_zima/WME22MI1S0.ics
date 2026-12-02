@@ -109,6 +109,20 @@ LOCATION:14/ 54A
 DESCRIPTION:Modelowanie maszyn 15\nRodzaj zajęć: Laboratorium\nNumer zajęć: 1/22\nProwadzący: dr inż. Rubiec Arkadiusz 16
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260118T070000Z
+DTEND:20260118T083500Z
+SUMMARY:Owp (ć)
+LOCATION:37/ 54A
+DESCRIPTION:Organizacja wojskowych prac inżynieryjnych 23\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/8
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260125T070000Z
+DTEND:20260125T083500Z
+SUMMARY:Owp (ć)
+LOCATION:37/ 54A
+DESCRIPTION:Organizacja wojskowych prac inżynieryjnych 23\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/8
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260329T060000Z
 DTEND:20260329T073500Z
 SUMMARY:P.św 
@@ -512,7 +526,7 @@ DTSTART:20261214T123000Z
 DTEND:20261214T140500Z
 SUMMARY:Owp (ć)
 LOCATION:42/ 54A
-DESCRIPTION:Organizacja wojskowych prac inżynieryjnych 23\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/8
+DESCRIPTION:Organizacja wojskowych prac inżynieryjnych 23\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261221T123000Z
@@ -884,13 +898,6 @@ DTEND:20261201T083500Z
 SUMMARY:Mm. (L)
 LOCATION:14/ 54A
 DESCRIPTION:Modelowanie maszyn 15\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4/22\nProwadzący: dr inż. Rubiec Arkadiusz 16
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261208T070000Z
-DTEND:20261208T083500Z
-SUMMARY:Owp (ć)
-LOCATION:109/ 54
-DESCRIPTION:Organizacja wojskowych prac inżynieryjnych 23\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261215T070000Z
@@ -2135,7 +2142,7 @@ BEGIN:VEVENT
 DTSTART:20261216T104000Z
 DTEND:20261216T121500Z
 SUMMARY:Pm. (L)
-LOCATION:29/ 54; 30/ 54
+LOCATION:29/ 54
 DESCRIPTION:Projektowanie maszyn 30\nRodzaj zajęć: Laboratorium\nNumer zajęć: 9/12
 END:VEVENT
 BEGIN:VEVENT
@@ -2542,14 +2549,14 @@ DTSTART:20261028T150000Z
 DTEND:20261028T163500Z
 SUMMARY:Owp (ć)
 LOCATION:42/ 54A
-DESCRIPTION:Organizacja wojskowych prac inżynieryjnych 23\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/8
+DESCRIPTION:Organizacja wojskowych prac inżynieryjnych 23\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261104T150000Z
 DTEND:20261104T163500Z
 SUMMARY:Owp (ć)
 LOCATION:42/ 54A
-DESCRIPTION:Organizacja wojskowych prac inżynieryjnych 23\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/8
+DESCRIPTION:Organizacja wojskowych prac inżynieryjnych 23\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261111T150000Z
@@ -2563,21 +2570,21 @@ DTSTART:20261125T150000Z
 DTEND:20261125T163500Z
 SUMMARY:Owp (ć)
 LOCATION:42/ 54A
-DESCRIPTION:Organizacja wojskowych prac inżynieryjnych 23\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/8
+DESCRIPTION:Organizacja wojskowych prac inżynieryjnych 23\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261202T150000Z
 DTEND:20261202T163500Z
 SUMMARY:Owp (ć)
 LOCATION:42/ 54A
-DESCRIPTION:Organizacja wojskowych prac inżynieryjnych 23\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6/8
+DESCRIPTION:Organizacja wojskowych prac inżynieryjnych 23\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 7/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261216T150000Z
 DTEND:20261216T163500Z
 SUMMARY:Owp (ć)
 LOCATION:42/ 54A
-DESCRIPTION:Organizacja wojskowych prac inżynieryjnych 23\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 7/8
+DESCRIPTION:Organizacja wojskowych prac inżynieryjnych 23\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 8/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261223T150000Z
@@ -3112,18 +3119,11 @@ LOCATION:
 DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 80/99
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261203T070000Z
-DTEND:20261203T083500Z
-SUMMARY:Owp (ć)
-LOCATION:42/ 54A
-DESCRIPTION:Organizacja wojskowych prac inżynieryjnych 23\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 8/8
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261210T070000Z
 DTEND:20261210T083500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 65\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/17\nProwadzący: mjr mgr Nawalicki Piotr 38
+DESCRIPTION:Zabezpieczenie medyczne 65\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/17\nProwadzący: dr inż. Typiak Rafał 4
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261217T070000Z
@@ -3277,7 +3277,7 @@ DTSTART:20261210T085000Z
 DTEND:20261210T102500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 65\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 7/17\nProwadzący: mjr mgr Nawalicki Piotr 38
+DESCRIPTION:Zabezpieczenie medyczne 65\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 7/17\nProwadzący: dr inż. Typiak Rafał 4
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261217T085000Z
@@ -3424,7 +3424,7 @@ DTSTART:20261210T104000Z
 DTEND:20261210T121500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 65\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 10/17\nProwadzący: mjr mgr Nawalicki Piotr 38
+DESCRIPTION:Zabezpieczenie medyczne 65\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 10/17\nProwadzący: dr inż. Typiak Rafał 4
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261224T104000Z
@@ -3564,7 +3564,7 @@ DTSTART:20261210T123000Z
 DTEND:20261210T140500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 65\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 13/17\nProwadzący: mjr mgr Nawalicki Piotr 38
+DESCRIPTION:Zabezpieczenie medyczne 65\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 13/17\nProwadzący: dr inż. Typiak Rafał 4
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261217T123000Z
@@ -3704,7 +3704,7 @@ DTSTART:20261210T150000Z
 DTEND:20261210T163500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 65\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 15/17\nProwadzący: mjr mgr Nawalicki Piotr 38
+DESCRIPTION:Zabezpieczenie medyczne 65\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 15/17\nProwadzący: dr inż. Typiak Rafał 4
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261217T150000Z

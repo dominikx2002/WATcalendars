@@ -1670,6 +1670,13 @@ LOCATION:120/ 54
 DESCRIPTION:Technologia obróbki ubytkowej 1 81\nRodzaj zajęć: Wykład\nNumer zajęć: 6/10\nProwadzący: dr inż. Łuszczek Jakub 82
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260120T123000Z
+DTEND:20260120T140500Z
+SUMMARY:Opcc (w)
+LOCATION:10/ 54A
+DESCRIPTION:Obróbka plastyczna, cieplna i cieplnochemiczna 30\nRodzaj zajęć: Wykład\nNumer zajęć: 5/7\nProwadzący: dr hab. inż. (prof. ucz.) Wachowski Marcin 31
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260203T123000Z
 DTEND:20260203T140500Z
 SUMMARY:App (Zp.S)
@@ -1933,13 +1940,6 @@ DTSTART:20261119T085000Z
 DTEND:20261119T102500Z
 SUMMARY:Opcc (w)
 LOCATION:2/ 68
-DESCRIPTION:Obróbka plastyczna, cieplna i cieplnochemiczna 30\nRodzaj zajęć: Wykład\nNumer zajęć: 5/7\nProwadzący: dr hab. inż. (prof. ucz.) Wachowski Marcin 31
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261203T085000Z
-DTEND:20261203T102500Z
-SUMMARY:Opcc (w)
-LOCATION:3/ 54
 DESCRIPTION:Obróbka plastyczna, cieplna i cieplnochemiczna 30\nRodzaj zajęć: Wykład\nNumer zajęć: 6/7\nProwadzący: dr hab. inż. (prof. ucz.) Wachowski Marcin 31
 END:VEVENT
 BEGIN:VEVENT

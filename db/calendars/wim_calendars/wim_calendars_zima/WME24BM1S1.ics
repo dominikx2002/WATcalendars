@@ -181,23 +181,23 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261207T085000Z
 DTEND:20261207T102500Z
-SUMMARY:Mt 
-LOCATION:52/ 62
-DESCRIPTION:Mt\nRodzaj zajęć: -\nNumer zajęć: 2/13\nProwadzący: dr inż. Stankiewicz Michał 2
+SUMMARY:TMiM (ć)
+LOCATION:14/ 54A
+DESCRIPTION:Teoria maszyn i mechanizmów 75\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/16\nProwadzący: dr inż. Krogul Piotr 76
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261214T085000Z
 DTEND:20261214T102500Z
 SUMMARY:Mt 
 LOCATION:52/ 62
-DESCRIPTION:Mt\nRodzaj zajęć: -\nNumer zajęć: 3/13\nProwadzący: dr inż. Stankiewicz Michał 2
+DESCRIPTION:Mt\nRodzaj zajęć: -\nNumer zajęć: 2/13\nProwadzący: dr inż. Stankiewicz Michał 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261221T085000Z
 DTEND:20261221T102500Z
 SUMMARY:Mt 
 LOCATION:120/ 54
-DESCRIPTION:Mt\nRodzaj zajęć: -\nNumer zajęć: 4/13\nProwadzący: dr inż. Stankiewicz Michał 2
+DESCRIPTION:Mt\nRodzaj zajęć: -\nNumer zajęć: 3/13\nProwadzący: dr inż. Stankiewicz Michał 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261228T085000Z
@@ -281,7 +281,7 @@ DTSTART:20261026T104000Z
 DTEND:20261026T121500Z
 SUMMARY:Mt 
 LOCATION:55/ 62
-DESCRIPTION:Mt\nRodzaj zajęć: -\nNumer zajęć: 5/13\nProwadzący: dr inż. Stankiewicz Michał 2
+DESCRIPTION:Mt\nRodzaj zajęć: -\nNumer zajęć: 4/13\nProwadzący: dr inż. Stankiewicz Michał 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261102T104000Z
@@ -317,6 +317,13 @@ DTEND:20261130T121500Z
 SUMMARY:App (L)
 LOCATION:
 DESCRIPTION:Aspekty praktyczne projektowania uniwersalnego w obszarze transportu indywidualnego 8\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/14
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261207T104000Z
+DTEND:20261207T121500Z
+SUMMARY:Mt 
+LOCATION:51/ 62
+DESCRIPTION:Mt\nRodzaj zajęć: -\nNumer zajęć: 5/13\nProwadzący: dr inż. Stankiewicz Michał 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261214T104000Z
@@ -548,13 +555,6 @@ DTEND:20261130T163500Z
 SUMMARY:REZ 
 LOCATION:
 DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 4/223
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261207T150000Z
-DTEND:20261207T163500Z
-SUMMARY:TMiM (ć)
-LOCATION:14/ 54A
-DESCRIPTION:Teoria maszyn i mechanizmów 75\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/16\nProwadzący: dr inż. Krogul Piotr 76
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261214T150000Z

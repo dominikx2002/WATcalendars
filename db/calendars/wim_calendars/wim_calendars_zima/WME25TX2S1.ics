@@ -977,6 +977,13 @@ LOCATION:116/ 54
 DESCRIPTION:Zarządzanie zasobami ludzkimi. 81\nRodzaj zajęć: Wykład\nNumer zajęć: 10/10\nProwadzący: dr Stroińska Ewa 82
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20261208T104000Z
+DTEND:20261208T121500Z
+SUMMARY:PBO (ć)
+LOCATION:
+DESCRIPTION:Podstawy badań operacyjnych 64\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/6
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20261222T104000Z
 DTEND:20261222T121500Z
 SUMMARY:PLm (ć)
@@ -1324,7 +1331,7 @@ DTSTART:20261223T070000Z
 DTEND:20261223T083500Z
 SUMMARY:PBO (ć)
 LOCATION:
-DESCRIPTION:Podstawy badań operacyjnych 64\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/6
+DESCRIPTION:Podstawy badań operacyjnych 64\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261230T070000Z
@@ -1345,7 +1352,7 @@ DTSTART:20260113T070000Z
 DTEND:20260113T083500Z
 SUMMARY:PBO (ć)
 LOCATION:
-DESCRIPTION:Podstawy badań operacyjnych 64\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/6
+DESCRIPTION:Podstawy badań operacyjnych 64\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260120T070000Z
@@ -1359,7 +1366,7 @@ DTSTART:20260127T070000Z
 DTEND:20260127T083500Z
 SUMMARY:PBO (ć)
 LOCATION:
-DESCRIPTION:Podstawy badań operacyjnych 64\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/6
+DESCRIPTION:Podstawy badań operacyjnych 64\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260203T070000Z
@@ -1443,7 +1450,7 @@ DTSTART:20261202T085000Z
 DTEND:20261202T102500Z
 SUMMARY:PBO (ć)
 LOCATION:
-DESCRIPTION:Podstawy badań operacyjnych 64\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/6
+DESCRIPTION:Podstawy badań operacyjnych 64\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261209T085000Z
@@ -1584,13 +1591,6 @@ DTEND:20261209T121500Z
 SUMMARY:Mwg. (ć)
 LOCATION:5/ 20
 DESCRIPTION:Metrologia wielkości geometrycznych 53\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/2\nProwadzący: dr inż. Cypko Edward 54
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261216T104000Z
-DTEND:20261216T121500Z
-SUMMARY:PBO (ć)
-LOCATION:
-DESCRIPTION:Podstawy badań operacyjnych 64\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261223T104000Z
