@@ -541,13 +541,6 @@ LOCATION:228 S
 DESCRIPTION:Wybrane elementy obliczeń kwantowych\nRodzaj zajęć: Laboratorium\nNumer zajęć: 1\nProwadzący: dr inż. Joanna Wiśniewska
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261202T133000
-DTEND;TZID=Europe/Warsaw:20261202T150500
-SUMMARY:Eaa (ć)
-LOCATION:085 S
-DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2\nProwadzący: dr Mariusz Jurkiewicz
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261202T160000
 DTEND;TZID=Europe/Warsaw:20261202T173500
 SUMMARY:Wekk (P)
@@ -560,13 +553,6 @@ DTEND;TZID=Europe/Warsaw:20261202T192500
 SUMMARY:Wekk (P)
 LOCATION:218 65
 DESCRIPTION:Wybrane elementy kryptologii klasycznej i kryptoanalizy kwantowe\nRodzaj zajęć: Projekt\nNumer zajęć: 2\nProwadzący: mgr inż. Krzysztof Kanciak
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261203T080000
-DTEND;TZID=Europe/Warsaw:20261203T093500
-SUMMARY:Eaa (w)
-LOCATION:078 S
-DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Wykład\nNumer zajęć: 3\nProwadzący: dr Mariusz Jurkiewicz
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261203T095000
@@ -639,11 +625,18 @@ LOCATION:228 S
 DESCRIPTION:Wybrane elementy obliczeń kwantowych\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2\nProwadzący: dr inż. Joanna Wiśniewska
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20261208T160000
+DTEND;TZID=Europe/Warsaw:20261208T173500
+SUMMARY:Eaa (ć)
+LOCATION:201 65
+DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2\nProwadzący: dr Łukasz Matysiak
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261209T133000
 DTEND;TZID=Europe/Warsaw:20261209T150500
 SUMMARY:Eaa (ć)
 LOCATION:085 S
-DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3\nProwadzący: dr Mariusz Jurkiewicz
+DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3\nProwadzący: dr Łukasz Matysiak
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261209T160000
@@ -671,7 +664,7 @@ DTSTART;TZID=Europe/Warsaw:20261210T080000
 DTEND;TZID=Europe/Warsaw:20261210T093500
 SUMMARY:Eaa (w)
 LOCATION:078 S
-DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Wykład\nNumer zajęć: 4\nProwadzący: dr Mariusz Jurkiewicz
+DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Wykład\nNumer zajęć: 3\nProwadzący: dr Łukasz Matysiak
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261210T095000
@@ -730,13 +723,6 @@ LOCATION:205 65
 DESCRIPTION:Elementy rachunku prawdopodobieństwa\nRodzaj zajęć: Wykład\nNumer zajęć: 6\nProwadzący: dr Ryszard Kopiecki
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261216T133000
-DTEND;TZID=Europe/Warsaw:20261216T150500
-SUMMARY:Eaa (ć)
-LOCATION:085 S
-DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4\nProwadzący: dr Mariusz Jurkiewicz
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261216T160000
 DTEND;TZID=Europe/Warsaw:20261216T173500
 SUMMARY:Ekk (ć)
@@ -756,13 +742,6 @@ DTEND;TZID=Europe/Warsaw:20261216T211500
 SUMMARY:Wekk (w)
 LOCATION:218 65
 DESCRIPTION:Wybrane elementy kryptologii klasycznej i kryptoanalizy kwantowe\nRodzaj zajęć: Wykład\nNumer zajęć: 6\nProwadzący: mgr inż. Krzysztof Kanciak
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261217T080000
-DTEND;TZID=Europe/Warsaw:20261217T093500
-SUMMARY:Eaa (w)
-LOCATION:078 S
-DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Wykład\nNumer zajęć: 5\nProwadzący: dr Mariusz Jurkiewicz
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261217T095000
@@ -842,18 +821,25 @@ LOCATION:309 S
 DESCRIPTION:Wprowadzenie do telekomunikacj optycznej\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3\nProwadzący: prof. Sławomir Sujecki
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20261223T080000
+DTEND;TZID=Europe/Warsaw:20261223T093500
+SUMMARY:Eaa (ć)
+LOCATION:085 S
+DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4\nProwadzący: dr Łukasz Matysiak
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20261223T095000
+DTEND;TZID=Europe/Warsaw:20261223T112500
+SUMMARY:Eaa (ć)
+LOCATION:309 S
+DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5\nProwadzący: dr Łukasz Matysiak
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261223T114000
 DTEND;TZID=Europe/Warsaw:20261223T131500
 SUMMARY:Erp (w)
 LOCATION:218 65
 DESCRIPTION:Elementy rachunku prawdopodobieństwa\nRodzaj zajęć: Wykład\nNumer zajęć: 7\nProwadzący: dr Ryszard Kopiecki
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261223T133000
-DTEND;TZID=Europe/Warsaw:20261223T150500
-SUMMARY:Eaa (ć)
-LOCATION:085 S
-DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5\nProwadzący: dr Mariusz Jurkiewicz
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261223T160000
@@ -881,7 +867,7 @@ DTSTART;TZID=Europe/Warsaw:20270107T080000
 DTEND;TZID=Europe/Warsaw:20270107T093500
 SUMMARY:Eaa (w)
 LOCATION:078 S
-DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Wykład\nNumer zajęć: 6\nProwadzący: dr Mariusz Jurkiewicz
+DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Wykład\nNumer zajęć: 4\nProwadzący: dr Łukasz Matysiak
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270107T095000
@@ -954,11 +940,18 @@ LOCATION:228 S
 DESCRIPTION:Wybrane elementy obliczeń kwantowych\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5\nProwadzący: dr inż. Joanna Wiśniewska
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20270113T133000
-DTEND;TZID=Europe/Warsaw:20270113T150500
+DTSTART;TZID=Europe/Warsaw:20270112T160000
+DTEND;TZID=Europe/Warsaw:20270112T173500
+SUMMARY:Eaa (w)
+LOCATION:308 S
+DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Wykład\nNumer zajęć: 5\nProwadzący: dr Łukasz Matysiak
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270112T175000
+DTEND;TZID=Europe/Warsaw:20270112T192500
 SUMMARY:Eaa (ć)
-LOCATION:085 S
-DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6\nProwadzący: dr Mariusz Jurkiewicz
+LOCATION:308 S
+DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6\nProwadzący: dr Łukasz Matysiak
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270113T160000
@@ -985,8 +978,8 @@ BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270114T080000
 DTEND;TZID=Europe/Warsaw:20270114T093500
 SUMMARY:Eaa (w)
-LOCATION:078 S
-DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Wykład\nNumer zajęć: 7\nProwadzący: dr Mariusz Jurkiewicz
+LOCATION:308 S
+DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Wykład\nNumer zajęć: 6\nProwadzący: dr Łukasz Matysiak
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270114T095000
@@ -1090,8 +1083,8 @@ BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270121T080000
 DTEND;TZID=Europe/Warsaw:20270121T093500
 SUMMARY:Eaa (ć)
-LOCATION:085 S
-DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 7\nProwadzący: dr Mariusz Jurkiewicz
+LOCATION:317 S
+DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 7\nProwadzący: dr Łukasz Matysiak
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270121T095000
@@ -1129,6 +1122,20 @@ LOCATION:228 S
 DESCRIPTION:Algorytmy kwantowe\nRodzaj zajęć: Projekt\nNumer zajęć: 8\nProwadzący: dr inż. Joanna Wiśniewska
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270127T080000
+DTEND;TZID=Europe/Warsaw:20270127T093500
+SUMMARY:Eaa (w)
+LOCATION:307 S
+DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Wykład\nNumer zajęć: 7\nProwadzący: dr Łukasz Matysiak
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270127T095000
+DTEND;TZID=Europe/Warsaw:20270127T112500
+SUMMARY:Eaa (ć)
+LOCATION:307 S
+DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 8\nProwadzący: dr Łukasz Matysiak
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270127T133000
 DTEND;TZID=Europe/Warsaw:20270127T150500
 SUMMARY:Erp (ć)
@@ -1155,13 +1162,6 @@ DTEND;TZID=Europe/Warsaw:20270127T211500
 SUMMARY:Wekk (P)
 LOCATION:218 65
 DESCRIPTION:Wybrane elementy kryptologii klasycznej i kryptoanalizy kwantowe\nRodzaj zajęć: Projekt\nNumer zajęć: 4\nProwadzący: mgr inż. Krzysztof Kanciak
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20270128T080000
-DTEND;TZID=Europe/Warsaw:20270128T093500
-SUMMARY:Eaa (ć)
-LOCATION:085 S
-DESCRIPTION:Elementy algebry abstrakcyjnej\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 8\nProwadzący: dr Mariusz Jurkiewicz
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270128T095000
