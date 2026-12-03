@@ -1465,6 +1465,20 @@ LOCATION:227 S
 DESCRIPTION:Metody uczenia maszynowego\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6\nProwadzący: dr Jarosław Olejniczak
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20261216T175000
+DTEND;TZID=Europe/Warsaw:20261216T192500
+SUMMARY:Insz (Zal)
+LOCATION:228 S
+DESCRIPTION:Informatyczne systemy zarządzania\nRodzaj zajęć: Zaliczenie\nNumer zajęć: 1\nProwadzący: dr inż. Tomasz Protasowicki
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20261216T194000
+DTEND;TZID=Europe/Warsaw:20261216T211500
+SUMMARY:Insz (Zal)
+LOCATION:228 S
+DESCRIPTION:Informatyczne systemy zarządzania\nRodzaj zajęć: Zaliczenie\nNumer zajęć: 2\nProwadzący: dr inż. Tomasz Protasowicki
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261217T080000
 DTEND;TZID=Europe/Warsaw:20261217T093500
 SUMMARY:wzbnim (ć)
