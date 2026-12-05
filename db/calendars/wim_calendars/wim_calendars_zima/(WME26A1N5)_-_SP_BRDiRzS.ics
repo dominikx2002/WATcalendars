@@ -739,13 +739,6 @@ LOCATION:15/ 23A
 DESCRIPTION:Opis wypadku drogowego 46\nRodzaj zajęć: Wykład\nNumer zajęć: 6/7\nProwadzący: dr inż. Pankiewicz Bolesław 47
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261025T104000Z
-DTEND:20261025T121500Z
-SUMMARY:Mr. (ć)
-LOCATION:15/ 23A
-DESCRIPTION:Mechanika ruchu samochodów w krytycznych sytuacjach I 27\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/3
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261122T104000Z
 DTEND:20261122T121500Z
 SUMMARY:BiIS (w)
@@ -933,5 +926,12 @@ DTEND:20260613T153500Z
 SUMMARY:S.D. (S)
 LOCATION:2/ 23A; 3/ 23A; 6/ 23A
 DESCRIPTION:Seminarium Dyplomowe. 55\nRodzaj zajęć: Seminarium\nNumer zajęć: 5/5
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261122T165000Z
+DTEND:20261122T182500Z
+SUMMARY:Mr. (ć)
+LOCATION:15/ 23A
+DESCRIPTION:Mechanika ruchu samochodów w krytycznych sytuacjach I 27\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/3
 END:VEVENT
 END:VCALENDAR

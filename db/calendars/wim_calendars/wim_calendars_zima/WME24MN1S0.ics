@@ -8,28 +8,28 @@ DTSTART:20260928T060000Z
 DTEND:20260928T073500Z
 SUMMARY:Tw2 (Zp.)
 LOCATION:116/ 54
-DESCRIPTION:Techniki wytwarzania 2 96\nRodzaj zajęć: (Zp.)\nNumer zajęć: 1/1\nProwadzący: dr inż. Grzelak Krzysztof 97
+DESCRIPTION:Techniki wytwarzania 2 99\nRodzaj zajęć: (Zp.)\nNumer zajęć: 1/1\nProwadzący: dr inż. Grzelak Krzysztof 100
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261005T060000Z
 DTEND:20261005T073500Z
 SUMMARY:SzS (w)
 LOCATION:
-DESCRIPTION:Szkolenie strzeleckie 91\nRodzaj zajęć: Wykład\nNumer zajęć: 1/1
+DESCRIPTION:Szkolenie strzeleckie 94\nRodzaj zajęć: Wykład\nNumer zajęć: 1/1
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261012T060000Z
 DTEND:20261012T073500Z
 SUMMARY:Ptpr (w)
 LOCATION:5/ 19
-DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 76\nRodzaj zajęć: Wykład\nNumer zajęć: 1/12\nProwadzący: dr inż. Kałdoński Tomasz 77
+DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 79\nRodzaj zajęć: Wykład\nNumer zajęć: 1/12\nProwadzący: dr inż. Kałdoński Tomasz 80
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261026T070000Z
 DTEND:20261026T083500Z
 SUMMARY:SzS (ć)
 LOCATION:
-DESCRIPTION:Szkolenie strzeleckie 91\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/16
+DESCRIPTION:Szkolenie strzeleckie 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261109T070000Z
@@ -43,14 +43,14 @@ DTSTART:20261116T070000Z
 DTEND:20261116T083500Z
 SUMMARY:Ptpr (w)
 LOCATION:1/ 19
-DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 76\nRodzaj zajęć: Wykład\nNumer zajęć: 2/12\nProwadzący: dr inż. Kałdoński Tomasz 77
+DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 79\nRodzaj zajęć: Wykład\nNumer zajęć: 2/12\nProwadzący: dr inż. Kałdoński Tomasz 80
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261123T070000Z
 DTEND:20261123T083500Z
 SUMMARY:Ptpr (w)
 LOCATION:1/ 19
-DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 76\nRodzaj zajęć: Wykład\nNumer zajęć: 3/12\nProwadzący: dr inż. Kałdoński Tomasz 77
+DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 79\nRodzaj zajęć: Wykład\nNumer zajęć: 3/12\nProwadzący: dr inż. Kałdoński Tomasz 80
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261207T070000Z
@@ -71,14 +71,14 @@ DTSTART:20261221T070000Z
 DTEND:20261221T083500Z
 SUMMARY:Oś (w)
 LOCATION:
-DESCRIPTION:Ochrona środowiska 38\nRodzaj zajęć: Wykład\nNumer zajęć: 1/3\nProwadzący: por. mgr inż. Mikulski Erik 39
+DESCRIPTION:Ochrona środowiska 41\nRodzaj zajęć: Wykład\nNumer zajęć: 1/3\nProwadzący: por. mgr inż. Mikulski Erik 42
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260125T070000Z
 DTEND:20260125T083500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 111\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/9
+DESCRIPTION:Zabezpieczenie medyczne 114\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260201T070000Z
@@ -123,6 +123,13 @@ LOCATION:
 DESCRIPTION:P.św\nRodzaj zajęć: -\nNumer zajęć: 1/35
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260419T060000Z
+DTEND:20260419T073500Z
+SUMMARY:WF (ć)
+LOCATION:
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/57
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260503T060000Z
 DTEND:20260503T073500Z
 SUMMARY:I 
@@ -141,21 +148,21 @@ DTSTART:20261005T075000Z
 DTEND:20261005T092500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 1/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 1/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261019T075000Z
 DTEND:20261019T092500Z
 SUMMARY:ZaMe (w)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 111\nRodzaj zajęć: Wykład\nNumer zajęć: 1/2
+DESCRIPTION:Zabezpieczenie medyczne 114\nRodzaj zajęć: Wykład\nNumer zajęć: 1/2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261026T085000Z
 DTEND:20261026T102500Z
 SUMMARY:SzS (ć)
 LOCATION:
-DESCRIPTION:Szkolenie strzeleckie 91\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/16
+DESCRIPTION:Szkolenie strzeleckie 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261102T085000Z
@@ -176,14 +183,14 @@ DTSTART:20261116T085000Z
 DTEND:20261116T102500Z
 SUMMARY:Ptr (L)
 LOCATION:4c/ 19; 3d/ 19
-DESCRIPTION:Podstawy tribologii 80\nRodzaj zajęć: Laboratorium\nNumer zajęć: 1/6
+DESCRIPTION:Podstawy tribologii 83\nRodzaj zajęć: Laboratorium\nNumer zajęć: 1/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261123T085000Z
 DTEND:20261123T102500Z
 SUMMARY:Ptpr (w)
 LOCATION:1/ 19
-DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 76\nRodzaj zajęć: Wykład\nNumer zajęć: 4/12\nProwadzący: dr inż. Kałdoński Tomasz 77
+DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 79\nRodzaj zajęć: Wykład\nNumer zajęć: 4/12\nProwadzący: dr inż. Kałdoński Tomasz 80
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261130T085000Z
@@ -204,14 +211,14 @@ DTSTART:20261214T085000Z
 DTEND:20261214T102500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 2/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 2/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260111T085000Z
 DTEND:20260111T102500Z
 SUMMARY:Oś (ć)
 LOCATION:
-DESCRIPTION:Ochrona środowiska 38\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/1\nProwadzący: por. mgr inż. Mikulski Erik 39
+DESCRIPTION:Ochrona środowiska 41\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/1\nProwadzący: por. mgr inż. Mikulski Erik 42
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260118T085000Z
@@ -225,7 +232,7 @@ DTSTART:20260125T085000Z
 DTEND:20260125T102500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 111\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/9
+DESCRIPTION:Zabezpieczenie medyczne 114\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260201T085000Z
@@ -267,21 +274,21 @@ DTSTART:20260308T085000Z
 DTEND:20260308T102500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260315T085000Z
 DTEND:20260315T102500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260322T085000Z
 DTEND:20260322T102500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260329T075000Z
@@ -295,28 +302,28 @@ DTSTART:20260405T075000Z
 DTEND:20260405T092500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260412T075000Z
 DTEND:20260412T092500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260419T075000Z
 DTEND:20260419T092500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 7/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260426T075000Z
 DTEND:20260426T092500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 7/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 8/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260503T075000Z
@@ -330,42 +337,42 @@ DTSTART:20260510T075000Z
 DTEND:20260510T092500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 8/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 9/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260517T075000Z
 DTEND:20260517T092500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 9/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 10/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260524T075000Z
 DTEND:20260524T092500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 10/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 11/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260531T075000Z
 DTEND:20260531T092500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 11/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 12/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260607T075000Z
 DTEND:20260607T092500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 12/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 13/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260614T075000Z
 DTEND:20260614T092500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 13/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 14/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260928T094000Z
@@ -379,14 +386,14 @@ DTSTART:20261005T094000Z
 DTEND:20261005T111500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 14/55\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 15/57\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261012T094000Z
 DTEND:20261012T111500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 15/55\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 16/57\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261019T094000Z
@@ -400,98 +407,98 @@ DTSTART:20261026T104000Z
 DTEND:20261026T121500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 16/55\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 17/57\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261102T104000Z
 DTEND:20261102T121500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 17/55\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 18/57\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261109T104000Z
 DTEND:20261109T121500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 18/55\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 19/57\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261116T104000Z
 DTEND:20261116T121500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 19/55\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 20/57\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261123T104000Z
 DTEND:20261123T121500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 20/55\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 21/57\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261130T104000Z
 DTEND:20261130T121500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 21/55\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 22/57\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261207T104000Z
 DTEND:20261207T121500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 22/55\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 23/57\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261214T104000Z
 DTEND:20261214T121500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 23/55\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 24/57\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261221T104000Z
 DTEND:20261221T121500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 24/55\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 25/57\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261228T104000Z
 DTEND:20261228T121500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 3/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 3/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260104T104000Z
 DTEND:20260104T121500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 4/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 4/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260111T104000Z
 DTEND:20260111T121500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 25/55\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 26/57\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260118T104000Z
 DTEND:20260118T121500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 26/55\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 27/57\nProwadzący: dr hab. inż.(prof. ucz.) Rybak Piotr 9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260125T104000Z
 DTEND:20260125T121500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 111\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/9
+DESCRIPTION:Zabezpieczenie medyczne 114\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260201T104000Z
@@ -536,6 +543,13 @@ LOCATION:
 DESCRIPTION:P.św\nRodzaj zajęć: -\nNumer zajęć: 3/35
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260419T094000Z
+DTEND:20260419T111500Z
+SUMMARY:WF (ć)
+LOCATION:
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 28/57
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260503T094000Z
 DTEND:20260503T111500Z
 SUMMARY:I 
@@ -547,28 +561,28 @@ DTSTART:20261005T113000Z
 DTEND:20261005T130500Z
 SUMMARY:ZaMe (w)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 111\nRodzaj zajęć: Wykład\nNumer zajęć: 2/2
+DESCRIPTION:Zabezpieczenie medyczne 114\nRodzaj zajęć: Wykład\nNumer zajęć: 2/2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261012T113000Z
 DTEND:20261012T130500Z
 SUMMARY:Oś (w)
 LOCATION:
-DESCRIPTION:Ochrona środowiska 38\nRodzaj zajęć: Wykład\nNumer zajęć: 2/3\nProwadzący: por. mgr inż. Mikulski Erik 39
+DESCRIPTION:Ochrona środowiska 41\nRodzaj zajęć: Wykład\nNumer zajęć: 2/3\nProwadzący: por. mgr inż. Mikulski Erik 42
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261109T123000Z
 DTEND:20261109T140500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 111\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/9
+DESCRIPTION:Zabezpieczenie medyczne 114\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261116T123000Z
 DTEND:20261116T140500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 111\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/9
+DESCRIPTION:Zabezpieczenie medyczne 114\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261123T123000Z
@@ -582,7 +596,7 @@ DTSTART:20261130T123000Z
 DTEND:20261130T140500Z
 SUMMARY:Oś (w)
 LOCATION:
-DESCRIPTION:Ochrona środowiska 38\nRodzaj zajęć: Wykład\nNumer zajęć: 3/3\nProwadzący: por. mgr inż. Mikulski Erik 39
+DESCRIPTION:Ochrona środowiska 41\nRodzaj zajęć: Wykład\nNumer zajęć: 3/3\nProwadzący: por. mgr inż. Mikulski Erik 42
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261221T123000Z
@@ -645,7 +659,7 @@ DTSTART:20261207T150000Z
 DTEND:20261207T163500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 111\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6/9
+DESCRIPTION:Zabezpieczenie medyczne 114\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6/9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260201T150000Z
@@ -701,7 +715,7 @@ DTSTART:20261207T165000Z
 DTEND:20261207T182500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 111\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 7/9
+DESCRIPTION:Zabezpieczenie medyczne 114\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 7/9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260201T165000Z
@@ -757,119 +771,119 @@ DTSTART:20261005T174000Z
 DTEND:20261005T191500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 5/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 5/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261012T174000Z
 DTEND:20261012T191500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 6/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 6/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261019T174000Z
 DTEND:20261019T191500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 7/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 7/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261026T184000Z
 DTEND:20261026T201500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 8/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 8/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261102T184000Z
 DTEND:20261102T201500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 9/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 9/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261109T184000Z
 DTEND:20261109T201500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 10/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 10/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261116T184000Z
 DTEND:20261116T201500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 11/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 11/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261123T184000Z
 DTEND:20261123T201500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 12/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 12/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261130T184000Z
 DTEND:20261130T201500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 13/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 13/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261207T184000Z
 DTEND:20261207T201500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 14/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 14/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261214T184000Z
 DTEND:20261214T201500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 15/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 15/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261221T184000Z
 DTEND:20261221T201500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 16/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 16/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261228T184000Z
 DTEND:20261228T201500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 17/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 17/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260104T184000Z
 DTEND:20260104T201500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 18/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 18/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260111T184000Z
 DTEND:20260111T201500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 19/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 19/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260118T184000Z
 DTEND:20260118T201500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 20/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 20/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260125T184000Z
 DTEND:20260125T201500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 21/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 21/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260201T184000Z
@@ -925,42 +939,42 @@ DTSTART:20261013T060000Z
 DTEND:20261013T073500Z
 SUMMARY:Płe (w)
 LOCATION:1/ 19
-DESCRIPTION:Płyny eksploatacyjne 41\nRodzaj zajęć: Wykład\nNumer zajęć: 1/7\nProwadzący: dr inż. (prof. ucz.) Szczawiński Piotr 42
+DESCRIPTION:Płyny eksploatacyjne 44\nRodzaj zajęć: Wykład\nNumer zajęć: 1/7\nProwadzący: dr inż. (prof. ucz.) Szczawiński Piotr 45
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261020T060000Z
 DTEND:20261020T073500Z
 SUMMARY:Płe (w)
 LOCATION:1/ 19
-DESCRIPTION:Płyny eksploatacyjne 41\nRodzaj zajęć: Wykład\nNumer zajęć: 2/7\nProwadzący: dr inż. (prof. ucz.) Szczawiński Piotr 42
+DESCRIPTION:Płyny eksploatacyjne 44\nRodzaj zajęć: Wykład\nNumer zajęć: 2/7\nProwadzący: dr inż. (prof. ucz.) Szczawiński Piotr 45
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261027T070000Z
 DTEND:20261027T083500Z
 SUMMARY:Płe (w)
 LOCATION:1/ 19
-DESCRIPTION:Płyny eksploatacyjne 41\nRodzaj zajęć: Wykład\nNumer zajęć: 3/7\nProwadzący: dr inż. (prof. ucz.) Szczawiński Piotr 42
+DESCRIPTION:Płyny eksploatacyjne 44\nRodzaj zajęć: Wykład\nNumer zajęć: 3/7\nProwadzący: dr inż. (prof. ucz.) Szczawiński Piotr 45
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261103T070000Z
 DTEND:20261103T083500Z
 SUMMARY:Płe (ć)
 LOCATION:1/ 19
-DESCRIPTION:Płyny eksploatacyjne 41\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/2\nProwadzący: dr inż. (prof. ucz.) Szczawiński Piotr 42
+DESCRIPTION:Płyny eksploatacyjne 44\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/2\nProwadzący: dr inż. (prof. ucz.) Szczawiński Piotr 45
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261124T070000Z
 DTEND:20261124T083500Z
 SUMMARY:Par (ć)
 LOCATION:5/ 23A
-DESCRIPTION:Podstawy automatyki i robotyki 50\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/3\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 51
+DESCRIPTION:Podstawy automatyki i robotyki 53\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/3\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 54
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261201T070000Z
 DTEND:20261201T083500Z
 SUMMARY:Ptpr (w)
 LOCATION:1/ 19
-DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 76\nRodzaj zajęć: Wykład\nNumer zajęć: 5/12\nProwadzący: dr inż. Kałdoński Tomasz 77
+DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 79\nRodzaj zajęć: Wykład\nNumer zajęć: 5/12\nProwadzący: dr inż. Kałdoński Tomasz 80
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261208T070000Z
@@ -974,7 +988,7 @@ DTSTART:20261222T070000Z
 DTEND:20261222T083500Z
 SUMMARY:Ptpr (w)
 LOCATION:6/ 23A
-DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 76\nRodzaj zajęć: Wykład\nNumer zajęć: 6/12\nProwadzący: dr inż. Kałdoński Tomasz 77
+DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 79\nRodzaj zajęć: Wykład\nNumer zajęć: 6/12\nProwadzący: dr inż. Kałdoński Tomasz 80
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261229T070000Z
@@ -995,7 +1009,7 @@ DTSTART:20260202T070000Z
 DTEND:20260202T083500Z
 SUMMARY:Płe (Zp. Ćw)
 LOCATION:1/ 19
-DESCRIPTION:Płyny eksploatacyjne 41\nRodzaj zajęć: (Zp. Ćw)\nNumer zajęć: 1/1\nProwadzący: dr inż. (prof. ucz.) Szczawiński Piotr 42
+DESCRIPTION:Płyny eksploatacyjne 44\nRodzaj zajęć: (Zp. Ćw)\nNumer zajęć: 1/1\nProwadzący: dr inż. (prof. ucz.) Szczawiński Piotr 45
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260209T070000Z
@@ -1044,7 +1058,7 @@ DTSTART:20260929T075000Z
 DTEND:20260929T092500Z
 SUMMARY:WzEE (Zp.)
 LOCATION:6/ 23A
-DESCRIPTION:Wybrane zagadnienia elektrotechniki i elektroniki 102\nRodzaj zajęć: (Zp.)\nNumer zajęć: 1/1\nProwadzący: dr inż. Sobczyk Zbigniew 103
+DESCRIPTION:Wybrane zagadnienia elektrotechniki i elektroniki 105\nRodzaj zajęć: (Zp.)\nNumer zajęć: 1/1\nProwadzący: dr inż. Sobczyk Zbigniew 106
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261006T075000Z
@@ -1072,7 +1086,7 @@ DTSTART:20261103T085000Z
 DTEND:20261103T102500Z
 SUMMARY:Płe (ć)
 LOCATION:1/ 19
-DESCRIPTION:Płyny eksploatacyjne 41\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/2\nProwadzący: dr inż. (prof. ucz.) Szczawiński Piotr 42
+DESCRIPTION:Płyny eksploatacyjne 44\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/2\nProwadzący: dr inż. (prof. ucz.) Szczawiński Piotr 45
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261110T085000Z
@@ -1149,7 +1163,7 @@ DTSTART:20260302T085000Z
 DTEND:20260302T102500Z
 SUMMARY:Płe (Zp.)
 LOCATION:1/ 19
-DESCRIPTION:Płyny eksploatacyjne 41\nRodzaj zajęć: (Zp.)\nNumer zajęć: 1/1\nProwadzący: dr inż. (prof. ucz.) Szczawiński Piotr 42
+DESCRIPTION:Płyny eksploatacyjne 44\nRodzaj zajęć: (Zp.)\nNumer zajęć: 1/1\nProwadzący: dr inż. (prof. ucz.) Szczawiński Piotr 45
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260330T075000Z
@@ -1184,7 +1198,7 @@ DTSTART:20261020T094000Z
 DTEND:20261020T111500Z
 SUMMARY:Ptpr (w)
 LOCATION:5/ 19
-DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 76\nRodzaj zajęć: Wykład\nNumer zajęć: 7/12\nProwadzący: dr inż. Kałdoński Tomasz 77
+DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 79\nRodzaj zajęć: Wykład\nNumer zajęć: 7/12\nProwadzący: dr inż. Kałdoński Tomasz 80
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261027T104000Z
@@ -1226,7 +1240,7 @@ DTSTART:20261215T104000Z
 DTEND:20261215T121500Z
 SUMMARY:Ptpr (w)
 LOCATION:1/ 19
-DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 76\nRodzaj zajęć: Wykład\nNumer zajęć: 8/12\nProwadzący: dr inż. Kałdoński Tomasz 77
+DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 79\nRodzaj zajęć: Wykład\nNumer zajęć: 8/12\nProwadzący: dr inż. Kałdoński Tomasz 80
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261222T104000Z
@@ -1310,7 +1324,7 @@ DTSTART:20260929T113000Z
 DTEND:20260929T130500Z
 SUMMARY:Uhip (Zp.)
 LOCATION:09/ 54A
-DESCRIPTION:Urządzenia hydrauliczne i pneumatyczne 100\nRodzaj zajęć: (Zp.)\nNumer zajęć: 1/1\nProwadzący: dr hab. inż. Łopatka Marian 101
+DESCRIPTION:Urządzenia hydrauliczne i pneumatyczne 103\nRodzaj zajęć: (Zp.)\nNumer zajęć: 1/1\nProwadzący: dr hab. inż. Łopatka Marian 104
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261006T113000Z
@@ -1485,7 +1499,7 @@ DTSTART:20261013T140000Z
 DTEND:20261013T153500Z
 SUMMARY:Ptpr (w)
 LOCATION:5/ 19
-DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 76\nRodzaj zajęć: Wykład\nNumer zajęć: 9/12\nProwadzący: dr inż. Kałdoński Tomasz 77
+DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 79\nRodzaj zajęć: Wykład\nNumer zajęć: 9/12\nProwadzący: dr inż. Kałdoński Tomasz 80
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261201T150000Z
@@ -1513,7 +1527,7 @@ DTSTART:20260202T150000Z
 DTEND:20260202T163500Z
 SUMMARY:Par (Zp/lab.)
 LOCATION:4/ 23A; 14/ 23A
-DESCRIPTION:Podstawy automatyki i robotyki 50\nRodzaj zajęć: (Zp/lab.)\nNumer zajęć: 1/1
+DESCRIPTION:Podstawy automatyki i robotyki 53\nRodzaj zajęć: (Zp/lab.)\nNumer zajęć: 1/1
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260209T150000Z
@@ -1702,7 +1716,7 @@ DTSTART:20261014T060000Z
 DTEND:20261014T073500Z
 SUMMARY:DGB (ć)
 LOCATION:
-DESCRIPTION:Szkolenie wojskowe - DGB 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/8
+DESCRIPTION:Szkolenie wojskowe - DGB 97\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261021T060000Z
@@ -1716,7 +1730,7 @@ DTSTART:20261028T070000Z
 DTEND:20261028T083500Z
 SUMMARY:ZŻWAT (ć)
 LOCATION:
-DESCRIPTION:Zbiórka żołnierzy WAT 117\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/6
+DESCRIPTION:Zbiórka żołnierzy WAT 120\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261111T070000Z
@@ -1737,21 +1751,21 @@ DTSTART:20261125T070000Z
 DTEND:20261125T083500Z
 SUMMARY:Par (L)
 LOCATION:4/ 23A; 14/ 23A
-DESCRIPTION:Podstawy automatyki i robotyki 50\nRodzaj zajęć: Laboratorium\nNumer zajęć: 1/2
+DESCRIPTION:Podstawy automatyki i robotyki 53\nRodzaj zajęć: Laboratorium\nNumer zajęć: 1/2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261209T070000Z
 DTEND:20261209T083500Z
 SUMMARY:DGB (ć)
 LOCATION:
-DESCRIPTION:Szkolenie wojskowe - DGB 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/8
+DESCRIPTION:Szkolenie wojskowe - DGB 97\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261216T070000Z
 DTEND:20261216T083500Z
 SUMMARY:ZŻWAT (ć)
 LOCATION:
-DESCRIPTION:Zbiórka żołnierzy WAT 117\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/6
+DESCRIPTION:Zbiórka żołnierzy WAT 120\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261230T070000Z
@@ -1772,14 +1786,14 @@ DTSTART:20260113T070000Z
 DTEND:20260113T083500Z
 SUMMARY:ZŻWAT (ć)
 LOCATION:
-DESCRIPTION:Zbiórka żołnierzy WAT 117\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/6
+DESCRIPTION:Zbiórka żołnierzy WAT 120\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260120T070000Z
 DTEND:20260120T083500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 111\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 8/9
+DESCRIPTION:Zabezpieczenie medyczne 114\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 8/9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260210T070000Z
@@ -1821,14 +1835,14 @@ DTSTART:20260324T070000Z
 DTEND:20260324T083500Z
 SUMMARY:ZŻWAT (ć)
 LOCATION:
-DESCRIPTION:Zbiórka żołnierzy WAT 117\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/6
+DESCRIPTION:Zbiórka żołnierzy WAT 120\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260414T060000Z
 DTEND:20260414T073500Z
 SUMMARY:OPBMR (ć)
 LOCATION:
-DESCRIPTION:Obrona przed bronią masowego rażenia 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/5\nProwadzący: kpt. mgr. inż. Jeżak Milena 33
+DESCRIPTION:Obrona przed bronią masowego rażenia 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/9\nProwadzący: gen. bryg. mgr inż. Stocki Jarosław 33
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260602T060000Z
@@ -1842,28 +1856,28 @@ DTSTART:20260616T060000Z
 DTEND:20260616T073500Z
 SUMMARY:ZŻWAT (ć)
 LOCATION:
-DESCRIPTION:Zbiórka żołnierzy WAT 117\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/6
+DESCRIPTION:Zbiórka żołnierzy WAT 120\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260930T075000Z
 DTEND:20260930T092500Z
 SUMMARY:SoM2 (Ep)
 LOCATION:55/ 62
-DESCRIPTION:Strength of Materials 2 89\nRodzaj zajęć: Egzamin poprawkowy\nNumer zajęć: 1/1\nProwadzący: ppłk dr inż. Kędzierski Piotr 90
+DESCRIPTION:Strength of Materials 2 92\nRodzaj zajęć: Egzamin poprawkowy\nNumer zajęć: 1/1\nProwadzący: ppłk dr inż. Kędzierski Piotr 93
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261014T075000Z
 DTEND:20261014T092500Z
 SUMMARY:DGB (ć)
 LOCATION:
-DESCRIPTION:Szkolenie wojskowe - DGB 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/8
+DESCRIPTION:Szkolenie wojskowe - DGB 97\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261028T085000Z
 DTEND:20261028T102500Z
 SUMMARY:Ptpr (ć)
 LOCATION:5/ 19
-DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 76\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/3\nProwadzący: dr inż. Kałdoński Tomasz 77
+DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 79\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/3\nProwadzący: dr inż. Kałdoński Tomasz 80
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261111T085000Z
@@ -1898,21 +1912,21 @@ DTSTART:20261209T085000Z
 DTEND:20261209T102500Z
 SUMMARY:DGB (ć)
 LOCATION:
-DESCRIPTION:Szkolenie wojskowe - DGB 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/8
+DESCRIPTION:Szkolenie wojskowe - DGB 97\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261216T085000Z
 DTEND:20261216T102500Z
 SUMMARY:Ptpr (w)
 LOCATION:1/ 19
-DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 76\nRodzaj zajęć: Wykład\nNumer zajęć: 10/12\nProwadzący: dr inż. Kałdoński Tomasz 77
+DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 79\nRodzaj zajęć: Wykład\nNumer zajęć: 10/12\nProwadzący: dr inż. Kałdoński Tomasz 80
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261223T085000Z
 DTEND:20261223T102500Z
 SUMMARY:Ptpr (w)
 LOCATION:1/ 19
-DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 76\nRodzaj zajęć: Wykład\nNumer zajęć: 11/12\nProwadzący: dr inż. Kałdoński Tomasz 77
+DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 79\nRodzaj zajęć: Wykład\nNumer zajęć: 11/12\nProwadzący: dr inż. Kałdoński Tomasz 80
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261230T085000Z
@@ -1940,7 +1954,7 @@ DTSTART:20260120T085000Z
 DTEND:20260120T102500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 111\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 9/9
+DESCRIPTION:Zabezpieczenie medyczne 114\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 9/9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260210T085000Z
@@ -1975,7 +1989,7 @@ DTSTART:20260414T075000Z
 DTEND:20260414T092500Z
 SUMMARY:OPBMR (ć)
 LOCATION:
-DESCRIPTION:Obrona przed bronią masowego rażenia 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/5\nProwadzący: kpt. mgr. inż. Jeżak Milena 33
+DESCRIPTION:Obrona przed bronią masowego rażenia 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/9\nProwadzący: gen. bryg. mgr inż. Stocki Jarosław 33
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260602T075000Z
@@ -1989,28 +2003,28 @@ DTSTART:20260930T094000Z
 DTEND:20260930T111500Z
 SUMMARY:Peks (Zp.)
 LOCATION:5/ 20
-DESCRIPTION:Podstawy eksploatacji 62\nRodzaj zajęć: (Zp.)\nNumer zajęć: 1/1\nProwadzący: dr inż. Boruta Grzegorz 63
+DESCRIPTION:Podstawy eksploatacji 65\nRodzaj zajęć: (Zp.)\nNumer zajęć: 1/1\nProwadzący: dr inż. Boruta Grzegorz 66
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261014T094000Z
 DTEND:20261014T111500Z
 SUMMARY:DGB (ć)
 LOCATION:
-DESCRIPTION:Szkolenie wojskowe - DGB 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/8
+DESCRIPTION:Szkolenie wojskowe - DGB 97\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261021T094000Z
 DTEND:20261021T111500Z
 SUMMARY:Ptpr (ć)
 LOCATION:5/ 19
-DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 76\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/3\nProwadzący: dr inż. Kałdoński Tomasz 77
+DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 79\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/3\nProwadzący: dr inż. Kałdoński Tomasz 80
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261104T104000Z
 DTEND:20261104T121500Z
 SUMMARY:Par (L)
 LOCATION:4/ 23A; 14/ 23A
-DESCRIPTION:Podstawy automatyki i robotyki 50\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/2
+DESCRIPTION:Podstawy automatyki i robotyki 53\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261111T104000Z
@@ -2031,7 +2045,7 @@ DTSTART:20261209T104000Z
 DTEND:20261209T121500Z
 SUMMARY:DGB (ć)
 LOCATION:
-DESCRIPTION:Szkolenie wojskowe - DGB 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6/8
+DESCRIPTION:Szkolenie wojskowe - DGB 97\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261216T104000Z
@@ -2080,7 +2094,7 @@ DTSTART:20260303T104000Z
 DTEND:20260303T121500Z
 SUMMARY:Par (Zp.)
 LOCATION:6/ 23A
-DESCRIPTION:Podstawy automatyki i robotyki 50\nRodzaj zajęć: (Zp.)\nNumer zajęć: 1/1\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 51
+DESCRIPTION:Podstawy automatyki i robotyki 53\nRodzaj zajęć: (Zp.)\nNumer zajęć: 1/1\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 54
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260310T104000Z
@@ -2094,7 +2108,7 @@ DTSTART:20260414T094000Z
 DTEND:20260414T111500Z
 SUMMARY:OPBMR (ć)
 LOCATION:
-DESCRIPTION:Obrona przed bronią masowego rażenia 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/5\nProwadzący: kpt. mgr. inż. Jeżak Milena 33
+DESCRIPTION:Obrona przed bronią masowego rażenia 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/9\nProwadzący: gen. bryg. mgr inż. Stocki Jarosław 33
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260602T094000Z
@@ -2108,35 +2122,35 @@ DTSTART:20261007T113000Z
 DTEND:20261007T130500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 27/55\nProwadzący: mgr Pszczoła Grzegorz 107
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 29/57\nProwadzący: mgr Pszczoła Grzegorz 110
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261014T113000Z
 DTEND:20261014T130500Z
 SUMMARY:DGB (ć)
 LOCATION:
-DESCRIPTION:Szkolenie wojskowe - DGB 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 7/8
+DESCRIPTION:Szkolenie wojskowe - DGB 97\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 7/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261021T113000Z
 DTEND:20261021T130500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 28/55\nProwadzący: mgr Pszczoła Grzegorz 107
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 30/57\nProwadzący: mgr Pszczoła Grzegorz 110
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261028T123000Z
 DTEND:20261028T140500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 29/55\nProwadzący: mgr Pszczoła Grzegorz 107
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 31/57\nProwadzący: mgr Pszczoła Grzegorz 110
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261104T123000Z
 DTEND:20261104T140500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 30/55\nProwadzący: mgr Pszczoła Grzegorz 107
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 32/57\nProwadzący: mgr Pszczoła Grzegorz 110
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261111T123000Z
@@ -2150,35 +2164,35 @@ DTSTART:20261118T123000Z
 DTEND:20261118T140500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 31/55\nProwadzący: mgr Pszczoła Grzegorz 107
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 33/57\nProwadzący: mgr Pszczoła Grzegorz 110
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261125T123000Z
 DTEND:20261125T140500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 32/55\nProwadzący: mgr Pszczoła Grzegorz 107
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 34/57\nProwadzący: mgr Pszczoła Grzegorz 110
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261202T123000Z
 DTEND:20261202T140500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 33/55\nProwadzący: mgr Pszczoła Grzegorz 107
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 35/57\nProwadzący: mgr Pszczoła Grzegorz 110
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261209T123000Z
 DTEND:20261209T140500Z
 SUMMARY:DGB (ć)
 LOCATION:
-DESCRIPTION:Szkolenie wojskowe - DGB 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 8/8
+DESCRIPTION:Szkolenie wojskowe - DGB 97\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 8/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261216T123000Z
 DTEND:20261216T140500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 34/55\nProwadzący: mgr Pszczoła Grzegorz 107
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 36/57\nProwadzący: mgr Pszczoła Grzegorz 110
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261223T123000Z
@@ -2206,21 +2220,21 @@ DTSTART:20260113T123000Z
 DTEND:20260113T140500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 35/55\nProwadzący: mgr Pszczoła Grzegorz 107
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 37/57\nProwadzący: mgr Pszczoła Grzegorz 110
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260120T123000Z
 DTEND:20260120T140500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 36/55\nProwadzący: mgr Pszczoła Grzegorz 107
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 38/57\nProwadzący: mgr Pszczoła Grzegorz 110
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260127T123000Z
 DTEND:20260127T140500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 37/55\nProwadzący: mgr Pszczoła Grzegorz 107
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 39/57\nProwadzący: mgr Pszczoła Grzegorz 110
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260203T123000Z
@@ -2269,7 +2283,7 @@ DTSTART:20260414T113000Z
 DTEND:20260414T130500Z
 SUMMARY:OPBMR (ć)
 LOCATION:
-DESCRIPTION:Obrona przed bronią masowego rażenia 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/5\nProwadzący: kpt. mgr. inż. Jeżak Milena 33
+DESCRIPTION:Obrona przed bronią masowego rażenia 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/9\nProwadzący: gen. bryg. mgr inż. Stocki Jarosław 33
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260602T113000Z
@@ -2290,14 +2304,14 @@ DTSTART:20261209T150000Z
 DTEND:20261209T163500Z
 SUMMARY:WF (w)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Wykład\nNumer zajęć: 1/5
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Wykład\nNumer zajęć: 1/5
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261216T150000Z
 DTEND:20261216T163500Z
 SUMMARY:WF (w)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Wykład\nNumer zajęć: 2/5
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Wykład\nNumer zajęć: 2/5
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261223T150000Z
@@ -2325,21 +2339,21 @@ DTSTART:20260113T150000Z
 DTEND:20260113T163500Z
 SUMMARY:WF (w)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Wykład\nNumer zajęć: 3/5
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Wykład\nNumer zajęć: 3/5
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260120T150000Z
 DTEND:20260120T163500Z
 SUMMARY:WF (w)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Wykład\nNumer zajęć: 4/5
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Wykład\nNumer zajęć: 4/5
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260127T150000Z
 DTEND:20260127T163500Z
 SUMMARY:WF (w)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Wykład\nNumer zajęć: 5/5
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Wykład\nNumer zajęć: 5/5
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260210T150000Z
@@ -2374,7 +2388,7 @@ DTSTART:20260414T140000Z
 DTEND:20260414T153500Z
 SUMMARY:OPBMR (ć)
 LOCATION:
-DESCRIPTION:Obrona przed bronią masowego rażenia 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/5\nProwadzący: kpt. mgr. inż. Jeżak Milena 33
+DESCRIPTION:Obrona przed bronią masowego rażenia 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/9\nProwadzący: gen. bryg. mgr inż. Stocki Jarosław 33
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260526T140000Z
@@ -2549,7 +2563,7 @@ DTSTART:20261008T060000Z
 DTEND:20261008T073500Z
 SUMMARY:Ptpr (w)
 LOCATION:5/ 19
-DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 76\nRodzaj zajęć: Wykład\nNumer zajęć: 12/12\nProwadzący: dr inż. Kałdoński Tomasz 77
+DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 79\nRodzaj zajęć: Wykład\nNumer zajęć: 12/12\nProwadzący: dr inż. Kałdoński Tomasz 80
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261029T070000Z
@@ -2570,7 +2584,7 @@ DTSTART:20261126T070000Z
 DTEND:20261126T083500Z
 SUMMARY:SzS (ć)
 LOCATION:
-DESCRIPTION:Szkolenie strzeleckie 91\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/16
+DESCRIPTION:Szkolenie strzeleckie 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261210T070000Z
@@ -2605,21 +2619,21 @@ DTSTART:20260107T070000Z
 DTEND:20260107T083500Z
 SUMMARY:Ptr (L)
 LOCATION:4d/ 19; 3d/ 19
-DESCRIPTION:Podstawy tribologii 80\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/6
+DESCRIPTION:Podstawy tribologii 83\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260114T070000Z
 DTEND:20260114T083500Z
 SUMMARY:Ptpr (ć)
 LOCATION:1/ 19
-DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 76\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/3\nProwadzący: dr inż. Kałdoński Tomasz 77
+DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 79\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/3\nProwadzący: dr inż. Kałdoński Tomasz 80
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260204T070000Z
 DTEND:20260204T083500Z
 SUMMARY:Ptr (Zp/lab.)
 LOCATION:4d/ 19; 3d/ 19
-DESCRIPTION:Podstawy tribologii 80\nRodzaj zajęć: (Zp/lab.)\nNumer zajęć: 1/1
+DESCRIPTION:Podstawy tribologii 83\nRodzaj zajęć: (Zp/lab.)\nNumer zajęć: 1/1
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260211T070000Z
@@ -2668,7 +2682,7 @@ DTSTART:20261001T075000Z
 DTEND:20261001T092500Z
 SUMMARY:Płe (w)
 LOCATION:1/ 19
-DESCRIPTION:Płyny eksploatacyjne 41\nRodzaj zajęć: Wykład\nNumer zajęć: 4/7\nProwadzący: dr inż. (prof. ucz.) Szczawiński Piotr 42
+DESCRIPTION:Płyny eksploatacyjne 44\nRodzaj zajęć: Wykład\nNumer zajęć: 4/7\nProwadzący: dr inż. (prof. ucz.) Szczawiński Piotr 45
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261015T075000Z
@@ -2682,28 +2696,28 @@ DTSTART:20261022T075000Z
 DTEND:20261022T092500Z
 SUMMARY:Płe (w)
 LOCATION:1/ 19
-DESCRIPTION:Płyny eksploatacyjne 41\nRodzaj zajęć: Wykład\nNumer zajęć: 5/7\nProwadzący: dr inż. (prof. ucz.) Szczawiński Piotr 42
+DESCRIPTION:Płyny eksploatacyjne 44\nRodzaj zajęć: Wykład\nNumer zajęć: 5/7\nProwadzący: dr inż. (prof. ucz.) Szczawiński Piotr 45
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261029T085000Z
 DTEND:20261029T102500Z
 SUMMARY:Płe (w)
 LOCATION:1/ 19
-DESCRIPTION:Płyny eksploatacyjne 41\nRodzaj zajęć: Wykład\nNumer zajęć: 6/7\nProwadzący: dr inż. (prof. ucz.) Szczawiński Piotr 42
+DESCRIPTION:Płyny eksploatacyjne 44\nRodzaj zajęć: Wykład\nNumer zajęć: 6/7\nProwadzący: dr inż. (prof. ucz.) Szczawiński Piotr 45
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261119T085000Z
 DTEND:20261119T102500Z
 SUMMARY:Ptr (L)
 LOCATION:4c/ 19; 3d/ 19
-DESCRIPTION:Podstawy tribologii 80\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3/6
+DESCRIPTION:Podstawy tribologii 83\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261126T085000Z
 DTEND:20261126T102500Z
 SUMMARY:SzS (ć)
 LOCATION:
-DESCRIPTION:Szkolenie strzeleckie 91\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/16
+DESCRIPTION:Szkolenie strzeleckie 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261210T085000Z
@@ -2738,14 +2752,14 @@ DTSTART:20260107T085000Z
 DTEND:20260107T102500Z
 SUMMARY:Ptr (L)
 LOCATION:4d/ 19; 3d/ 19
-DESCRIPTION:Podstawy tribologii 80\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4/6
+DESCRIPTION:Podstawy tribologii 83\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260114T085000Z
 DTEND:20260114T102500Z
 SUMMARY:Ptr (S)
 LOCATION:1/ 19
-DESCRIPTION:Podstawy tribologii 80\nRodzaj zajęć: Seminarium\nNumer zajęć: 1/1\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 81
+DESCRIPTION:Podstawy tribologii 83\nRodzaj zajęć: Seminarium\nNumer zajęć: 1/1\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 84
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260204T085000Z
@@ -2780,7 +2794,7 @@ DTSTART:20260304T085000Z
 DTEND:20260304T102500Z
 SUMMARY:Ptr (Zp.)
 LOCATION:15/ 23A
-DESCRIPTION:Podstawy tribologii 80\nRodzaj zajęć: (Zp.)\nNumer zajęć: 1/1\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 81
+DESCRIPTION:Podstawy tribologii 83\nRodzaj zajęć: (Zp.)\nNumer zajęć: 1/1\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 84
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260415T075000Z
@@ -2857,7 +2871,7 @@ DTSTART:20261126T104000Z
 DTEND:20261126T121500Z
 SUMMARY:SzS (ć)
 LOCATION:
-DESCRIPTION:Szkolenie strzeleckie 91\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/16
+DESCRIPTION:Szkolenie strzeleckie 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261203T104000Z
@@ -2983,14 +2997,14 @@ DTSTART:20261015T113000Z
 DTEND:20261015T130500Z
 SUMMARY:Płe (w)
 LOCATION:1/ 19
-DESCRIPTION:Płyny eksploatacyjne 41\nRodzaj zajęć: Wykład\nNumer zajęć: 7/7\nProwadzący: dr inż. (prof. ucz.) Szczawiński Piotr 42
+DESCRIPTION:Płyny eksploatacyjne 44\nRodzaj zajęć: Wykład\nNumer zajęć: 7/7\nProwadzący: dr inż. (prof. ucz.) Szczawiński Piotr 45
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261022T113000Z
 DTEND:20261022T130500Z
 SUMMARY:Ptr (w)
 LOCATION:15/ 23A
-DESCRIPTION:Podstawy tribologii 80\nRodzaj zajęć: Wykład\nNumer zajęć: 1/7\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 81
+DESCRIPTION:Podstawy tribologii 83\nRodzaj zajęć: Wykład\nNumer zajęć: 1/7\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 84
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261029T123000Z
@@ -3018,7 +3032,7 @@ DTSTART:20261126T123000Z
 DTEND:20261126T140500Z
 SUMMARY:SzS (ć)
 LOCATION:
-DESCRIPTION:Szkolenie strzeleckie 91\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6/16
+DESCRIPTION:Szkolenie strzeleckie 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6/16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261203T123000Z
@@ -3116,7 +3130,7 @@ DTSTART:20260304T123000Z
 DTEND:20260304T140500Z
 SUMMARY:Ptpr (Zp.)
 LOCATION:1/ 19
-DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 76\nRodzaj zajęć: (Zp.)\nNumer zajęć: 1/1\nProwadzący: dr inż. Kałdoński Tomasz 77
+DESCRIPTION:Podstawy technologii przeróbki ropy naftowej 79\nRodzaj zajęć: (Zp.)\nNumer zajęć: 1/1\nProwadzący: dr inż. Kałdoński Tomasz 80
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260415T113000Z
@@ -3137,7 +3151,7 @@ DTSTART:20261001T140000Z
 DTEND:20261001T153500Z
 SUMMARY:Tt (Ep)
 LOCATION:5/ 20
-DESCRIPTION:Termodynamika techniczna 98\nRodzaj zajęć: Egzamin poprawkowy\nNumer zajęć: 1/1\nProwadzący: dr inż. Koliński Kazimierz 99
+DESCRIPTION:Termodynamika techniczna 101\nRodzaj zajęć: Egzamin poprawkowy\nNumer zajęć: 1/1\nProwadzący: dr inż. Koliński Kazimierz 102
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261008T140000Z
@@ -3193,7 +3207,7 @@ DTSTART:20261126T150000Z
 DTEND:20261126T163500Z
 SUMMARY:SzS (ć)
 LOCATION:
-DESCRIPTION:Szkolenie strzeleckie 91\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 7/16
+DESCRIPTION:Szkolenie strzeleckie 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 7/16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261203T150000Z
@@ -3284,7 +3298,7 @@ DTSTART:20261126T165000Z
 DTEND:20261126T182500Z
 SUMMARY:SzS (ć)
 LOCATION:
-DESCRIPTION:Szkolenie strzeleckie 91\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 8/16
+DESCRIPTION:Szkolenie strzeleckie 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 8/16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261210T165000Z
@@ -3368,7 +3382,7 @@ DTSTART:20261126T184000Z
 DTEND:20261126T201500Z
 SUMMARY:SzS (ć)
 LOCATION:
-DESCRIPTION:Szkolenie strzeleckie 91\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 9/16
+DESCRIPTION:Szkolenie strzeleckie 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 9/16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261224T184000Z
@@ -3445,7 +3459,7 @@ DTSTART:20261030T070000Z
 DTEND:20261030T083500Z
 SUMMARY:Par (ć)
 LOCATION:3/ 23A
-DESCRIPTION:Podstawy automatyki i robotyki 50\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/3\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 51
+DESCRIPTION:Podstawy automatyki i robotyki 53\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/3\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 54
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261127T070000Z
@@ -3508,21 +3522,21 @@ DTSTART:20260305T070000Z
 DTEND:20260305T083500Z
 SUMMARY:SzS (ć)
 LOCATION:
-DESCRIPTION:Szkolenie strzeleckie 91\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 10/16
+DESCRIPTION:Szkolenie strzeleckie 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 10/16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260312T070000Z
 DTEND:20260312T083500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 22/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 22/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260319T070000Z
 DTEND:20260319T083500Z
 SUMMARY:SzS (ć)
 LOCATION:
-DESCRIPTION:Szkolenie strzeleckie 91\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 11/16
+DESCRIPTION:Szkolenie strzeleckie 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 11/16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260326T070000Z
@@ -3534,16 +3548,16 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260402T060000Z
 DTEND:20260402T073500Z
-SUMMARY:SSW 
+SUMMARY:OPBMR (ć)
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 23/87
+DESCRIPTION:Obrona przed bronią masowego rażenia 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6/9\nProwadzący: gen. bryg. mgr inż. Stocki Jarosław 33
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260409T060000Z
 DTEND:20260409T073500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 24/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 23/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260416T060000Z
@@ -3557,28 +3571,28 @@ DTSTART:20260430T060000Z
 DTEND:20260430T073500Z
 SUMMARY:ZŻWAT (ć)
 LOCATION:
-DESCRIPTION:Zbiórka żołnierzy WAT 117\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6/6
+DESCRIPTION:Zbiórka żołnierzy WAT 120\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260507T060000Z
 DTEND:20260507T073500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 25/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 24/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260514T060000Z
 DTEND:20260514T073500Z
-SUMMARY:SSW 
+SUMMARY:OPBMR (ć)
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 26/87
+DESCRIPTION:Obrona przed bronią masowego rażenia 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 7/9\nProwadzący: gen. bryg. mgr inż. Stocki Jarosław 33
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260521T060000Z
 DTEND:20260521T073500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 27/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 25/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260528T060000Z
@@ -3592,70 +3606,70 @@ DTSTART:20260604T060000Z
 DTEND:20260604T073500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 28/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 26/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260611T060000Z
 DTEND:20260611T073500Z
 SUMMARY:SzS (ć)
 LOCATION:
-DESCRIPTION:Szkolenie strzeleckie 91\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 12/16
+DESCRIPTION:Szkolenie strzeleckie 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 12/16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260618T060000Z
 DTEND:20260618T073500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 29/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 27/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261002T075000Z
 DTEND:20261002T092500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 38/55\nProwadzący: mgr Pszczoła Grzegorz 107
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 40/57\nProwadzący: mgr Pszczoła Grzegorz 110
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261009T075000Z
 DTEND:20261009T092500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 39/55\nProwadzący: mgr Pszczoła Grzegorz 107
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 41/57\nProwadzący: mgr Pszczoła Grzegorz 110
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261016T075000Z
 DTEND:20261016T092500Z
 SUMMARY:Ptr (w)
 LOCATION:15/ 23A
-DESCRIPTION:Podstawy tribologii 80\nRodzaj zajęć: Wykład\nNumer zajęć: 2/7\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 81
+DESCRIPTION:Podstawy tribologii 83\nRodzaj zajęć: Wykład\nNumer zajęć: 2/7\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 84
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261023T075000Z
 DTEND:20261023T092500Z
 SUMMARY:Ptr (w)
 LOCATION:15/ 23A
-DESCRIPTION:Podstawy tribologii 80\nRodzaj zajęć: Wykład\nNumer zajęć: 3/7\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 81
+DESCRIPTION:Podstawy tribologii 83\nRodzaj zajęć: Wykład\nNumer zajęć: 3/7\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 84
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261030T085000Z
 DTEND:20261030T102500Z
 SUMMARY:Ptr (w)
 LOCATION:15/ 23A
-DESCRIPTION:Podstawy tribologii 80\nRodzaj zajęć: Wykład\nNumer zajęć: 4/7\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 81
+DESCRIPTION:Podstawy tribologii 83\nRodzaj zajęć: Wykład\nNumer zajęć: 4/7\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 84
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261106T085000Z
 DTEND:20261106T102500Z
 SUMMARY:Ptr (w)
 LOCATION:15/ 23A
-DESCRIPTION:Podstawy tribologii 80\nRodzaj zajęć: Wykład\nNumer zajęć: 5/7\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 81
+DESCRIPTION:Podstawy tribologii 83\nRodzaj zajęć: Wykład\nNumer zajęć: 5/7\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 84
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261113T085000Z
 DTEND:20261113T102500Z
 SUMMARY:Ptr (w)
 LOCATION:15/ 23A
-DESCRIPTION:Podstawy tribologii 80\nRodzaj zajęć: Wykład\nNumer zajęć: 6/7\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 81
+DESCRIPTION:Podstawy tribologii 83\nRodzaj zajęć: Wykład\nNumer zajęć: 6/7\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 84
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261120T085000Z
@@ -3676,21 +3690,21 @@ DTSTART:20261204T085000Z
 DTEND:20261204T102500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 40/55\nProwadzący: mgr Pszczoła Grzegorz 107
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 42/57\nProwadzący: mgr Pszczoła Grzegorz 110
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261211T085000Z
 DTEND:20261211T102500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 41/55\nProwadzący: mgr Pszczoła Grzegorz 107
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 43/57\nProwadzący: mgr Pszczoła Grzegorz 110
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261218T085000Z
 DTEND:20261218T102500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 42/55\nProwadzący: mgr Pszczoła Grzegorz 107
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 44/57\nProwadzący: mgr Pszczoła Grzegorz 110
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261225T085000Z
@@ -3711,7 +3725,7 @@ DTSTART:20260108T085000Z
 DTEND:20260108T102500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 43/55\nProwadzący: mgr Pszczoła Grzegorz 107
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 45/57\nProwadzący: mgr Pszczoła Grzegorz 110
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260212T085000Z
@@ -3739,7 +3753,7 @@ DTSTART:20260305T085000Z
 DTEND:20260305T102500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 30/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 28/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260312T085000Z
@@ -3753,7 +3767,7 @@ DTSTART:20260319T085000Z
 DTEND:20260319T102500Z
 SUMMARY:SzS (ć)
 LOCATION:
-DESCRIPTION:Szkolenie strzeleckie 91\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 13/16
+DESCRIPTION:Szkolenie strzeleckie 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 13/16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260326T085000Z
@@ -3767,49 +3781,49 @@ DTSTART:20260402T075000Z
 DTEND:20260402T092500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 31/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 29/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260409T075000Z
 DTEND:20260409T092500Z
-SUMMARY:SSW 
+SUMMARY:OPBMR (ć)
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 32/87
+DESCRIPTION:Obrona przed bronią masowego rażenia 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 8/9\nProwadzący: gen. bryg. mgr inż. Stocki Jarosław 33
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260416T075000Z
 DTEND:20260416T092500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 33/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 30/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260430T075000Z
 DTEND:20260430T092500Z
 SUMMARY:SzS (ć)
 LOCATION:
-DESCRIPTION:Szkolenie strzeleckie 91\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 14/16
+DESCRIPTION:Szkolenie strzeleckie 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 14/16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260507T075000Z
 DTEND:20260507T092500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 34/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 31/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260514T075000Z
 DTEND:20260514T092500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 35/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 32/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260521T075000Z
 DTEND:20260521T092500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 36/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 33/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260528T075000Z
@@ -3830,70 +3844,70 @@ DTSTART:20260611T075000Z
 DTEND:20260611T092500Z
 SUMMARY:SzS (ć)
 LOCATION:
-DESCRIPTION:Szkolenie strzeleckie 91\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 15/16
+DESCRIPTION:Szkolenie strzeleckie 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 15/16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260618T075000Z
 DTEND:20260618T092500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 37/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 34/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261002T094000Z
 DTEND:20261002T111500Z
 SUMMARY:Par (w)
 LOCATION:6/ 23A
-DESCRIPTION:Podstawy automatyki i robotyki 50\nRodzaj zajęć: Wykład\nNumer zajęć: 1/8\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 51
+DESCRIPTION:Podstawy automatyki i robotyki 53\nRodzaj zajęć: Wykład\nNumer zajęć: 1/8\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 54
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261009T094000Z
 DTEND:20261009T111500Z
 SUMMARY:Par (w)
 LOCATION:6/ 23A
-DESCRIPTION:Podstawy automatyki i robotyki 50\nRodzaj zajęć: Wykład\nNumer zajęć: 2/8\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 51
+DESCRIPTION:Podstawy automatyki i robotyki 53\nRodzaj zajęć: Wykład\nNumer zajęć: 2/8\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 54
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261016T094000Z
 DTEND:20261016T111500Z
 SUMMARY:Par (w)
 LOCATION:6/ 23A
-DESCRIPTION:Podstawy automatyki i robotyki 50\nRodzaj zajęć: Wykład\nNumer zajęć: 3/8\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 51
+DESCRIPTION:Podstawy automatyki i robotyki 53\nRodzaj zajęć: Wykład\nNumer zajęć: 3/8\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 54
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261023T094000Z
 DTEND:20261023T111500Z
 SUMMARY:Ptr (w)
 LOCATION:15/ 23A
-DESCRIPTION:Podstawy tribologii 80\nRodzaj zajęć: Wykład\nNumer zajęć: 7/7\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 81
+DESCRIPTION:Podstawy tribologii 83\nRodzaj zajęć: Wykład\nNumer zajęć: 7/7\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 84
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261030T104000Z
 DTEND:20261030T121500Z
 SUMMARY:Par (w)
 LOCATION:6/ 23A
-DESCRIPTION:Podstawy automatyki i robotyki 50\nRodzaj zajęć: Wykład\nNumer zajęć: 4/8\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 51
+DESCRIPTION:Podstawy automatyki i robotyki 53\nRodzaj zajęć: Wykład\nNumer zajęć: 4/8\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 54
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261106T104000Z
 DTEND:20261106T121500Z
 SUMMARY:Par (w)
 LOCATION:6/ 23A
-DESCRIPTION:Podstawy automatyki i robotyki 50\nRodzaj zajęć: Wykład\nNumer zajęć: 5/8\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 51
+DESCRIPTION:Podstawy automatyki i robotyki 53\nRodzaj zajęć: Wykład\nNumer zajęć: 5/8\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 54
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261113T104000Z
 DTEND:20261113T121500Z
 SUMMARY:Par (w)
 LOCATION:6/ 23A
-DESCRIPTION:Podstawy automatyki i robotyki 50\nRodzaj zajęć: Wykład\nNumer zajęć: 6/8\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 51
+DESCRIPTION:Podstawy automatyki i robotyki 53\nRodzaj zajęć: Wykład\nNumer zajęć: 6/8\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 54
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261120T104000Z
 DTEND:20261120T121500Z
 SUMMARY:Par (w)
 LOCATION:6/ 23A
-DESCRIPTION:Podstawy automatyki i robotyki 50\nRodzaj zajęć: Wykład\nNumer zajęć: 7/8\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 51
+DESCRIPTION:Podstawy automatyki i robotyki 53\nRodzaj zajęć: Wykład\nNumer zajęć: 7/8\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 54
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261127T104000Z
@@ -3907,14 +3921,14 @@ DTSTART:20261204T104000Z
 DTEND:20261204T121500Z
 SUMMARY:Par (w)
 LOCATION:6/ 23A
-DESCRIPTION:Podstawy automatyki i robotyki 50\nRodzaj zajęć: Wykład\nNumer zajęć: 8/8\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 51
+DESCRIPTION:Podstawy automatyki i robotyki 53\nRodzaj zajęć: Wykład\nNumer zajęć: 8/8\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 54
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261211T104000Z
 DTEND:20261211T121500Z
 SUMMARY:Ptr (L)
 LOCATION:4d/ 19; 3d/ 19
-DESCRIPTION:Podstawy tribologii 80\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5/6
+DESCRIPTION:Podstawy tribologii 83\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261218T104000Z
@@ -3942,7 +3956,7 @@ DTSTART:20260205T104000Z
 DTEND:20260205T121500Z
 SUMMARY:Par (Zp. Ćw)
 LOCATION:2/ 23A
-DESCRIPTION:Podstawy automatyki i robotyki 50\nRodzaj zajęć: (Zp. Ćw)\nNumer zajęć: 1/1\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 51
+DESCRIPTION:Podstawy automatyki i robotyki 53\nRodzaj zajęć: (Zp. Ćw)\nNumer zajęć: 1/1\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 54
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260212T104000Z
@@ -3970,21 +3984,21 @@ DTSTART:20260305T104000Z
 DTEND:20260305T121500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 44/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 46/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260312T104000Z
 DTEND:20260312T121500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 45/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 47/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260319T104000Z
 DTEND:20260319T121500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 46/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 48/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260326T104000Z
@@ -3998,49 +4012,49 @@ DTSTART:20260402T094000Z
 DTEND:20260402T111500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 47/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 49/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260409T094000Z
 DTEND:20260409T111500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 48/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 50/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260416T094000Z
 DTEND:20260416T111500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 49/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 51/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260430T094000Z
 DTEND:20260430T111500Z
 SUMMARY:SzS (ć)
 LOCATION:
-DESCRIPTION:Szkolenie strzeleckie 91\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 16/16
+DESCRIPTION:Szkolenie strzeleckie 94\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 16/16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260507T094000Z
 DTEND:20260507T111500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 50/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 52/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260514T094000Z
 DTEND:20260514T111500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 51/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 53/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260521T094000Z
 DTEND:20260521T111500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 52/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 54/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260528T094000Z
@@ -4054,42 +4068,42 @@ DTSTART:20260604T094000Z
 DTEND:20260604T111500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 53/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 55/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260611T094000Z
 DTEND:20260611T111500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 54/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 56/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260618T094000Z
 DTEND:20260618T111500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 104\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 55/55
+DESCRIPTION:Wychowanie fizyczne 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 57/57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261023T113000Z
 DTEND:20261023T130500Z
 SUMMARY:Płe (L)
 LOCATION:16/ 19; 17/ 19
-DESCRIPTION:Płyny eksploatacyjne 41\nRodzaj zajęć: Laboratorium\nNumer zajęć: 1/4
+DESCRIPTION:Płyny eksploatacyjne 44\nRodzaj zajęć: Laboratorium\nNumer zajęć: 1/4
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261030T123000Z
 DTEND:20261030T140500Z
 SUMMARY:Płe (L)
 LOCATION:16/ 19; 17/ 19
-DESCRIPTION:Płyny eksploatacyjne 41\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/4
+DESCRIPTION:Płyny eksploatacyjne 44\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/4
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261120T123000Z
 DTEND:20261120T140500Z
 SUMMARY:Par (ć)
 LOCATION:3/ 23A
-DESCRIPTION:Podstawy automatyki i robotyki 50\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/3\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 51
+DESCRIPTION:Podstawy automatyki i robotyki 53\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/3\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 54
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261127T123000Z
@@ -4110,7 +4124,7 @@ DTSTART:20261211T123000Z
 DTEND:20261211T140500Z
 SUMMARY:Ptr (L)
 LOCATION:4d/ 19; 3d/ 19
-DESCRIPTION:Podstawy tribologii 80\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6/6
+DESCRIPTION:Podstawy tribologii 83\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261225T123000Z
@@ -4138,7 +4152,7 @@ DTSTART:20260205T123000Z
 DTEND:20260205T140500Z
 SUMMARY:Płe (Zp/lab.)
 LOCATION:16/ 19; 17/ 19
-DESCRIPTION:Płyny eksploatacyjne 41\nRodzaj zajęć: (Zp/lab.)\nNumer zajęć: 1/1
+DESCRIPTION:Płyny eksploatacyjne 44\nRodzaj zajęć: (Zp/lab.)\nNumer zajęć: 1/1
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260212T123000Z
@@ -4173,14 +4187,14 @@ DTSTART:20260312T123000Z
 DTEND:20260312T140500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 38/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 35/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260319T123000Z
 DTEND:20260319T140500Z
-SUMMARY:SSW 
+SUMMARY:OPBMR (w)
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 39/87
+DESCRIPTION:Obrona przed bronią masowego rażenia 32\nRodzaj zajęć: Wykład\nNumer zajęć: 1/1\nProwadzący: gen. bryg. mgr inż. Stocki Jarosław 33
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260326T123000Z
@@ -4194,21 +4208,21 @@ DTSTART:20260402T113000Z
 DTEND:20260402T130500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 40/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 36/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260409T113000Z
 DTEND:20260409T130500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 41/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 37/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260416T113000Z
 DTEND:20260416T130500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 42/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 38/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260430T113000Z
@@ -4222,21 +4236,21 @@ DTSTART:20260507T113000Z
 DTEND:20260507T130500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 43/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 39/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260514T113000Z
 DTEND:20260514T130500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 44/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 40/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260521T113000Z
 DTEND:20260521T130500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 45/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 41/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260528T113000Z
@@ -4250,35 +4264,35 @@ DTSTART:20260604T113000Z
 DTEND:20260604T130500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 46/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 42/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260611T113000Z
 DTEND:20260611T130500Z
-SUMMARY:SSW 
+SUMMARY:OPBMR (ć)
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 47/87
+DESCRIPTION:Obrona przed bronią masowego rażenia 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 9/9\nProwadzący: gen. bryg. mgr inż. Stocki Jarosław 33
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260618T113000Z
 DTEND:20260618T130500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 48/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 43/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261023T140000Z
 DTEND:20261023T153500Z
 SUMMARY:Płe (L)
 LOCATION:16/ 19; 17/ 19
-DESCRIPTION:Płyny eksploatacyjne 41\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3/4
+DESCRIPTION:Płyny eksploatacyjne 44\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3/4
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261030T150000Z
 DTEND:20261030T163500Z
 SUMMARY:Płe (L)
 LOCATION:16/ 19; 17/ 19
-DESCRIPTION:Płyny eksploatacyjne 41\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4/4
+DESCRIPTION:Płyny eksploatacyjne 44\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4/4
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261127T150000Z
@@ -4341,21 +4355,21 @@ DTSTART:20260305T150000Z
 DTEND:20260305T163500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 49/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 44/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260312T150000Z
 DTEND:20260312T163500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 50/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 45/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260319T150000Z
 DTEND:20260319T163500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 51/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 46/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260326T150000Z
@@ -4369,49 +4383,49 @@ DTSTART:20260402T140000Z
 DTEND:20260402T153500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 52/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 47/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260409T140000Z
 DTEND:20260409T153500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 53/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 48/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260416T140000Z
 DTEND:20260416T153500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 54/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 49/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260430T140000Z
 DTEND:20260430T153500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 55/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 50/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260507T140000Z
 DTEND:20260507T153500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 56/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 51/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260514T140000Z
 DTEND:20260514T153500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 57/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 52/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260521T140000Z
 DTEND:20260521T153500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 58/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 53/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260528T140000Z
@@ -4425,21 +4439,21 @@ DTSTART:20260604T140000Z
 DTEND:20260604T153500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 59/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 54/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260611T140000Z
 DTEND:20260611T153500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 60/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 55/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260618T140000Z
 DTEND:20260618T153500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 61/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 56/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261127T165000Z
@@ -4495,21 +4509,21 @@ DTSTART:20260305T165000Z
 DTEND:20260305T182500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 62/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 57/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260312T165000Z
 DTEND:20260312T182500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 63/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 58/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260319T165000Z
 DTEND:20260319T182500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 64/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 59/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260326T165000Z
@@ -4523,49 +4537,49 @@ DTSTART:20260402T155000Z
 DTEND:20260402T172500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 65/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 60/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260409T155000Z
 DTEND:20260409T172500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 66/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 61/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260416T155000Z
 DTEND:20260416T172500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 67/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 62/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260430T155000Z
 DTEND:20260430T172500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 68/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 63/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260507T155000Z
 DTEND:20260507T172500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 69/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 64/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260514T155000Z
 DTEND:20260514T172500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 70/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 65/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260521T155000Z
 DTEND:20260521T172500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 71/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 66/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260528T155000Z
@@ -4579,21 +4593,21 @@ DTSTART:20260604T155000Z
 DTEND:20260604T172500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 72/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 67/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260611T155000Z
 DTEND:20260611T172500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 73/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 68/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260618T155000Z
 DTEND:20260618T172500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 74/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 69/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261127T184000Z
@@ -4649,21 +4663,21 @@ DTSTART:20260305T184000Z
 DTEND:20260305T201500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 75/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 70/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260312T184000Z
 DTEND:20260312T201500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 76/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 71/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260319T184000Z
 DTEND:20260319T201500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 77/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 72/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260326T184000Z
@@ -4677,49 +4691,49 @@ DTSTART:20260402T174000Z
 DTEND:20260402T191500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 78/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 73/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260409T174000Z
 DTEND:20260409T191500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 79/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 74/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260416T174000Z
 DTEND:20260416T191500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 80/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 75/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260430T174000Z
 DTEND:20260430T191500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 81/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 76/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260507T174000Z
 DTEND:20260507T191500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 82/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 77/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260514T174000Z
 DTEND:20260514T191500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 83/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 78/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260521T174000Z
 DTEND:20260521T191500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 84/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 79/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260528T174000Z
@@ -4733,21 +4747,21 @@ DTSTART:20260604T174000Z
 DTEND:20260604T191500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 85/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 80/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260611T174000Z
 DTEND:20260611T191500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 86/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 81/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260618T174000Z
 DTEND:20260618T191500Z
 SUMMARY:SSW 
 LOCATION:
-DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 87/87
+DESCRIPTION:SSW\nRodzaj zajęć: -\nNumer zajęć: 82/82
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261031T070000Z
@@ -4824,28 +4838,28 @@ DTSTART:20261003T075000Z
 DTEND:20261003T092500Z
 SUMMARY:XWF (ć)
 LOCATION:
-DESCRIPTION:XWychowanie fizyczne 109\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/14
+DESCRIPTION:XWychowanie fizyczne 112\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261010T075000Z
 DTEND:20261010T092500Z
 SUMMARY:XWF (ć)
 LOCATION:
-DESCRIPTION:XWychowanie fizyczne 109\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/14
+DESCRIPTION:XWychowanie fizyczne 112\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261017T075000Z
 DTEND:20261017T092500Z
 SUMMARY:XWF (ć)
 LOCATION:
-DESCRIPTION:XWychowanie fizyczne 109\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/14
+DESCRIPTION:XWychowanie fizyczne 112\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261024T075000Z
 DTEND:20261024T092500Z
 SUMMARY:XWF (ć)
 LOCATION:
-DESCRIPTION:XWychowanie fizyczne 109\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/14
+DESCRIPTION:XWychowanie fizyczne 112\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261031T085000Z
@@ -4859,49 +4873,49 @@ DTSTART:20261107T085000Z
 DTEND:20261107T102500Z
 SUMMARY:XWF (ć)
 LOCATION:
-DESCRIPTION:XWychowanie fizyczne 109\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/14
+DESCRIPTION:XWychowanie fizyczne 112\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261114T085000Z
 DTEND:20261114T102500Z
 SUMMARY:XWF (ć)
 LOCATION:
-DESCRIPTION:XWychowanie fizyczne 109\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6/14
+DESCRIPTION:XWychowanie fizyczne 112\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261121T085000Z
 DTEND:20261121T102500Z
 SUMMARY:XWF (ć)
 LOCATION:
-DESCRIPTION:XWychowanie fizyczne 109\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 7/14
+DESCRIPTION:XWychowanie fizyczne 112\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 7/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261128T085000Z
 DTEND:20261128T102500Z
 SUMMARY:XWF (ć)
 LOCATION:
-DESCRIPTION:XWychowanie fizyczne 109\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 8/14
+DESCRIPTION:XWychowanie fizyczne 112\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 8/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261205T085000Z
 DTEND:20261205T102500Z
 SUMMARY:XWF (ć)
 LOCATION:
-DESCRIPTION:XWychowanie fizyczne 109\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 9/14
+DESCRIPTION:XWychowanie fizyczne 112\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 9/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261212T085000Z
 DTEND:20261212T102500Z
 SUMMARY:XWF (ć)
 LOCATION:
-DESCRIPTION:XWychowanie fizyczne 109\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 10/14
+DESCRIPTION:XWychowanie fizyczne 112\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 10/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261219T085000Z
 DTEND:20261219T102500Z
 SUMMARY:XWF (ć)
 LOCATION:
-DESCRIPTION:XWychowanie fizyczne 109\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 11/14
+DESCRIPTION:XWychowanie fizyczne 112\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 11/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261226T085000Z
@@ -4922,21 +4936,21 @@ DTSTART:20260109T085000Z
 DTEND:20260109T102500Z
 SUMMARY:XWF (ć)
 LOCATION:
-DESCRIPTION:XWychowanie fizyczne 109\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 12/14
+DESCRIPTION:XWychowanie fizyczne 112\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 12/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260116T085000Z
 DTEND:20260116T102500Z
 SUMMARY:XWF (ć)
 LOCATION:
-DESCRIPTION:XWychowanie fizyczne 109\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 13/14
+DESCRIPTION:XWychowanie fizyczne 112\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 13/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260123T085000Z
 DTEND:20260123T102500Z
 SUMMARY:XWF (ć)
 LOCATION:
-DESCRIPTION:XWychowanie fizyczne 109\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 14/14
+DESCRIPTION:XWychowanie fizyczne 112\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 14/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260206T085000Z
