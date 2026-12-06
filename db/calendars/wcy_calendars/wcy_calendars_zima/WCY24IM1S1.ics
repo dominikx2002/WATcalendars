@@ -863,13 +863,6 @@ LOCATION:120 65
 DESCRIPTION:Podstawy zabezpieczeń sieci\nRodzaj zajęć: Laboratorium\nNumer zajęć: 7\nProwadzący: mgr inż. Łukasz Laszko
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261204T114000
-DTEND;TZID=Europe/Warsaw:20261204T131500
-SUMMARY:PSy (w)
-LOCATION:316 S
-DESCRIPTION:Podstawy symulacji\nRodzaj zajęć: Wykład\nNumer zajęć: 5\nProwadzący: dr hab. inż. Andrzej Najgebauer
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261204T175000
 DTEND;TZID=Europe/Warsaw:20261204T192500
 SUMMARY:PZiP (w)
@@ -980,6 +973,13 @@ DTEND;TZID=Europe/Warsaw:20261214T173500
 SUMMARY:PZS (L)
 LOCATION:120 65
 DESCRIPTION:Podstawy zabezpieczeń sieci\nRodzaj zajęć: Laboratorium\nNumer zajęć: 9\nProwadzący: mgr inż. Łukasz Laszko
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20261215T080000
+DTEND;TZID=Europe/Warsaw:20261215T093500
+SUMMARY:PSy (w)
+LOCATION:316 S
+DESCRIPTION:Podstawy symulacji\nRodzaj zajęć: Wykład\nNumer zajęć: 5\nProwadzący: dr hab. inż. Andrzej Najgebauer
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261216T080000
