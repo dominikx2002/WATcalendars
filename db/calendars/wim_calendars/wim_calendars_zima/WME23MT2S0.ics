@@ -704,11 +704,11 @@ LOCATION:2/ 68
 DESCRIPTION:Prawo transportowe 49\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/8\nProwadzący: dr inż. Chojnowski Janusz 50
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261207T150000Z
-DTEND:20261207T163500Z
-SUMMARY:Pdm (ć)
-LOCATION:3/ 23A
-DESCRIPTION:Podstawy dynamiki maszyn 40\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/4\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 41
+DTSTART:20261214T150000Z
+DTEND:20261214T163500Z
+SUMMARY:Mr 
+LOCATION:2/ 23A
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 5/30\nProwadzący: dr inż. Wieczorek Marcin 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261228T150000Z
@@ -974,42 +974,42 @@ DTSTART:20261006T075000Z
 DTEND:20261006T092500Z
 SUMMARY:Mr 
 LOCATION:5/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 5/30\nProwadzący: dr inż. Pankiewicz Bolesław 3
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 6/30\nProwadzący: dr inż. Pankiewicz Bolesław 3
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261013T075000Z
 DTEND:20261013T092500Z
 SUMMARY:Mr 
 LOCATION:5/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 6/30\nProwadzący: dr inż. Pankiewicz Bolesław 3
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 7/30\nProwadzący: dr inż. Pankiewicz Bolesław 3
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261020T075000Z
 DTEND:20261020T092500Z
 SUMMARY:Mr 
 LOCATION:5/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 7/30\nProwadzący: dr inż. Pankiewicz Bolesław 3
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 8/30\nProwadzący: dr inż. Pankiewicz Bolesław 3
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261027T085000Z
 DTEND:20261027T102500Z
 SUMMARY:Mr 
 LOCATION:5/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 8/30\nProwadzący: dr inż. Pankiewicz Bolesław 3
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 9/30\nProwadzący: dr inż. Pankiewicz Bolesław 3
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261103T085000Z
 DTEND:20261103T102500Z
 SUMMARY:Mr 
 LOCATION:5/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 9/30\nProwadzący: dr inż. Pankiewicz Bolesław 3
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 10/30\nProwadzący: dr inż. Pankiewicz Bolesław 3
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261110T085000Z
 DTEND:20261110T102500Z
 SUMMARY:Mr 
 LOCATION:5/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 10/30\nProwadzący: dr inż. Pankiewicz Bolesław 3
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 11/30\nProwadzący: dr inż. Pankiewicz Bolesław 3
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261117T085000Z
@@ -1051,7 +1051,7 @@ DTSTART:20261222T085000Z
 DTEND:20261222T102500Z
 SUMMARY:Mr 
 LOCATION:5/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 11/30\nProwadzący: dr inż. Wieczorek Marcin 2
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 12/30\nProwadzący: dr inż. Wieczorek Marcin 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261229T085000Z
@@ -1072,7 +1072,7 @@ DTSTART:20260112T085000Z
 DTEND:20260112T102500Z
 SUMMARY:Mr 
 LOCATION:5/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 12/30\nProwadzący: dr inż. Pankiewicz Bolesław 3
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 13/30\nProwadzący: dr inż. Pankiewicz Bolesław 3
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260119T085000Z
@@ -1086,14 +1086,14 @@ DTSTART:20260126T085000Z
 DTEND:20260126T102500Z
 SUMMARY:Mr 
 LOCATION:5/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 13/30\nProwadzący: dr inż. Pankiewicz Bolesław 3
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 14/30\nProwadzący: dr inż. Pankiewicz Bolesław 3
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260202T085000Z
 DTEND:20260202T102500Z
 SUMMARY:Mr 
 LOCATION:Zp/lab; 2/ 23A; PTW/ 28 HANGAR
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 14/30\nProwadzący: dr inż. Wieczorek Marcin 2
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 15/30\nProwadzący: dr inż. Wieczorek Marcin 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260209T085000Z
@@ -1233,7 +1233,7 @@ DTSTART:20260119T104000Z
 DTEND:20260119T121500Z
 SUMMARY:Mr 
 LOCATION:5/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 15/30\nProwadzący: dr inż. Pankiewicz Bolesław 3
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 16/30\nProwadzący: dr inż. Pankiewicz Bolesław 3
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260126T104000Z
@@ -1317,21 +1317,14 @@ DTSTART:20261201T123000Z
 DTEND:20261201T140500Z
 SUMMARY:Pdm (ć)
 LOCATION:7/ 23A
-DESCRIPTION:Podstawy dynamiki maszyn 40\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/4\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 41
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261208T123000Z
-DTEND:20261208T140500Z
-SUMMARY:Mr 
-LOCATION:5/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 16/30\nProwadzący: dr inż. Wieczorek Marcin 2
+DESCRIPTION:Podstawy dynamiki maszyn 40\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/4\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 41
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261215T123000Z
 DTEND:20261215T140500Z
 SUMMARY:Pdm (ć)
 LOCATION:2/ 23A
-DESCRIPTION:Podstawy dynamiki maszyn 40\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/4\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 41
+DESCRIPTION:Podstawy dynamiki maszyn 40\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/4\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 41
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261222T123000Z
@@ -3215,6 +3208,13 @@ DTEND:20261231T163500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 91/168
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260114T150000Z
+DTEND:20260114T163500Z
+SUMMARY:Pdm (ć)
+LOCATION:15/ 23A
+DESCRIPTION:Podstawy dynamiki maszyn 40\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/4\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 41
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260121T150000Z

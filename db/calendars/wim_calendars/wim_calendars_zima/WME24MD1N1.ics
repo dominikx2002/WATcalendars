@@ -741,9 +741,9 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261219T123000Z
 DTEND:20261219T140500Z
-SUMMARY:DiSRM (L)
-LOCATION:14/ 54A
-DESCRIPTION:Dynamika i symulacja ruchu maszyn 17\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3/7
+SUMMARY:UelM (w)
+LOCATION:42/ 54A
+DESCRIPTION:Urządzenia elektryczne i elektroniczne maszyn 76\nRodzaj zajęć: Wykład\nNumer zajęć: 1/5\nProwadzący: dr hab. inż.(prof. ucz.) Typiak Andrzej 77
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261226T123000Z
@@ -855,7 +855,7 @@ DTSTART:20261107T150000Z
 DTEND:20261107T163500Z
 SUMMARY:DiSRM (L)
 LOCATION:14/ 54A
-DESCRIPTION:Dynamika i symulacja ruchu maszyn 17\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4/7
+DESCRIPTION:Dynamika i symulacja ruchu maszyn 17\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3/7
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261114T150000Z
@@ -883,7 +883,7 @@ DTSTART:20261205T150000Z
 DTEND:20261205T163500Z
 SUMMARY:DiSRM (L)
 LOCATION:14/ 54A
-DESCRIPTION:Dynamika i symulacja ruchu maszyn 17\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5/7
+DESCRIPTION:Dynamika i symulacja ruchu maszyn 17\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4/7
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261212T150000Z
@@ -895,9 +895,9 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261219T150000Z
 DTEND:20261219T163500Z
-SUMMARY:DiSRM (L)
-LOCATION:14/ 54A
-DESCRIPTION:Dynamika i symulacja ruchu maszyn 17\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6/7
+SUMMARY:UelM (ć)
+LOCATION:42/ 54A
+DESCRIPTION:Urządzenia elektryczne i elektroniczne maszyn 76\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/4\nProwadzący: dr hab. inż.(prof. ucz.) Typiak Andrzej 77
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261226T150000Z
@@ -932,7 +932,7 @@ DTSTART:20260123T150000Z
 DTEND:20260123T163500Z
 SUMMARY:UelM (w)
 LOCATION:42/ 54A
-DESCRIPTION:Urządzenia elektryczne i elektroniczne maszyn 76\nRodzaj zajęć: Wykład\nNumer zajęć: 1/5\nProwadzący: dr hab. inż.(prof. ucz.) Typiak Andrzej 77
+DESCRIPTION:Urządzenia elektryczne i elektroniczne maszyn 76\nRodzaj zajęć: Wykład\nNumer zajęć: 2/5\nProwadzący: dr hab. inż.(prof. ucz.) Typiak Andrzej 77
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260206T150000Z
@@ -1009,7 +1009,7 @@ DTSTART:20261107T165000Z
 DTEND:20261107T182500Z
 SUMMARY:DiSRM (L)
 LOCATION:14/ 54A
-DESCRIPTION:Dynamika i symulacja ruchu maszyn 17\nRodzaj zajęć: Laboratorium\nNumer zajęć: 7/7
+DESCRIPTION:Dynamika i symulacja ruchu maszyn 17\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5/7
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261114T165000Z
@@ -1047,13 +1047,6 @@ LOCATION:42/ 20
 DESCRIPTION:Podstawy eksploatacji 42\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/4\nProwadzący: dr hab. inż.(prof. ucz.) Pszczółkowski Józef 43
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261219T165000Z
-DTEND:20261219T182500Z
-SUMMARY:UelM (w)
-LOCATION:42/ 54A
-DESCRIPTION:Urządzenia elektryczne i elektroniczne maszyn 76\nRodzaj zajęć: Wykład\nNumer zajęć: 2/5\nProwadzący: dr hab. inż.(prof. ucz.) Typiak Andrzej 77
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261226T165000Z
 DTEND:20261226T182500Z
 SUMMARY:I 
@@ -1086,7 +1079,7 @@ DTSTART:20260123T165000Z
 DTEND:20260123T182500Z
 SUMMARY:UelM (ć)
 LOCATION:42/ 54A
-DESCRIPTION:Urządzenia elektryczne i elektroniczne maszyn 76\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/4\nProwadzący: dr hab. inż.(prof. ucz.) Typiak Andrzej 77
+DESCRIPTION:Urządzenia elektryczne i elektroniczne maszyn 76\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/4\nProwadzący: dr hab. inż.(prof. ucz.) Typiak Andrzej 77
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260206T165000Z
@@ -1185,13 +1178,6 @@ DTEND:20261128T201500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 51/112
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261219T184000Z
-DTEND:20261219T201500Z
-SUMMARY:UelM (ć)
-LOCATION:42/ 54A
-DESCRIPTION:Urządzenia elektryczne i elektroniczne maszyn 76\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/4\nProwadzący: dr hab. inż.(prof. ucz.) Typiak Andrzej 77
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261226T184000Z
@@ -1782,6 +1768,13 @@ LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 85/112
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260110T123000Z
+DTEND:20260110T140500Z
+SUMMARY:DiSRM (L)
+LOCATION:14/ 54A
+DESCRIPTION:Dynamika i symulacja ruchu maszyn 17\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6/7
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260124T123000Z
 DTEND:20260124T140500Z
 SUMMARY:PLCp (L)
@@ -1899,6 +1892,13 @@ DTEND:20260103T163500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 93/112
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260110T150000Z
+DTEND:20260110T163500Z
+SUMMARY:DiSRM (L)
+LOCATION:14/ 54A
+DESCRIPTION:Dynamika i symulacja ruchu maszyn 17\nRodzaj zajęć: Laboratorium\nNumer zajęć: 7/7
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260207T150000Z

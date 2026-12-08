@@ -60,6 +60,13 @@ LOCATION:1/ 19
 DESCRIPTION:Calculations of field pipelines 12\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/10\nProwadzący: ppłk dr inż. Gocman Krzysztof 13
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20261221T070000Z
+DTEND:20261221T083500Z
+SUMMARY:OZWmps (P)
+LOCATION:5/ 19
+DESCRIPTION:Organizacja zaopatrywania wojsk w mps 41\nRodzaj zajęć: Projekt\nNumer zajęć: 2/10\nProwadzący: mgr inż. Szpak Roman 42
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20261228T070000Z
 DTEND:20261228T083500Z
 SUMMARY:I 
@@ -338,6 +345,13 @@ DTEND:20261130T121500Z
 SUMMARY:Mm. (w)
 LOCATION:09/ 54A
 DESCRIPTION:Modelowanie maszyn 27\nRodzaj zajęć: Wykład\nNumer zajęć: 7/11\nProwadzący: dr inż. Rubiec Arkadiusz 28
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261214T104000Z
+DTEND:20261214T121500Z
+SUMMARY:OZWmps (P)
+LOCATION:1/ 19
+DESCRIPTION:Organizacja zaopatrywania wojsk w mps 41\nRodzaj zajęć: Projekt\nNumer zajęć: 3/10\nProwadzący: mgr inż. Szpak Roman 42
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261221T104000Z
@@ -890,7 +904,7 @@ DTSTART:20261208T070000Z
 DTEND:20261208T083500Z
 SUMMARY:OZWmps (P)
 LOCATION:5/ 19
-DESCRIPTION:Organizacja zaopatrywania wojsk w mps 41\nRodzaj zajęć: Projekt\nNumer zajęć: 2/10\nProwadzący: mgr inż. Szpak Roman 42
+DESCRIPTION:Organizacja zaopatrywania wojsk w mps 41\nRodzaj zajęć: Projekt\nNumer zajęć: 4/10\nProwadzący: mgr inż. Szpak Roman 42
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261215T070000Z
@@ -925,21 +939,21 @@ DTSTART:20260112T070000Z
 DTEND:20260112T083500Z
 SUMMARY:OZWmps (P)
 LOCATION:5/ 19
-DESCRIPTION:Organizacja zaopatrywania wojsk w mps 41\nRodzaj zajęć: Projekt\nNumer zajęć: 3/10\nProwadzący: mgr inż. Szpak Roman 42
+DESCRIPTION:Organizacja zaopatrywania wojsk w mps 41\nRodzaj zajęć: Projekt\nNumer zajęć: 5/10\nProwadzący: mgr inż. Szpak Roman 42
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260119T070000Z
 DTEND:20260119T083500Z
 SUMMARY:OZWmps (P)
 LOCATION:5/ 19
-DESCRIPTION:Organizacja zaopatrywania wojsk w mps 41\nRodzaj zajęć: Projekt\nNumer zajęć: 4/10\nProwadzący: mgr inż. Szpak Roman 42
+DESCRIPTION:Organizacja zaopatrywania wojsk w mps 41\nRodzaj zajęć: Projekt\nNumer zajęć: 6/10\nProwadzący: mgr inż. Szpak Roman 42
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260126T070000Z
 DTEND:20260126T083500Z
 SUMMARY:OZWmps (P)
 LOCATION:5/ 19
-DESCRIPTION:Organizacja zaopatrywania wojsk w mps 41\nRodzaj zajęć: Projekt\nNumer zajęć: 5/10\nProwadzący: mgr inż. Szpak Roman 42
+DESCRIPTION:Organizacja zaopatrywania wojsk w mps 41\nRodzaj zajęć: Projekt\nNumer zajęć: 7/10\nProwadzący: mgr inż. Szpak Roman 42
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260202T070000Z
@@ -1016,7 +1030,7 @@ DTSTART:20261208T085000Z
 DTEND:20261208T102500Z
 SUMMARY:OZWmps (P)
 LOCATION:5/ 19
-DESCRIPTION:Organizacja zaopatrywania wojsk w mps 41\nRodzaj zajęć: Projekt\nNumer zajęć: 6/10\nProwadzący: mgr inż. Szpak Roman 42
+DESCRIPTION:Organizacja zaopatrywania wojsk w mps 41\nRodzaj zajęć: Projekt\nNumer zajęć: 8/10\nProwadzący: mgr inż. Szpak Roman 42
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261215T085000Z
@@ -1051,7 +1065,7 @@ DTSTART:20260112T085000Z
 DTEND:20260112T102500Z
 SUMMARY:OZWmps (P)
 LOCATION:5/ 19
-DESCRIPTION:Organizacja zaopatrywania wojsk w mps 41\nRodzaj zajęć: Projekt\nNumer zajęć: 7/10\nProwadzący: mgr inż. Szpak Roman 42
+DESCRIPTION:Organizacja zaopatrywania wojsk w mps 41\nRodzaj zajęć: Projekt\nNumer zajęć: 9/10\nProwadzący: mgr inż. Szpak Roman 42
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260119T085000Z
@@ -1817,13 +1831,6 @@ LOCATION:
 DESCRIPTION:Język angielski 19\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 29/30
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261223T085000Z
-DTEND:20261223T102500Z
-SUMMARY:OZWmps (P)
-LOCATION:5/ 19
-DESCRIPTION:Organizacja zaopatrywania wojsk w mps 41\nRodzaj zajęć: Projekt\nNumer zajęć: 8/10\nProwadzący: mgr inż. Szpak Roman 42
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261230T085000Z
 DTEND:20261230T102500Z
 SUMMARY:I 
@@ -2060,13 +2067,6 @@ DTEND:20261216T121500Z
 SUMMARY:WF (ć)
 LOCATION:
 DESCRIPTION:Wychowanie fizyczne 76\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 22/43\nProwadzący: mgr Jadczak Mariusz 77
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261223T104000Z
-DTEND:20261223T121500Z
-SUMMARY:OZWmps (P)
-LOCATION:5/ 19
-DESCRIPTION:Organizacja zaopatrywania wojsk w mps 41\nRodzaj zajęć: Projekt\nNumer zajęć: 9/10\nProwadzący: mgr inż. Szpak Roman 42
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261230T104000Z

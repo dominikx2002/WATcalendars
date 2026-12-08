@@ -32,6 +32,13 @@ LOCATION:3/ 54
 DESCRIPTION:Wprowadzenie do technik biomedycznych 73\nRodzaj zajęć: Seminarium\nNumer zajęć: 1/6\nProwadzący: dr Trębińska-Stryjewska Alicja 74
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20261214T070000Z
+DTEND:20261214T083500Z
+SUMMARY:Fiz.C (w)
+LOCATION:
+DESCRIPTION:Fizjologia człowieka 15\nRodzaj zajęć: Wykład\nNumer zajęć: 1/10\nProwadzący: dr Nowak-Stępniowska Agata 16
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20261228T070000Z
 DTEND:20261228T083500Z
 SUMMARY:I 
@@ -855,7 +862,7 @@ DTSTART:20261006T094000Z
 DTEND:20261006T111500Z
 SUMMARY:Fiz.C (w)
 LOCATION:52/ 62
-DESCRIPTION:Fizjologia człowieka 15\nRodzaj zajęć: Wykład\nNumer zajęć: 1/10\nProwadzący: dr Nowak-Stępniowska Agata 16
+DESCRIPTION:Fizjologia człowieka 15\nRodzaj zajęć: Wykład\nNumer zajęć: 2/10\nProwadzący: dr Nowak-Stępniowska Agata 16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261020T094000Z
@@ -883,7 +890,7 @@ DTSTART:20261110T104000Z
 DTEND:20261110T121500Z
 SUMMARY:Fiz.C (w)
 LOCATION:52/ 62
-DESCRIPTION:Fizjologia człowieka 15\nRodzaj zajęć: Wykład\nNumer zajęć: 2/10\nProwadzący: dr Nowak-Stępniowska Agata 16
+DESCRIPTION:Fizjologia człowieka 15\nRodzaj zajęć: Wykład\nNumer zajęć: 3/10\nProwadzący: dr Nowak-Stępniowska Agata 16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261117T104000Z
@@ -905,13 +912,6 @@ DTEND:20261201T121500Z
 SUMMARY:Mt 
 LOCATION:3/ 54
 DESCRIPTION:Mt\nRodzaj zajęć: -\nNumer zajęć: 12/19\nProwadzący: dr inż. Węgłowska Dorota 7
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261208T104000Z
-DTEND:20261208T121500Z
-SUMMARY:Fiz.C (w)
-LOCATION:52/ 62
-DESCRIPTION:Fizjologia człowieka 15\nRodzaj zajęć: Wykład\nNumer zajęć: 3/10\nProwadzący: dr Nowak-Stępniowska Agata 16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261215T104000Z
@@ -1873,6 +1873,13 @@ LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 51/140
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260107T070000Z
+DTEND:20260107T083500Z
+SUMMARY:Bchm (ć)
+LOCATION:
+DESCRIPTION:Biochemia 6\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 7/7\nProwadzący: dr inż. Węgłowska Dorota 7
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260114T070000Z
 DTEND:20260114T083500Z
 SUMMARY:WdTB (S)
@@ -2298,13 +2305,6 @@ DTEND:20261231T163500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 63/140
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20260107T150000Z
-DTEND:20260107T163500Z
-SUMMARY:Bchm (ć)
-LOCATION:
-DESCRIPTION:Biochemia 6\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 7/7\nProwadzący: dr inż. Węgłowska Dorota 7
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260114T150000Z

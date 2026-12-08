@@ -74,18 +74,11 @@ LOCATION:
 DESCRIPTION:Wychowanie fizyczne 57\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 9/15
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261214T070000Z
-DTEND:20261214T083500Z
-SUMMARY:WF (ć)
-LOCATION:
-DESCRIPTION:Wychowanie fizyczne 57\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 10/15
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261221T070000Z
 DTEND:20261221T083500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 57\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 11/15
+DESCRIPTION:Wychowanie fizyczne 57\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 10/15
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261228T070000Z
@@ -106,21 +99,21 @@ DTSTART:20260111T070000Z
 DTEND:20260111T083500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 57\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 12/15
+DESCRIPTION:Wychowanie fizyczne 57\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 11/15
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260118T070000Z
 DTEND:20260118T083500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 57\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 13/15
+DESCRIPTION:Wychowanie fizyczne 57\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 12/15
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260125T070000Z
 DTEND:20260125T083500Z
 SUMMARY:WF (ć)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 57\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 14/15
+DESCRIPTION:Wychowanie fizyczne 57\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 13/15
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260329T060000Z
@@ -702,6 +695,13 @@ DTEND:20260105T083500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 23/175
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260112T070000Z
+DTEND:20260112T083500Z
+SUMMARY:WF (ć)
+LOCATION:
+DESCRIPTION:Wychowanie fizyczne 57\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 14/15
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260119T070000Z

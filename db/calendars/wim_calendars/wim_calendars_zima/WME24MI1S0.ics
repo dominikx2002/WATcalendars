@@ -1793,7 +1793,7 @@ DTSTART:20261028T070000Z
 DTEND:20261028T083500Z
 SUMMARY:ZŻWAT (ć)
 LOCATION:
-DESCRIPTION:Zbiórka żołnierzy WAT 131\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/6
+DESCRIPTION:Zbiórka żołnierzy WAT 132\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261104T070000Z
@@ -1835,7 +1835,7 @@ DTSTART:20261216T070000Z
 DTEND:20261216T083500Z
 SUMMARY:ZŻWAT (ć)
 LOCATION:
-DESCRIPTION:Zbiórka żołnierzy WAT 131\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/6
+DESCRIPTION:Zbiórka żołnierzy WAT 132\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261223T070000Z
@@ -1863,7 +1863,7 @@ DTSTART:20260113T070000Z
 DTEND:20260113T083500Z
 SUMMARY:ZŻWAT (ć)
 LOCATION:
-DESCRIPTION:Zbiórka żołnierzy WAT 131\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/6
+DESCRIPTION:Zbiórka żołnierzy WAT 132\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260120T070000Z
@@ -1919,7 +1919,7 @@ DTSTART:20260324T070000Z
 DTEND:20260324T083500Z
 SUMMARY:ZŻWAT (ć)
 LOCATION:
-DESCRIPTION:Zbiórka żołnierzy WAT 131\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/6
+DESCRIPTION:Zbiórka żołnierzy WAT 132\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260414T060000Z
@@ -1940,7 +1940,7 @@ DTSTART:20260616T060000Z
 DTEND:20260616T073500Z
 SUMMARY:ZŻWAT (ć)
 LOCATION:
-DESCRIPTION:Zbiórka żołnierzy WAT 131\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/6
+DESCRIPTION:Zbiórka żołnierzy WAT 132\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260930T075000Z
@@ -2437,14 +2437,14 @@ DTSTART:20261209T150000Z
 DTEND:20261209T163500Z
 SUMMARY:WF (w)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 118\nRodzaj zajęć: Wykład\nNumer zajęć: 1/5
+DESCRIPTION:Wychowanie fizyczne 118\nRodzaj zajęć: Wykład\nNumer zajęć: 1/5\nProwadzący: dr inż. (prof. ucz.) Żuchowski Andrzej 2; ppłk mgr Lasak Michał 21; dr inż. (prof. ucz.) Żuchowski Andrzej; mjr mgr Nawalicki Piotr 11
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261216T150000Z
 DTEND:20261216T163500Z
 SUMMARY:WF (w)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 118\nRodzaj zajęć: Wykład\nNumer zajęć: 2/5
+DESCRIPTION:Wychowanie fizyczne 118\nRodzaj zajęć: Wykład\nNumer zajęć: 2/5\nProwadzący: ppłk mgr Lasak Michał 21; dr inż. (prof. ucz.) Żuchowski Andrzej 2; mjr mgr Nawalicki Piotr 11
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261223T150000Z
@@ -2472,21 +2472,21 @@ DTSTART:20260113T150000Z
 DTEND:20260113T163500Z
 SUMMARY:WF (w)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 118\nRodzaj zajęć: Wykład\nNumer zajęć: 3/5
+DESCRIPTION:Wychowanie fizyczne 118\nRodzaj zajęć: Wykład\nNumer zajęć: 3/5\nProwadzący: ppłk mgr Lasak Michał 21; dr inż. (prof. ucz.) Żuchowski Andrzej 2; mjr mgr Nawalicki Piotr 11
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260120T150000Z
 DTEND:20260120T163500Z
 SUMMARY:WF (w)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 118\nRodzaj zajęć: Wykład\nNumer zajęć: 4/5
+DESCRIPTION:Wychowanie fizyczne 118\nRodzaj zajęć: Wykład\nNumer zajęć: 4/5\nProwadzący: ppłk mgr Lasak Michał 21; dr inż. (prof. ucz.) Żuchowski Andrzej 2; mjr mgr Nawalicki Piotr 11
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260127T150000Z
 DTEND:20260127T163500Z
 SUMMARY:WF (w)
 LOCATION:
-DESCRIPTION:Wychowanie fizyczne 118\nRodzaj zajęć: Wykład\nNumer zajęć: 5/5
+DESCRIPTION:Wychowanie fizyczne 118\nRodzaj zajęć: Wykład\nNumer zajęć: 5/5\nProwadzący: ppłk mgr Lasak Michał 21; dr inż. (prof. ucz.) Żuchowski Andrzej 2; mjr mgr Nawalicki Piotr 11
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260203T150000Z
@@ -3280,13 +3280,6 @@ LOCATION:09/ 54A
 DESCRIPTION:Maszyny fortyfikacyjno-drogowe 26\nRodzaj zajęć: Projekt\nNumer zajęć: 7/7\nProwadzący: dr inż. Muszyński Tomasz 27
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20260204T123000Z
-DTEND:20260204T140500Z
-SUMMARY:Par (Zp. Ćw)
-LOCATION:2/ 23A
-DESCRIPTION:Podstawy automatyki i robotyki 56\nRodzaj zajęć: (Zp. Ćw)\nNumer zajęć: 1/1\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 57
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20260211T123000Z
 DTEND:20260211T140500Z
 SUMMARY:Sz.-CSz 
@@ -3371,6 +3364,13 @@ LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 56/140
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260107T150000Z
+DTEND:20260107T163500Z
+SUMMARY:Ptr (L)
+LOCATION:4d/ 19; 3d/ 19
+DESCRIPTION:Podstawy tribologii 87\nRodzaj zajęć: Laboratorium\nNumer zajęć: 8/9
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260204T150000Z
 DTEND:20260204T163500Z
 SUMMARY:SEzas. 
@@ -3446,6 +3446,13 @@ DTEND:20261231T182500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 59/140
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260107T165000Z
+DTEND:20260107T182500Z
+SUMMARY:Ptr (L)
+LOCATION:4d/ 19; 3d/ 19
+DESCRIPTION:Podstawy tribologii 87\nRodzaj zajęć: Laboratorium\nNumer zajęć: 9/9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260204T165000Z
@@ -3760,7 +3767,7 @@ DTSTART:20260430T060000Z
 DTEND:20260430T073500Z
 SUMMARY:ZŻWAT (ć)
 LOCATION:
-DESCRIPTION:Zbiórka żołnierzy WAT 131\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6/6
+DESCRIPTION:Zbiórka żołnierzy WAT 132\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260507T060000Z
@@ -3924,6 +3931,13 @@ LOCATION:109/ 54
 DESCRIPTION:Działania taktyczne wojsk 14\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 12/12\nProwadzący: dr inż. Muszyński Tomasz 27
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260205T085000Z
+DTEND:20260205T102500Z
+SUMMARY:Ptr (Zp/lab.)
+LOCATION:4d/ 19; 3d/ 19
+DESCRIPTION:Podstawy tribologii 87\nRodzaj zajęć: (Zp/lab.)\nNumer zajęć: 1/1\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 88
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260212T085000Z
 DTEND:20260212T102500Z
 SUMMARY:Sz.-CSz 
@@ -4032,7 +4046,7 @@ BEGIN:VEVENT
 DTSTART:20260604T075000Z
 DTEND:20260604T092500Z
 SUMMARY:DSiSM (r)
-LOCATION:22 /BIBL
+LOCATION:
 DESCRIPTION:Działalność szkoleniowa i szkoleniowo-metodyczna 8\nRodzaj zajęć: (r)\nNumer zajęć: 2/2\nProwadzący: ppłk mgr inż. Grądziel Grzegorz 9
 END:VEVENT
 BEGIN:VEVENT
@@ -4164,9 +4178,9 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260205T104000Z
 DTEND:20260205T121500Z
-SUMMARY:Ptr (Zp/lab.)
-LOCATION:4d/ 19; 3d/ 19
-DESCRIPTION:Podstawy tribologii 87\nRodzaj zajęć: (Zp/lab.)\nNumer zajęć: 1/1\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 88
+SUMMARY:Par (Zp. Ćw)
+LOCATION:2/ 23A
+DESCRIPTION:Podstawy automatyki i robotyki 56\nRodzaj zajęć: (Zp. Ćw)\nNumer zajęć: 1/1\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 57
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260212T104000Z
@@ -4351,13 +4365,6 @@ LOCATION:116/ 54; 108/ 54
 DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 30/30\nProwadzący: por. mgr inż. Filipow Mateusz 40
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261218T123000Z
-DTEND:20261218T140500Z
-SUMMARY:Ptr (L)
-LOCATION:4d/ 19; 3d/ 19
-DESCRIPTION:Podstawy tribologii 87\nRodzaj zajęć: Laboratorium\nNumer zajęć: 8/9
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261225T123000Z
 DTEND:20261225T140500Z
 SUMMARY:I 
@@ -4531,13 +4538,6 @@ DTEND:20261127T163500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 76/140
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261218T150000Z
-DTEND:20261218T163500Z
-SUMMARY:Ptr (L)
-LOCATION:4d/ 19; 3d/ 19
-DESCRIPTION:Podstawy tribologii 87\nRodzaj zajęć: Laboratorium\nNumer zajęć: 9/9
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261225T150000Z

@@ -473,6 +473,13 @@ LOCATION:5/ 20
 DESCRIPTION:Podstawy eksploatacji 48\nRodzaj zajęć: Wykład\nNumer zajęć: 8/11\nProwadzący: dr hab. inż.(prof. ucz.) Pszczółkowski Józef 49
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260208T123000Z
+DTEND:20260208T140500Z
+SUMMARY:Par (Zp. Ćw)
+LOCATION:5/ 23A
+DESCRIPTION:Podstawy automatyki i robotyki 37\nRodzaj zajęć: (Zp. Ćw)\nNumer zajęć: 1/1\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 38
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260215T123000Z
 DTEND:20260215T140500Z
 SUMMARY:Par (Zp.)
@@ -1563,13 +1570,6 @@ DTEND:20260120T121500Z
 SUMMARY:PiN 
 LOCATION:
 DESCRIPTION:PiN\nRodzaj zajęć: -\nNumer zajęć: 24/40\nProwadzący: dr hab. inż.(prof. ucz.) Jackowski Jerzy 73; dr inż. Ziubiński Mateusz 2
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20260203T104000Z
-DTEND:20260203T121500Z
-SUMMARY:Par (Zp. Ćw)
-LOCATION:6/ 23A
-DESCRIPTION:Podstawy automatyki i robotyki 37\nRodzaj zajęć: (Zp. Ćw)\nNumer zajęć: 1/1\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 38
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260210T104000Z

@@ -1362,13 +1362,6 @@ LOCATION:6/ 21; 9/ 21; 10/ 21; 17a/ 21; 17b/ 21
 DESCRIPTION:Techniki wytwarzania 1 90\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3/11
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261223T070000Z
-DTEND:20261223T083500Z
-SUMMARY:Tw1 (L)
-LOCATION:17/ 21
-DESCRIPTION:Techniki wytwarzania 1 90\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4/11\nProwadzący: dr inż. Woźniak Adam 91
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261230T070000Z
 DTEND:20261230T083500Z
 SUMMARY:I 
@@ -1472,6 +1465,13 @@ DTEND:20261118T102500Z
 SUMMARY:Mp (w)
 LOCATION:116/ 54
 DESCRIPTION:Mechanika płynów 36\nRodzaj zajęć: Wykład\nNumer zajęć: 7/8\nProwadzący: dr inż. Rubiec Arkadiusz 37
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261125T085000Z
+DTEND:20261125T102500Z
+SUMMARY:Tw1 (L)
+LOCATION:116/ 54
+DESCRIPTION:Techniki wytwarzania 1 90\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4/11\nProwadzący: dr inż. Woźniak Adam 91
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261202T085000Z

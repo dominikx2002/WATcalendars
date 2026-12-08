@@ -326,6 +326,13 @@ LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 8/157
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260111T104000Z
+DTEND:20260111T121500Z
+SUMMARY:Ptr (L)
+LOCATION:3d/ 19
+DESCRIPTION:Podstawy tribologii 74\nRodzaj zajęć: Laboratorium\nNumer zajęć: 1/8\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 75
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260118T104000Z
 DTEND:20260118T121500Z
 SUMMARY:Pkm 
@@ -414,14 +421,14 @@ DTSTART:20261207T123000Z
 DTEND:20261207T140500Z
 SUMMARY:Ptr (L)
 LOCATION:3d/ 19; 4d/ 19
-DESCRIPTION:Podstawy tribologii 74\nRodzaj zajęć: Laboratorium\nNumer zajęć: 1/8
+DESCRIPTION:Podstawy tribologii 74\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261214T123000Z
 DTEND:20261214T140500Z
 SUMMARY:Ptr (L)
 LOCATION:3d/ 19; 4d/ 19
-DESCRIPTION:Podstawy tribologii 74\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/8
+DESCRIPTION:Podstawy tribologii 74\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261221T123000Z
@@ -464,6 +471,13 @@ DTEND:20260125T140500Z
 SUMMARY:Peks (w)
 LOCATION:5/ 20
 DESCRIPTION:Podstawy eksploatacji 57\nRodzaj zajęć: Wykład\nNumer zajęć: 8/11\nProwadzący: dr hab. inż.(prof. ucz.) Pszczółkowski Józef 58
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260208T123000Z
+DTEND:20260208T140500Z
+SUMMARY:Par (Zp. Ćw)
+LOCATION:5/ 23A
+DESCRIPTION:Podstawy automatyki i robotyki 46\nRodzaj zajęć: (Zp. Ćw)\nNumer zajęć: 1/1\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 47
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260215T123000Z
@@ -512,14 +526,14 @@ DTSTART:20261207T150000Z
 DTEND:20261207T163500Z
 SUMMARY:Ptr (L)
 LOCATION:3d/ 19; 4d/ 19
-DESCRIPTION:Podstawy tribologii 74\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3/8
+DESCRIPTION:Podstawy tribologii 74\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261214T150000Z
 DTEND:20261214T163500Z
 SUMMARY:Ptr (L)
 LOCATION:3d/ 19; 4d/ 19
-DESCRIPTION:Podstawy tribologii 74\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4/8
+DESCRIPTION:Podstawy tribologii 74\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5/8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261228T150000Z
@@ -548,13 +562,6 @@ DTEND:20260201T163500Z
 SUMMARY:Zts (Zp/lab.)
 LOCATION:21/ 54
 DESCRIPTION:Zaawansowane technologie spajania materiałów konstrukcyjnych 99\nRodzaj zajęć: (Zp/lab.)\nNumer zajęć: 1/1\nProwadzący: dr inż. Grzelak Krzysztof 100
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20260208T150000Z
-DTEND:20260208T163500Z
-SUMMARY:Par (Zp. Ćw)
-LOCATION:2/ 23A
-DESCRIPTION:Podstawy automatyki i robotyki 46\nRodzaj zajęć: (Zp. Ćw)\nNumer zajęć: 1/1\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 47
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260215T150000Z
@@ -701,7 +708,7 @@ DTSTART:20261124T070000Z
 DTEND:20261124T083500Z
 SUMMARY:Ptr (L)
 LOCATION:4c/ 19
-DESCRIPTION:Podstawy tribologii 74\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5/8\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 75
+DESCRIPTION:Podstawy tribologii 74\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6/8\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 75
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261201T070000Z
@@ -1185,13 +1192,6 @@ DTEND:20261201T163500Z
 SUMMARY:Par (L)
 LOCATION:14/ 23A; 4/ 23A
 DESCRIPTION:Podstawy automatyki i robotyki 46\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/2
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261208T150000Z
-DTEND:20261208T163500Z
-SUMMARY:Ptr (L)
-LOCATION:3d/ 19
-DESCRIPTION:Podstawy tribologii 74\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6/8\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 75
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261229T150000Z
@@ -1866,13 +1866,6 @@ LOCATION:21/ 54; 109/ 54
 DESCRIPTION:Zaawansowane technologie spajania materiałów konstrukcyjnych 99\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5/7\nProwadzący: dr inż. Grzelak Krzysztof 100
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261217T070000Z
-DTEND:20261217T083500Z
-SUMMARY:Tou1 (ć)
-LOCATION:18/ 54
-DESCRIPTION:Technologia obróbki ubytkowej 1 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/5
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261224T070000Z
 DTEND:20261224T083500Z
 SUMMARY:I 
@@ -1885,6 +1878,13 @@ DTEND:20261231T083500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 58/157
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260107T070000Z
+DTEND:20260107T083500Z
+SUMMARY:Tou1 (ć)
+LOCATION:18/ 54
+DESCRIPTION:Technologia obróbki ubytkowej 1 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/5
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260121T070000Z
@@ -1948,13 +1948,6 @@ DTEND:20261210T102500Z
 SUMMARY:Tou1 (w)
 LOCATION:120/ 54
 DESCRIPTION:Technologia obróbki ubytkowej 1 81\nRodzaj zajęć: Wykład\nNumer zajęć: 8/10
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261217T085000Z
-DTEND:20261217T102500Z
-SUMMARY:Tou1 (ć)
-LOCATION:109/ 54
-DESCRIPTION:Technologia obróbki ubytkowej 1 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/5
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261224T085000Z
@@ -2171,7 +2164,7 @@ DTSTART:20260114T123000Z
 DTEND:20260114T140500Z
 SUMMARY:Tou1 (ć)
 LOCATION:120/ 54
-DESCRIPTION:Technologia obróbki ubytkowej 1 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/5
+DESCRIPTION:Technologia obróbki ubytkowej 1 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/5
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260121T123000Z
@@ -2228,6 +2221,13 @@ DTEND:20261210T163500Z
 SUMMARY:Adv (S)
 LOCATION:116/ 54
 DESCRIPTION:Advanced manufacturing 1\nRodzaj zajęć: Seminarium\nNumer zajęć: 10/10
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261217T150000Z
+DTEND:20261217T163500Z
+SUMMARY:Tou1 (ć)
+LOCATION:18/ 54
+DESCRIPTION:Technologia obróbki ubytkowej 1 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/5
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261224T150000Z

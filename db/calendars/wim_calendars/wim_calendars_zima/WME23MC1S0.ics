@@ -767,13 +767,6 @@ LOCATION:3/ 23A; 4/ 23A; 29/ 20; 40/ 20; 41/ 20; 38/ 20
 DESCRIPTION:Urządzenia elektryczne i mechatroniczne pojazdów 63\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3/8\nProwadzący: dr inż. Trawiński Grzegorz 64
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261207T165000Z
-DTEND:20261207T182500Z
-SUMMARY:Mr 
-LOCATION:PTW/ 28 HANGAR
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 8/34\nProwadzący: dr inż. Wieczorek Marcin 2
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261214T165000Z
 DTEND:20261214T182500Z
 SUMMARY:UeiM (ć)
@@ -821,13 +814,6 @@ DTEND:20260928T191500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 25/168
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261207T184000Z
-DTEND:20261207T201500Z
-SUMMARY:Mr 
-LOCATION:PTW/ 28 HANGAR
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 9/34\nProwadzący: dr inż. Wieczorek Marcin 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261228T184000Z
@@ -1142,7 +1128,7 @@ DTSTART:20261013T094000Z
 DTEND:20261013T111500Z
 SUMMARY:Mr 
 LOCATION:5/ 20
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 10/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 8/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261103T104000Z
@@ -1170,7 +1156,7 @@ DTSTART:20261201T104000Z
 DTEND:20261201T121500Z
 SUMMARY:Mr 
 LOCATION:PTW/ 20
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 11/34\nProwadzący: dr inż. Pankiewicz Bolesław 3
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 9/34\nProwadzący: dr inż. Pankiewicz Bolesław 3
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261215T104000Z
@@ -1205,7 +1191,7 @@ DTSTART:20260112T104000Z
 DTEND:20260112T121500Z
 SUMMARY:Mr 
 LOCATION:15/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 12/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 10/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260119T104000Z
@@ -1254,7 +1240,7 @@ DTSTART:20261006T113000Z
 DTEND:20261006T130500Z
 SUMMARY:Mr 
 LOCATION:3/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 13/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 11/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261013T113000Z
@@ -1306,6 +1292,13 @@ LOCATION:14/ 23A
 DESCRIPTION:Podstawy dynamiki maszyn 36\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3/6
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20261208T123000Z
+DTEND:20261208T140500Z
+SUMMARY:Mr 
+LOCATION:PTW/ 28 HANGAR
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 12/34\nProwadzący: dr inż. Wieczorek Marcin 2
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20261222T123000Z
 DTEND:20261222T140500Z
 SUMMARY:Uwb (ć)
@@ -1331,7 +1324,7 @@ DTSTART:20260112T123000Z
 DTEND:20260112T140500Z
 SUMMARY:Mr 
 LOCATION:5/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 14/34\nProwadzący: dr inż. Ziubiński Mateusz 24
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 13/34\nProwadzący: dr inż. Ziubiński Mateusz 24
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260119T123000Z
@@ -1345,7 +1338,7 @@ DTSTART:20260126T123000Z
 DTEND:20260126T140500Z
 SUMMARY:Mr 
 LOCATION:2/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 15/34\nProwadzący: dr inż. Ziubiński Mateusz 24
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 14/34\nProwadzący: dr inż. Ziubiński Mateusz 24
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260202T123000Z
@@ -1402,6 +1395,13 @@ DTEND:20261124T163500Z
 SUMMARY:Uwb (w)
 LOCATION:
 DESCRIPTION:Uzbrojenie wozów bojowych 80\nRodzaj zajęć: Wykład\nNumer zajęć: 11/12\nProwadzący: ppłk dr inż. Kijewski Jacek 81
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261208T150000Z
+DTEND:20261208T163500Z
+SUMMARY:Mr 
+LOCATION:PTW/ 28 HANGAR
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 15/34\nProwadzący: dr inż. Wieczorek Marcin 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261222T150000Z

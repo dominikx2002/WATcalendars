@@ -1208,13 +1208,6 @@ LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 59/112
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261206T070000Z
-DTEND:20261206T083500Z
-SUMMARY:MS.Office (L)
-LOCATION:7/ 23A
-DESCRIPTION:MS Office dla inżyniera 30\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5/7\nProwadzący: dr inż. Ziubiński Mateusz 31
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261213T070000Z
 DTEND:20261213T083500Z
 SUMMARY:WzEE (L)
@@ -1226,7 +1219,7 @@ DTSTART:20261220T070000Z
 DTEND:20261220T083500Z
 SUMMARY:MS.Office (L)
 LOCATION:7/ 23A
-DESCRIPTION:MS Office dla inżyniera 30\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6/7\nProwadzący: dr inż. Ziubiński Mateusz 31
+DESCRIPTION:MS Office dla inżyniera 30\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5/7\nProwadzący: dr inż. Ziubiński Mateusz 31
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261227T070000Z
@@ -1338,7 +1331,7 @@ DTSTART:20261108T085000Z
 DTEND:20261108T102500Z
 SUMMARY:MS.Office (L)
 LOCATION:7/ 23A
-DESCRIPTION:MS Office dla inżyniera 30\nRodzaj zajęć: Laboratorium\nNumer zajęć: 7/7
+DESCRIPTION:MS Office dla inżyniera 30\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6/7
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261115T085000Z
@@ -1717,6 +1710,13 @@ DTEND:20260117T140500Z
 SUMMARY:NS,h (w)
 LOCATION:2/ 68
 DESCRIPTION:Napędy spalinowe, hybrydowe i elektryczne 38\nRodzaj zajęć: Wykład\nNumer zajęć: 9/9\nProwadzący: dr inż Polak Filip 39
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260124T123000Z
+DTEND:20260124T140500Z
+SUMMARY:MS.Office (L)
+LOCATION:7/ 23A
+DESCRIPTION:MS Office dla inżyniera 30\nRodzaj zajęć: Laboratorium\nNumer zajęć: 7/7\nProwadzący: dr inż. Ziubiński Mateusz 31
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260207T123000Z

@@ -683,13 +683,6 @@ LOCATION:15/ 23A
 DESCRIPTION:Zarządzanie środowiskiem i ekologia 99\nRodzaj zajęć: Wykład\nNumer zajęć: 3/10\nProwadzący: dr inż. Senyk Szymon 100
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261207T150000Z
-DTEND:20261207T163500Z
-SUMMARY:Pdm (ć)
-LOCATION:3/ 23A
-DESCRIPTION:Podstawy dynamiki maszyn 51\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/4\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 52
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261228T150000Z
 DTEND:20261228T163500Z
 SUMMARY:I 
@@ -1254,7 +1247,7 @@ DTSTART:20261201T123000Z
 DTEND:20261201T140500Z
 SUMMARY:Pdm (ć)
 LOCATION:7/ 23A
-DESCRIPTION:Podstawy dynamiki maszyn 51\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/4\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 52
+DESCRIPTION:Podstawy dynamiki maszyn 51\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/4\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 52
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261208T123000Z
@@ -1268,7 +1261,7 @@ DTSTART:20261215T123000Z
 DTEND:20261215T140500Z
 SUMMARY:Pdm (ć)
 LOCATION:2/ 23A
-DESCRIPTION:Podstawy dynamiki maszyn 51\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/4\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 52
+DESCRIPTION:Podstawy dynamiki maszyn 51\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/4\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 52
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261222T123000Z
@@ -3271,6 +3264,13 @@ DTEND:20261231T163500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 91/168
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260114T150000Z
+DTEND:20260114T163500Z
+SUMMARY:Pdm (ć)
+LOCATION:15/ 23A
+DESCRIPTION:Podstawy dynamiki maszyn 51\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/4\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 52
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260211T150000Z
