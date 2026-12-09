@@ -424,13 +424,6 @@ LOCATION:6/ 23A
 DESCRIPTION:Podstawy automatyki i robotyki 37\nRodzaj zajęć: Wykład\nNumer zajęć: 2/8\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 38
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261207T123000Z
-DTEND:20261207T140500Z
-SUMMARY:Dp (w)
-LOCATION:42/ 20
-DESCRIPTION:Diagnostyka pojazdów 22\nRodzaj zajęć: Wykład\nNumer zajęć: 1/11\nProwadzący: dr inż. Trawiński Grzegorz 23
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261214T123000Z
 DTEND:20261214T140500Z
 SUMMARY:Pkm 
@@ -442,7 +435,7 @@ DTSTART:20261221T123000Z
 DTEND:20261221T140500Z
 SUMMARY:Dp (w)
 LOCATION:42/ 20
-DESCRIPTION:Diagnostyka pojazdów 22\nRodzaj zajęć: Wykład\nNumer zajęć: 2/11\nProwadzący: dr inż. Trawiński Grzegorz 23
+DESCRIPTION:Diagnostyka pojazdów 22\nRodzaj zajęć: Wykład\nNumer zajęć: 1/11\nProwadzący: dr inż. Trawiński Grzegorz 23
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261228T123000Z
@@ -771,7 +764,7 @@ DTSTART:20261103T085000Z
 DTEND:20261103T102500Z
 SUMMARY:Dp (w)
 LOCATION:42/ 20
-DESCRIPTION:Diagnostyka pojazdów 22\nRodzaj zajęć: Wykład\nNumer zajęć: 3/11\nProwadzący: dr inż. Trawiński Grzegorz 23
+DESCRIPTION:Diagnostyka pojazdów 22\nRodzaj zajęć: Wykład\nNumer zajęć: 2/11\nProwadzący: dr inż. Trawiński Grzegorz 23
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261110T085000Z
@@ -932,7 +925,7 @@ DTSTART:20261124T104000Z
 DTEND:20261124T121500Z
 SUMMARY:Dp (w)
 LOCATION:42/ 20
-DESCRIPTION:Diagnostyka pojazdów 22\nRodzaj zajęć: Wykład\nNumer zajęć: 4/11\nProwadzący: dr inż. Trawiński Grzegorz 23
+DESCRIPTION:Diagnostyka pojazdów 22\nRodzaj zajęć: Wykład\nNumer zajęć: 3/11\nProwadzący: dr inż. Trawiński Grzegorz 23
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261201T104000Z
@@ -946,7 +939,7 @@ DTSTART:20261208T104000Z
 DTEND:20261208T121500Z
 SUMMARY:Dp (w)
 LOCATION:42/ 20
-DESCRIPTION:Diagnostyka pojazdów 22\nRodzaj zajęć: Wykład\nNumer zajęć: 5/11\nProwadzący: dr inż. Trawiński Grzegorz 23
+DESCRIPTION:Diagnostyka pojazdów 22\nRodzaj zajęć: Wykład\nNumer zajęć: 4/11\nProwadzący: dr inż. Trawiński Grzegorz 23
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261215T104000Z
@@ -1051,7 +1044,7 @@ DTSTART:20261110T123000Z
 DTEND:20261110T140500Z
 SUMMARY:Dp (w)
 LOCATION:42/ 20
-DESCRIPTION:Diagnostyka pojazdów 22\nRodzaj zajęć: Wykład\nNumer zajęć: 6/11\nProwadzący: dr inż. Trawiński Grzegorz 23
+DESCRIPTION:Diagnostyka pojazdów 22\nRodzaj zajęć: Wykład\nNumer zajęć: 5/11\nProwadzący: dr inż. Trawiński Grzegorz 23
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261117T123000Z
@@ -1086,7 +1079,7 @@ DTSTART:20261215T123000Z
 DTEND:20261215T140500Z
 SUMMARY:Dp (w)
 LOCATION:42/ 20
-DESCRIPTION:Diagnostyka pojazdów 22\nRodzaj zajęć: Wykład\nNumer zajęć: 7/11\nProwadzący: dr inż. Trawiński Grzegorz 23
+DESCRIPTION:Diagnostyka pojazdów 22\nRodzaj zajęć: Wykład\nNumer zajęć: 6/11\nProwadzący: dr inż. Trawiński Grzegorz 23
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261222T123000Z
@@ -1346,6 +1339,13 @@ DTEND:20261209T083500Z
 SUMMARY:Par (ć)
 LOCATION:3/ 23A
 DESCRIPTION:Podstawy automatyki i robotyki 37\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/3\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 38
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261216T070000Z
+DTEND:20261216T083500Z
+SUMMARY:Dp (w)
+LOCATION:42/ 20
+DESCRIPTION:Diagnostyka pojazdów 22\nRodzaj zajęć: Wykład\nNumer zajęć: 7/11\nProwadzący: dr inż. Trawiński Grzegorz 23
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261223T070000Z

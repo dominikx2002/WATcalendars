@@ -2363,6 +2363,13 @@ LOCATION:
 DESCRIPTION:Wychowanie fizyczne 73\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 20/42\nProwadzący: mgr Olszewski Radosław 74
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260120T123000Z
+DTEND:20260120T140500Z
+SUMMARY:ZaMe (ć)
+LOCATION:
+DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/17\nProwadzący: dr inż. Papliński Krzysztof 12
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260210T123000Z
 DTEND:20260210T140500Z
 SUMMARY:Pms 
@@ -2587,6 +2594,13 @@ LOCATION:2/ 23A
 DESCRIPTION:Military vehicles 11\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/5\nProwadzący: dr inż. Papliński Krzysztof 12
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260120T150000Z
+DTEND:20260120T163500Z
+SUMMARY:ZaMe (ć)
+LOCATION:
+DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/17\nProwadzący: dr inż. Papliński Krzysztof 12
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260127T150000Z
 DTEND:20260127T163500Z
 SUMMARY:Mm. (w)
@@ -2774,6 +2788,13 @@ DTEND:20260106T182500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 53/154
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260120T165000Z
+DTEND:20260120T182500Z
+SUMMARY:ZaMe (ć)
+LOCATION:
+DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6/17\nProwadzący: dr inż. Papliński Krzysztof 12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260127T165000Z
@@ -3116,7 +3137,7 @@ DTSTART:20261210T070000Z
 DTEND:20261210T083500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/17\nProwadzący: dr inż. Papliński Krzysztof 12
+DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 7/17\nProwadzący: dr inż. Papliński Krzysztof 12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261217T070000Z
@@ -3144,7 +3165,7 @@ DTSTART:20260114T070000Z
 DTEND:20260114T083500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/17\nProwadzący: dr inż. Papliński Krzysztof 12
+DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 8/17\nProwadzący: dr inż. Papliński Krzysztof 12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260128T070000Z
@@ -3221,7 +3242,7 @@ DTSTART:20261029T085000Z
 DTEND:20261029T102500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6/17\nProwadzący: dr inż. Karczewski Mirosław 27
+DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 9/17\nProwadzący: dr inż. Karczewski Mirosław 27
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261105T085000Z
@@ -3256,7 +3277,7 @@ DTSTART:20261210T085000Z
 DTEND:20261210T102500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 7/17\nProwadzący: dr inż. Papliński Krzysztof 12
+DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 10/17\nProwadzący: dr inż. Papliński Krzysztof 12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261217T085000Z
@@ -3291,7 +3312,7 @@ DTSTART:20260114T085000Z
 DTEND:20260114T102500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 8/17\nProwadzący: dr inż. Papliński Krzysztof 12
+DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 11/17\nProwadzący: dr inż. Papliński Krzysztof 12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260128T085000Z
@@ -3368,7 +3389,7 @@ DTSTART:20261029T104000Z
 DTEND:20261029T121500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 9/17\nProwadzący: dr inż. Karczewski Mirosław 27
+DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 12/17\nProwadzący: dr inż. Karczewski Mirosław 27
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261105T104000Z
@@ -3403,7 +3424,7 @@ DTSTART:20261210T104000Z
 DTEND:20261210T121500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 10/17\nProwadzący: dr inż. Papliński Krzysztof 12
+DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 13/17\nProwadzący: dr inż. Papliński Krzysztof 12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261224T104000Z
@@ -3431,7 +3452,7 @@ DTSTART:20260114T104000Z
 DTEND:20260114T121500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 11/17\nProwadzący: dr inż. Papliński Krzysztof 12
+DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 14/17\nProwadzący: dr inż. Papliński Krzysztof 12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260211T104000Z
@@ -3501,7 +3522,7 @@ DTSTART:20261029T123000Z
 DTEND:20261029T140500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 12/17\nProwadzący: dr inż. Karczewski Mirosław 27
+DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 15/17\nProwadzący: dr inż. Karczewski Mirosław 27
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261105T123000Z
@@ -3543,7 +3564,7 @@ DTSTART:20261210T123000Z
 DTEND:20261210T140500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 13/17\nProwadzący: dr inż. Papliński Krzysztof 12
+DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 16/17\nProwadzący: dr inż. Papliński Krzysztof 12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261217T123000Z
@@ -3565,13 +3586,6 @@ DTEND:20261231T140500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 67/154
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20260107T123000Z
-DTEND:20260107T140500Z
-SUMMARY:ZaMe (ć)
-LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 14/17\nProwadzący: dr inż. Papliński Krzysztof 12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260114T123000Z
@@ -3690,7 +3704,7 @@ DTSTART:20261210T150000Z
 DTEND:20261210T163500Z
 SUMMARY:ZaMe (ć)
 LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 15/17\nProwadzący: dr inż. Papliński Krzysztof 12
+DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 17/17\nProwadzący: dr inż. Papliński Krzysztof 12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261217T150000Z
@@ -3712,13 +3726,6 @@ DTEND:20261231T163500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 70/154
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20260107T150000Z
-DTEND:20260107T163500Z
-SUMMARY:ZaMe (ć)
-LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 16/17\nProwadzący: dr inż. Papliński Krzysztof 12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260211T150000Z
@@ -3789,13 +3796,6 @@ DTEND:20261231T182500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 73/154
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20260107T165000Z
-DTEND:20260107T182500Z
-SUMMARY:ZaMe (ć)
-LOCATION:
-DESCRIPTION:Zabezpieczenie medyczne 81\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 17/17\nProwadzący: dr inż. Papliński Krzysztof 12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260211T165000Z
