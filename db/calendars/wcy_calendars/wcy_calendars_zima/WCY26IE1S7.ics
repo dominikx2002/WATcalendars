@@ -779,32 +779,18 @@ LOCATION:237 S
 DESCRIPTION:Large Language Models\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2\nProwadzący: dr inż. Marcin Mazurek
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261208T114000
-DTEND;TZID=Europe/Warsaw:20261208T131500
-SUMMARY:JEt (L)
-LOCATION:011 65
-DESCRIPTION:JavaEE Technologies\nRodzaj zajęć: Laboratorium\nNumer zajęć: 1\nProwadzący: mgr inż. Łukasz Laszko
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261208T133000
-DTEND;TZID=Europe/Warsaw:20261208T150500
-SUMMARY:JEt (L)
-LOCATION:011 65
-DESCRIPTION:JavaEE Technologies\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2\nProwadzący: mgr inż. Łukasz Laszko
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261209T095000
 DTEND;TZID=Europe/Warsaw:20261209T112500
 SUMMARY:Eqc (L)
 LOCATION:087 S
-DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3\nProwadzący: dr Mariusz Jurkiewicz
+DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3\nProwadzący: dr inż. Joanna Wiśniewska
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261209T114000
 DTEND;TZID=Europe/Warsaw:20261209T131500
 SUMMARY:Eqc (w)
 LOCATION:078 S
-DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Wykład\nNumer zajęć: 5\nProwadzący: dr Mariusz Jurkiewicz
+DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Wykład\nNumer zajęć: 5\nProwadzący: dr inż. Joanna Wiśniewska
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261209T133000
@@ -818,7 +804,7 @@ DTSTART;TZID=Europe/Warsaw:20261210T095000
 DTEND;TZID=Europe/Warsaw:20261210T112500
 SUMMARY:Eqc (L)
 LOCATION:078 S
-DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4\nProwadzący: dr Mariusz Jurkiewicz
+DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4\nProwadzący: dr inż. Joanna Wiśniewska
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261210T114000
@@ -840,6 +826,20 @@ DTEND;TZID=Europe/Warsaw:20261211T112500
 SUMMARY:Llm (w)
 LOCATION:237 S
 DESCRIPTION:Large Language Models\nRodzaj zajęć: Wykład\nNumer zajęć: 10\nProwadzący: dr inż. Marcin Mazurek
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20261211T114000
+DTEND;TZID=Europe/Warsaw:20261211T131500
+SUMMARY:JEt (L)
+LOCATION:224 S
+DESCRIPTION:JavaEE Technologies\nRodzaj zajęć: Laboratorium\nNumer zajęć: 1\nProwadzący: mgr inż. Łukasz Laszko
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20261211T133000
+DTEND;TZID=Europe/Warsaw:20261211T150500
+SUMMARY:JEt (L)
+LOCATION:224 S
+DESCRIPTION:JavaEE Technologies\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2\nProwadzący: mgr inż. Łukasz Laszko
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261215T114000
@@ -874,7 +874,7 @@ DTSTART;TZID=Europe/Warsaw:20261216T095000
 DTEND;TZID=Europe/Warsaw:20261216T112500
 SUMMARY:Eqc (L)
 LOCATION:078 S
-DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5\nProwadzący: dr Mariusz Jurkiewicz
+DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5\nProwadzący: dr inż. Joanna Wiśniewska
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261216T114000
@@ -986,7 +986,7 @@ DTSTART;TZID=Europe/Warsaw:20261223T095000
 DTEND;TZID=Europe/Warsaw:20261223T112500
 SUMMARY:Eqc (w)
 LOCATION:078 S
-DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Wykład\nNumer zajęć: 6\nProwadzący: dr Mariusz Jurkiewicz
+DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Wykład\nNumer zajęć: 6\nProwadzący: dr inż. Joanna Wiśniewska
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261223T114000
@@ -1077,14 +1077,14 @@ DTSTART;TZID=Europe/Warsaw:20270113T080000
 DTEND;TZID=Europe/Warsaw:20270113T093500
 SUMMARY:Eqc (w)
 LOCATION:078 S
-DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Wykład\nNumer zajęć: 7\nProwadzący: dr Mariusz Jurkiewicz
+DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Wykład\nNumer zajęć: 7\nProwadzący: dr inż. Joanna Wiśniewska
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270113T095000
 DTEND;TZID=Europe/Warsaw:20270113T112500
 SUMMARY:Eqc (L)
 LOCATION:078 S
-DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6\nProwadzący: dr Mariusz Jurkiewicz
+DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6\nProwadzący: dr inż. Joanna Wiśniewska
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270113T114000
@@ -1140,7 +1140,7 @@ DTSTART;TZID=Europe/Warsaw:20270120T095000
 DTEND;TZID=Europe/Warsaw:20270120T112500
 SUMMARY:Eqc (L)
 LOCATION:078 S
-DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Laboratorium\nNumer zajęć: 7\nProwadzący: dr Mariusz Jurkiewicz
+DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Laboratorium\nNumer zajęć: 7\nProwadzący: dr inż. Joanna Wiśniewska
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270120T114000
@@ -1175,7 +1175,7 @@ DTSTART;TZID=Europe/Warsaw:20270127T095000
 DTEND;TZID=Europe/Warsaw:20270127T112500
 SUMMARY:Eqc (L)
 LOCATION:078 S
-DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Laboratorium\nNumer zajęć: 8\nProwadzący: dr Mariusz Jurkiewicz
+DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Laboratorium\nNumer zajęć: 8\nProwadzący: dr inż. Joanna Wiśniewska
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270128T114000

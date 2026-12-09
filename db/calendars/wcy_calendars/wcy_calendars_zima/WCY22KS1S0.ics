@@ -1801,6 +1801,27 @@ LOCATION:219 65
 DESCRIPTION:Metody numeryczne w kryptologii\nRodzaj zajęć: Laboratorium\nNumer zajęć: 11\nProwadzący: dr hab. Marek Kojdecki
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270113T133000
+DTEND;TZID=Europe/Warsaw:20270113T150500
+SUMMARY:ZaMe (ć)
+LOCATION:22 /BIBL
+DESCRIPTION:Zabezpieczenie medyczne\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 13\nProwadzący: mjr mgr Filip Zawadzki; kpr.  Natalia Majewska
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270113T160000
+DTEND;TZID=Europe/Warsaw:20270113T173500
+SUMMARY:ZaMe (ć)
+LOCATION:22 /BIBL
+DESCRIPTION:Zabezpieczenie medyczne\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 14\nProwadzący: mjr mgr Filip Zawadzki; kpr.  Natalia Majewska
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270113T175000
+DTEND;TZID=Europe/Warsaw:20270113T192500
+SUMMARY:ZaMe (ć)
+LOCATION:22 /BIBL
+DESCRIPTION:Zabezpieczenie medyczne\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 15\nProwadzący: mjr mgr Filip Zawadzki; kpr.  Natalia Majewska
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270114T080000
 DTEND;TZID=Europe/Warsaw:20270114T093500
 SUMMARY:Kas (L)
@@ -1904,27 +1925,6 @@ DTEND;TZID=Europe/Warsaw:20270120T112500
 SUMMARY:aa (L)
 LOCATION:085 S
 DESCRIPTION:Ataki algebraiczne\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5\nProwadzący: dr inż. Elżbieta Burek
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20270120T133000
-DTEND;TZID=Europe/Warsaw:20270120T150500
-SUMMARY:ZaMe (ć)
-LOCATION:AW 7
-DESCRIPTION:Zabezpieczenie medyczne\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 13\nProwadzący: mł.chor. Maciej Koczański
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20270120T160000
-DTEND;TZID=Europe/Warsaw:20270120T173500
-SUMMARY:ZaMe (ć)
-LOCATION:AW 7
-DESCRIPTION:Zabezpieczenie medyczne\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 14\nProwadzący: mł.chor. Maciej Koczański
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20270120T175000
-DTEND;TZID=Europe/Warsaw:20270120T192500
-SUMMARY:ZaMe (ć)
-LOCATION:AW 7
-DESCRIPTION:Zabezpieczenie medyczne\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 15\nProwadzący: mł.chor. Maciej Koczański
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270121T095000
@@ -2036,21 +2036,21 @@ DTSTART;TZID=Europe/Warsaw:20270127T114000
 DTEND;TZID=Europe/Warsaw:20270127T131500
 SUMMARY:ZaMe (ć)
 LOCATION:AW 1
-DESCRIPTION:Zabezpieczenie medyczne\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 16\nProwadzący: mł.chor. Maciej Koczański
+DESCRIPTION:Zabezpieczenie medyczne\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 16\nProwadzący: mjr mgr Filip Zawadzki; kpr.  Natalia Majewska
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270127T133000
 DTEND;TZID=Europe/Warsaw:20270127T150500
 SUMMARY:ZaMe (ć)
 LOCATION:AW 1
-DESCRIPTION:Zabezpieczenie medyczne\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 17\nProwadzący: mł.chor. Maciej Koczański
+DESCRIPTION:Zabezpieczenie medyczne\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 17\nProwadzący: mjr mgr Filip Zawadzki; kpr.  Natalia Majewska
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270127T160000
 DTEND;TZID=Europe/Warsaw:20270127T173500
 SUMMARY:ZaMe (ć)
 LOCATION:AW 1
-DESCRIPTION:Zabezpieczenie medyczne\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 18\nProwadzący: mł.chor. Maciej Koczański
+DESCRIPTION:Zabezpieczenie medyczne\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 18\nProwadzący: mjr mgr Filip Zawadzki; kpr.  Natalia Majewska
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270128T114000

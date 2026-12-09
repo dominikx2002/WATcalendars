@@ -464,20 +464,6 @@ LOCATION:252 S
 DESCRIPTION:Inteligentne systemy internetu rzeczy w medycynie\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2\nProwadzący: dr inż. Tomasz Gutowski
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261206T133000
-DTEND;TZID=Europe/Warsaw:20261206T150500
-SUMMARY:Tim (L)
-LOCATION:224 S
-DESCRIPTION:Technologie internetowe i mobilne\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3\nProwadzący: mgr inż. Michał Sobolewski
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261206T152000
-DTEND;TZID=Europe/Warsaw:20261206T165500
-SUMMARY:Tim (L)
-LOCATION:224 S
-DESCRIPTION:Technologie internetowe i mobilne\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4\nProwadzący: mgr inż. Michał Sobolewski
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261212T080000
 DTEND;TZID=Europe/Warsaw:20261212T093500
 SUMMARY:Clc (L)
@@ -532,6 +518,13 @@ DTEND;TZID=Europe/Warsaw:20261213T131500
 SUMMARY:Tim (w)
 LOCATION:309 S
 DESCRIPTION:Technologie internetowe i mobilne\nRodzaj zajęć: Wykład\nNumer zajęć: 4\nProwadzący: mgr inż. Michał Sobolewski
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20261213T133000
+DTEND;TZID=Europe/Warsaw:20261213T150500
+SUMMARY:Tim (L)
+LOCATION:223 S
+DESCRIPTION:Technologie internetowe i mobilne\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3\nProwadzący: mgr inż. Michał Sobolewski
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261213T152000
@@ -608,14 +601,14 @@ DTSTART;TZID=Europe/Warsaw:20261220T114000
 DTEND;TZID=Europe/Warsaw:20261220T131500
 SUMMARY:Tim (L)
 LOCATION:233 S
-DESCRIPTION:Technologie internetowe i mobilne\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5\nProwadzący: mgr inż. Michał Sobolewski
+DESCRIPTION:Technologie internetowe i mobilne\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4\nProwadzący: mgr inż. Michał Sobolewski
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261220T133000
 DTEND;TZID=Europe/Warsaw:20261220T150500
 SUMMARY:Tim (L)
 LOCATION:233 S
-DESCRIPTION:Technologie internetowe i mobilne\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6\nProwadzący: mgr inż. Michał Sobolewski
+DESCRIPTION:Technologie internetowe i mobilne\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5\nProwadzący: mgr inż. Michał Sobolewski
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270109T080000
@@ -686,6 +679,13 @@ DTEND;TZID=Europe/Warsaw:20270116T150500
 SUMMARY:MumII (L)
 LOCATION:252 S
 DESCRIPTION:Metody uczenia maszynowego II\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3\nProwadzący: dr Jarosław Olejniczak
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270116T152000
+DTEND;TZID=Europe/Warsaw:20270116T165500
+SUMMARY:Tim (L)
+LOCATION:224 S
+DESCRIPTION:Technologie internetowe i mobilne\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6\nProwadzący: mgr inż. Michał Sobolewski
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270117T080000
