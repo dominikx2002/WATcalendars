@@ -1605,10 +1605,24 @@ LOCATION:223 S
 DESCRIPTION:Programowanie obiektowe\nRodzaj zajęć: Laboratorium\nNumer zajęć: 16\nProwadzący: mgr inż. Tomasz Derski
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270202T095000
+DTEND;TZID=Europe/Warsaw:20270202T112500
+SUMMARY:Aok (E)
+LOCATION:316 S
+DESCRIPTION:Architektura i organizacja komputerów\nRodzaj zajęć: Egzamin\nNumer zajęć: 1\nProwadzący: dr inż. Artur Arciuch
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270215T095000
 DTEND;TZID=Europe/Warsaw:20270215T112500
 SUMMARY:FII (Zp)
 LOCATION:46 63
 DESCRIPTION:Fizyka II\nRodzaj zajęć: zal popr\nNumer zajęć: 1\nProwadzący: dr inż. Marek Olifierczuk
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270216T095000
+DTEND;TZID=Europe/Warsaw:20270216T112500
+SUMMARY:Aok (Ep)
+LOCATION:316 S
+DESCRIPTION:Architektura i organizacja komputerów\nRodzaj zajęć: Egzamin poprawkowy\nNumer zajęć: 1\nProwadzący: dr inż. Artur Arciuch
 END:VEVENT
 END:VCALENDAR

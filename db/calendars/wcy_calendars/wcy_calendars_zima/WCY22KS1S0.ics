@@ -1381,13 +1381,6 @@ LOCATION:307 S
 DESCRIPTION:Steganografia\nRodzaj zajęć: Wykład\nNumer zajęć: 4\nProwadzący: dr inż. Kamil Kaczyński
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261207T133000
-DTEND;TZID=Europe/Warsaw:20261207T150500
-SUMMARY:QPQe (ć)
-LOCATION:078 S
-DESCRIPTION:Quantum and Post-Quantum Cryptology (w języku angielskim)\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4\nProwadzący: dr Mariusz Jurkiewicz
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261207T160000
 DTEND;TZID=Europe/Warsaw:20261207T173500
 SUMMARY:Ja (ć)
@@ -1511,7 +1504,7 @@ DTSTART;TZID=Europe/Warsaw:20261214T133000
 DTEND;TZID=Europe/Warsaw:20261214T150500
 SUMMARY:QPQe (ć)
 LOCATION:078 S
-DESCRIPTION:Quantum and Post-Quantum Cryptology (w języku angielskim)\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5\nProwadzący: dr Mariusz Jurkiewicz
+DESCRIPTION:Quantum and Post-Quantum Cryptology (w języku angielskim)\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4\nProwadzący: dr Mariusz Jurkiewicz
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261214T160000
@@ -1847,7 +1840,7 @@ DTSTART;TZID=Europe/Warsaw:20270115T080000
 DTEND;TZID=Europe/Warsaw:20270115T093500
 SUMMARY:QPQe (ć)
 LOCATION:078 S
-DESCRIPTION:Quantum and Post-Quantum Cryptology (w języku angielskim)\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6\nProwadzący: dr Mariusz Jurkiewicz
+DESCRIPTION:Quantum and Post-Quantum Cryptology (w języku angielskim)\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5\nProwadzący: dr Mariusz Jurkiewicz
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270115T095000
@@ -1925,6 +1918,13 @@ DTEND;TZID=Europe/Warsaw:20270120T112500
 SUMMARY:aa (L)
 LOCATION:085 S
 DESCRIPTION:Ataki algebraiczne\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5\nProwadzący: dr inż. Elżbieta Burek
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270121T080000
+DTEND;TZID=Europe/Warsaw:20270121T093500
+SUMMARY:QPQe (ć)
+LOCATION:085 S
+DESCRIPTION:Quantum and Post-Quantum Cryptology (w języku angielskim)\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6\nProwadzący: dr Mariusz Jurkiewicz
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270121T095000

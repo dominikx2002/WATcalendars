@@ -1388,13 +1388,6 @@ LOCATION:078 S
 DESCRIPTION:Algorytmy strumieniowe\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3\nProwadzący: dr inż. Krzysztof Mańk
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261207T095000
-DTEND;TZID=Europe/Warsaw:20261207T112500
-SUMMARY:QPQ (ć)
-LOCATION:085 S
-DESCRIPTION:Quantum and Post-Quantum Cryptology\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3\nProwadzący: dr Mariusz Jurkiewicz
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261207T114000
 DTEND;TZID=Europe/Warsaw:20261207T131500
 SUMMARY:Ja (ć)
@@ -1658,7 +1651,7 @@ DTSTART;TZID=Europe/Warsaw:20261217T114000
 DTEND;TZID=Europe/Warsaw:20261217T131500
 SUMMARY:QPQ (ć)
 LOCATION:078 S
-DESCRIPTION:Quantum and Post-Quantum Cryptology\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4\nProwadzący: dr Mariusz Jurkiewicz
+DESCRIPTION:Quantum and Post-Quantum Cryptology\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3\nProwadzący: dr Mariusz Jurkiewicz
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261217T133000
@@ -1759,18 +1752,18 @@ LOCATION:078 S
 DESCRIPTION:Quantum and Post-Quantum Cryptology\nRodzaj zajęć: Wykład\nNumer zajęć: 15\nProwadzący: dr Mariusz Jurkiewicz
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20261222T114000
+DTEND;TZID=Europe/Warsaw:20261222T131500
+SUMMARY:SZP (L)
+LOCATION:219 65
+DESCRIPTION:Systemy zabezpieczeń pomieszczeń\nRodzaj zajęć: Laboratorium\nNumer zajęć: 7\nProwadzący: mgr inż. Marta Saniuk
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261222T133000
 DTEND;TZID=Europe/Warsaw:20261222T150500
 SUMMARY:Ab (ć)
 LOCATION:078 S
 DESCRIPTION:Algorytmy blokowe\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4\nProwadzący: dr inż. Elżbieta Burek
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261222T160000
-DTEND;TZID=Europe/Warsaw:20261222T173500
-SUMMARY:SZP (L)
-LOCATION:078 S
-DESCRIPTION:Systemy zabezpieczeń pomieszczeń\nRodzaj zajęć: Laboratorium\nNumer zajęć: 7\nProwadzący: mgr inż. Marta Saniuk
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261223T080000
@@ -1861,7 +1854,7 @@ DTSTART;TZID=Europe/Warsaw:20270111T095000
 DTEND;TZID=Europe/Warsaw:20270111T112500
 SUMMARY:QPQ (ć)
 LOCATION:078 S
-DESCRIPTION:Quantum and Post-Quantum Cryptology\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5\nProwadzący: dr Mariusz Jurkiewicz
+DESCRIPTION:Quantum and Post-Quantum Cryptology\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4\nProwadzący: dr Mariusz Jurkiewicz
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270111T114000
@@ -2016,6 +2009,13 @@ DTEND;TZID=Europe/Warsaw:20270118T150500
 SUMMARY:WF (ć)
 LOCATION:
 DESCRIPTION:Wychowanie fizyczne\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 27\nProwadzący: dr Andrzej Chodała
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270119T080000
+DTEND;TZID=Europe/Warsaw:20270119T093500
+SUMMARY:QPQ (ć)
+LOCATION:087 S
+DESCRIPTION:Quantum and Post-Quantum Cryptology\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5\nProwadzący: dr Mariusz Jurkiewicz
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270120T114000
