@@ -2727,6 +2727,13 @@ LOCATION:51/ 62
 DESCRIPTION:Podstawy zarządzania i przedsiębiorczości 55\nRodzaj zajęć: (Zp.)\nNumer zajęć: 1/1\nProwadzący: dr hab. Kożuch Artur Jacek 56
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260304T123000Z
+DTEND:20260304T140500Z
+SUMMARY:SŁiŚD (w)
+LOCATION:
+DESCRIPTION:System łączności i środki dowodzenia 75\nRodzaj zajęć: Wykład\nNumer zajęć: 1/2\nProwadzący: dr inż. Orżanowski Tomasz 76
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260527T113000Z
 DTEND:20260527T130500Z
 SUMMARY:I 
@@ -3481,13 +3488,6 @@ DTEND:20260212T121500Z
 SUMMARY:Pms 
 LOCATION:
 DESCRIPTION:Pms\nRodzaj zajęć: -\nNumer zajęć: 17/35
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20260305T104000Z
-DTEND:20260305T121500Z
-SUMMARY:SŁiŚD (w)
-LOCATION:
-DESCRIPTION:System łączności i środki dowodzenia 75\nRodzaj zajęć: Wykład\nNumer zajęć: 1/2\nProwadzący: dr inż. Orżanowski Tomasz 76
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260312T104000Z

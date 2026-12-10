@@ -1191,7 +1191,7 @@ DTSTART:20261110T150000Z
 DTEND:20261110T163500Z
 SUMMARY:REZ 
 LOCATION:
-DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 1/5
+DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 1/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261117T150000Z
@@ -1275,7 +1275,7 @@ DTSTART:20261110T184000Z
 DTEND:20261110T201500Z
 SUMMARY:REZ 
 LOCATION:
-DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 2/5
+DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 2/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261229T184000Z
@@ -1798,9 +1798,9 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261223T123000Z
 DTEND:20261223T140500Z
-SUMMARY:WDM (ć)
-LOCATION:5/ 20
-DESCRIPTION:Wprowadzenie do metrologii 100\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6/10\nProwadzący: dr inż. Boruta Grzegorz 101
+SUMMARY:REZ 
+LOCATION:
+DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 3/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261230T123000Z
@@ -1954,7 +1954,7 @@ DTSTART:20260526T140000Z
 DTEND:20260526T153500Z
 SUMMARY:REZ 
 LOCATION:
-DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 3/5
+DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 4/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261111T165000Z
@@ -2003,7 +2003,7 @@ DTSTART:20260526T155000Z
 DTEND:20260526T172500Z
 SUMMARY:REZ 
 LOCATION:
-DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 4/5
+DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 5/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261007T174000Z
@@ -2136,7 +2136,7 @@ DTSTART:20260526T174000Z
 DTEND:20260526T191500Z
 SUMMARY:REZ 
 LOCATION:
-DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 5/5
+DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 6/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261001T060000Z
@@ -2374,7 +2374,7 @@ DTSTART:20260114T085000Z
 DTEND:20260114T102500Z
 SUMMARY:WDM (ć)
 LOCATION:5/ 20
-DESCRIPTION:Wprowadzenie do metrologii 100\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 7/10\nProwadzący: dr inż. Boruta Grzegorz 101
+DESCRIPTION:Wprowadzenie do metrologii 100\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 6/10\nProwadzący: dr inż. Boruta Grzegorz 101
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260121T085000Z
@@ -2759,7 +2759,7 @@ DTSTART:20260107T123000Z
 DTEND:20260107T140500Z
 SUMMARY:WDM (ć)
 LOCATION:5/ 20
-DESCRIPTION:Wprowadzenie do metrologii 100\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 8/10\nProwadzący: dr inż. Boruta Grzegorz 101
+DESCRIPTION:Wprowadzenie do metrologii 100\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 7/10\nProwadzący: dr inż. Boruta Grzegorz 101
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260211T123000Z
@@ -2774,6 +2774,13 @@ DTEND:20260218T140500Z
 SUMMARY:PZiP (Zp.)
 LOCATION:51/ 62
 DESCRIPTION:Podstawy zarządzania i przedsiębiorczości 55\nRodzaj zajęć: (Zp.)\nNumer zajęć: 1/1\nProwadzący: dr hab. Kożuch Artur Jacek 56
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260304T123000Z
+DTEND:20260304T140500Z
+SUMMARY:SŁiŚD (w)
+LOCATION:
+DESCRIPTION:System łączności i środki dowodzenia 75\nRodzaj zajęć: Wykład\nNumer zajęć: 1/2\nProwadzący: dr inż. Orżanowski Tomasz 76
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260527T113000Z
@@ -2948,7 +2955,7 @@ DTSTART:20261218T070000Z
 DTEND:20261218T083500Z
 SUMMARY:WDM (ć)
 LOCATION:5/ 20
-DESCRIPTION:Wprowadzenie do metrologii 100\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 9/10\nProwadzący: dr inż. Boruta Grzegorz 101
+DESCRIPTION:Wprowadzenie do metrologii 100\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 8/10\nProwadzący: dr inż. Boruta Grzegorz 101
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261225T070000Z
@@ -3497,13 +3504,6 @@ LOCATION:
 DESCRIPTION:Pms\nRodzaj zajęć: -\nNumer zajęć: 17/35
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20260305T104000Z
-DTEND:20260305T121500Z
-SUMMARY:SŁiŚD (w)
-LOCATION:
-DESCRIPTION:System łączności i środki dowodzenia 75\nRodzaj zajęć: Wykład\nNumer zajęć: 1/2\nProwadzący: dr inż. Orżanowski Tomasz 76
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20260312T104000Z
 DTEND:20260312T121500Z
 SUMMARY:SSW 
@@ -3900,7 +3900,7 @@ DTSTART:20261211T150000Z
 DTEND:20261211T163500Z
 SUMMARY:WDM (ć)
 LOCATION:5/ 20
-DESCRIPTION:Wprowadzenie do metrologii 100\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 10/10\nProwadzący: dr inż. Boruta Grzegorz 101
+DESCRIPTION:Wprowadzenie do metrologii 100\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 9/10\nProwadzący: dr inż. Boruta Grzegorz 101
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261225T150000Z
@@ -3915,6 +3915,13 @@ DTEND:20260101T163500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 95/157
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260108T150000Z
+DTEND:20260108T163500Z
+SUMMARY:WDM (ć)
+LOCATION:5/ 20
+DESCRIPTION:Wprowadzenie do metrologii 100\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 10/10\nProwadzący: dr inż. Boruta Grzegorz 101
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260122T150000Z

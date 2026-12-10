@@ -60,13 +60,6 @@ LOCATION:15/ 23A
 DESCRIPTION:Bezpieczeństwo pracy i ergonomia 1\nRodzaj zajęć: Wykład\nNumer zajęć: 1/8\nProwadzący: dr inż. Wieczorek Marcin 2
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261214T070000Z
-DTEND:20261214T083500Z
-SUMMARY:Mr 
-LOCATION:3/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 5/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261221T070000Z
 DTEND:20261221T083500Z
 SUMMARY:UeiM (w)
@@ -99,14 +92,14 @@ DTSTART:20260118T070000Z
 DTEND:20260118T083500Z
 SUMMARY:Mr 
 LOCATION:3/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 6/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 5/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260125T070000Z
 DTEND:20260125T083500Z
 SUMMARY:Mr 
 LOCATION:3/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 7/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 6/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260201T070000Z
@@ -114,6 +107,13 @@ DTEND:20260201T083500Z
 SUMMARY:Pdm (Zp. Ćw)
 LOCATION:6/ 23A
 DESCRIPTION:Podstawy dynamiki maszyn 36\nRodzaj zajęć: (Zp. Ćw)\nNumer zajęć: 1/1\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 37
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260301T070000Z
+DTEND:20260301T083500Z
+SUMMARY:ZŻWAT (ć)
+LOCATION:
+DESCRIPTION:Zbiórka żołnierzy WAT 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/4
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260329T060000Z
@@ -1128,7 +1128,7 @@ DTSTART:20261013T094000Z
 DTEND:20261013T111500Z
 SUMMARY:Mr 
 LOCATION:5/ 20
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 8/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 7/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261103T104000Z
@@ -1156,7 +1156,7 @@ DTSTART:20261201T104000Z
 DTEND:20261201T121500Z
 SUMMARY:Mr 
 LOCATION:PTW/ 20
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 9/34\nProwadzący: dr inż. Pankiewicz Bolesław 3
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 8/34\nProwadzący: dr inż. Pankiewicz Bolesław 3
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261215T104000Z
@@ -1191,7 +1191,7 @@ DTSTART:20260112T104000Z
 DTEND:20260112T121500Z
 SUMMARY:Mr 
 LOCATION:15/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 10/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 9/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260119T104000Z
@@ -1240,7 +1240,7 @@ DTSTART:20261006T113000Z
 DTEND:20261006T130500Z
 SUMMARY:Mr 
 LOCATION:3/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 11/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 10/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261013T113000Z
@@ -1296,7 +1296,7 @@ DTSTART:20261208T123000Z
 DTEND:20261208T140500Z
 SUMMARY:Mr 
 LOCATION:PTW/ 28 HANGAR
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 12/34\nProwadzący: dr inż. Wieczorek Marcin 2
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 11/34\nProwadzący: dr inż. Wieczorek Marcin 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261222T123000Z
@@ -1324,7 +1324,7 @@ DTSTART:20260112T123000Z
 DTEND:20260112T140500Z
 SUMMARY:Mr 
 LOCATION:5/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 13/34\nProwadzący: dr inż. Ziubiński Mateusz 24
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 12/34\nProwadzący: dr inż. Ziubiński Mateusz 24
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260119T123000Z
@@ -1338,7 +1338,7 @@ DTSTART:20260126T123000Z
 DTEND:20260126T140500Z
 SUMMARY:Mr 
 LOCATION:2/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 14/34\nProwadzący: dr inż. Ziubiński Mateusz 24
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 13/34\nProwadzący: dr inż. Ziubiński Mateusz 24
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260202T123000Z
@@ -1401,7 +1401,7 @@ DTSTART:20261208T150000Z
 DTEND:20261208T163500Z
 SUMMARY:Mr 
 LOCATION:PTW/ 28 HANGAR
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 15/34\nProwadzący: dr inż. Wieczorek Marcin 2
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 14/34\nProwadzący: dr inż. Wieczorek Marcin 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261222T150000Z
@@ -1464,7 +1464,7 @@ DTSTART:20261110T165000Z
 DTEND:20261110T182500Z
 SUMMARY:REZ 
 LOCATION:
-DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 1/12
+DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 1/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261201T165000Z
@@ -1527,7 +1527,7 @@ DTSTART:20261110T184000Z
 DTEND:20261110T201500Z
 SUMMARY:REZ 
 LOCATION:
-DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 2/12
+DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 2/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261229T184000Z
@@ -1667,7 +1667,7 @@ DTSTART:20260324T070000Z
 DTEND:20260324T083500Z
 SUMMARY:ZŻWAT (ć)
 LOCATION:
-DESCRIPTION:Zbiórka żołnierzy WAT 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/3
+DESCRIPTION:Zbiórka żołnierzy WAT 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/4
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260602T060000Z
@@ -1681,7 +1681,7 @@ DTSTART:20260616T060000Z
 DTEND:20260616T073500Z
 SUMMARY:ZŻWAT (ć)
 LOCATION:
-DESCRIPTION:Zbiórka żołnierzy WAT 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/3
+DESCRIPTION:Zbiórka żołnierzy WAT 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/4
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260930T075000Z
@@ -1870,7 +1870,7 @@ DTSTART:20261202T104000Z
 DTEND:20261202T121500Z
 SUMMARY:Mr 
 LOCATION:01/ 54A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 16/34\nProwadzący: dr inż. Ziubiński Mateusz 24
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 15/34\nProwadzący: dr inż. Ziubiński Mateusz 24
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261209T104000Z
@@ -1919,7 +1919,7 @@ DTSTART:20260120T104000Z
 DTEND:20260120T121500Z
 SUMMARY:Mr 
 LOCATION:2/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 17/34\nProwadzący: dr inż. Ziubiński Mateusz 24
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 16/34\nProwadzący: dr inż. Ziubiński Mateusz 24
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260210T104000Z
@@ -2003,7 +2003,7 @@ DTSTART:20261125T123000Z
 DTEND:20261125T140500Z
 SUMMARY:Mr 
 LOCATION:301/ S
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 18/34\nProwadzący: dr inż. Ziubiński Mateusz 24
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 17/34\nProwadzący: dr inż. Ziubiński Mateusz 24
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261202T123000Z
@@ -2029,9 +2029,9 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261223T123000Z
 DTEND:20261223T140500Z
-SUMMARY:Pdm (ć)
-LOCATION:7/ 23A
-DESCRIPTION:Podstawy dynamiki maszyn 36\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/4\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 37
+SUMMARY:REZ 
+LOCATION:
+DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 3/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261230T123000Z
@@ -2052,7 +2052,7 @@ DTSTART:20260113T123000Z
 DTEND:20260113T140500Z
 SUMMARY:Mr 
 LOCATION:
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 19/34\nProwadzący: dr inż. Wieczorek Marcin 2
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 18/34\nProwadzący: dr inż. Wieczorek Marcin 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260120T123000Z
@@ -2066,7 +2066,7 @@ DTSTART:20260203T123000Z
 DTEND:20260203T140500Z
 SUMMARY:Mr 
 LOCATION:2/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 20/34\nProwadzący: dr inż. Ziubiński Mateusz 24
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 19/34\nProwadzący: dr inż. Ziubiński Mateusz 24
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260210T123000Z
@@ -2087,7 +2087,7 @@ DTSTART:20260526T113000Z
 DTEND:20260526T130500Z
 SUMMARY:REZ 
 LOCATION:
-DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 3/12
+DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 4/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260602T113000Z
@@ -2141,9 +2141,9 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261223T150000Z
 DTEND:20261223T163500Z
-SUMMARY:UeiM (L)
-LOCATION:3/ 23A; 4/ 23A; 29/ 20; 40/ 20; 41/ 20; 38/ 20
-DESCRIPTION:Urządzenia elektryczne i mechatroniczne pojazdów 63\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6/8\nProwadzący: dr inż. Trawiński Grzegorz 64
+SUMMARY:REZ 
+LOCATION:
+DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 5/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261230T150000Z
@@ -2164,14 +2164,14 @@ DTSTART:20260113T150000Z
 DTEND:20260113T163500Z
 SUMMARY:Mr 
 LOCATION:
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 21/34\nProwadzący: dr inż. Wieczorek Marcin 2
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 20/34\nProwadzący: dr inż. Wieczorek Marcin 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260120T150000Z
 DTEND:20260120T163500Z
 SUMMARY:UeiM (L)
 LOCATION:3/ 23A; 4/ 23A; 29/ 20; 40/ 20; 41/ 20; 38/ 20
-DESCRIPTION:Urządzenia elektryczne i mechatroniczne pojazdów 63\nRodzaj zajęć: Laboratorium\nNumer zajęć: 7/8\nProwadzący: dr inż. Trawiński Grzegorz 64
+DESCRIPTION:Urządzenia elektryczne i mechatroniczne pojazdów 63\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6/8\nProwadzący: dr inż. Trawiński Grzegorz 64
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260210T150000Z
@@ -2185,7 +2185,7 @@ DTSTART:20260526T140000Z
 DTEND:20260526T153500Z
 SUMMARY:REZ 
 LOCATION:
-DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 4/12
+DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 6/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260930T155000Z
@@ -2206,14 +2206,14 @@ DTSTART:20261202T165000Z
 DTEND:20261202T182500Z
 SUMMARY:UeiM (L)
 LOCATION:3/ 23A; 4/ 23A; 29/ 20; 40/ 20; 41/ 20; 38/ 20
-DESCRIPTION:Urządzenia elektryczne i mechatroniczne pojazdów 63\nRodzaj zajęć: Laboratorium\nNumer zajęć: 8/8\nProwadzący: dr inż. Trawiński Grzegorz 64
+DESCRIPTION:Urządzenia elektryczne i mechatroniczne pojazdów 63\nRodzaj zajęć: Laboratorium\nNumer zajęć: 7/8\nProwadzący: dr inż. Trawiński Grzegorz 64
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261223T165000Z
 DTEND:20261223T182500Z
 SUMMARY:REZ 
 LOCATION:
-DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 5/12
+DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 7/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261230T165000Z
@@ -2230,6 +2230,13 @@ LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 73/168
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260120T165000Z
+DTEND:20260120T182500Z
+SUMMARY:UeiM (L)
+LOCATION:3/ 23A; 4/ 23A; 29/ 20; 40/ 20; 41/ 20; 38/ 20
+DESCRIPTION:Urządzenia elektryczne i mechatroniczne pojazdów 63\nRodzaj zajęć: Laboratorium\nNumer zajęć: 8/8\nProwadzący: dr inż. Trawiński Grzegorz 64
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260210T165000Z
 DTEND:20260210T182500Z
 SUMMARY:Pms 
@@ -2241,7 +2248,7 @@ DTSTART:20260526T155000Z
 DTEND:20260526T172500Z
 SUMMARY:REZ 
 LOCATION:
-DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 6/12
+DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 8/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260930T174000Z
@@ -2262,7 +2269,7 @@ DTSTART:20261223T184000Z
 DTEND:20261223T201500Z
 SUMMARY:REZ 
 LOCATION:
-DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 7/12
+DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 9/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261230T184000Z
@@ -2290,7 +2297,7 @@ DTSTART:20260526T174000Z
 DTEND:20260526T191500Z
 SUMMARY:REZ 
 LOCATION:
-DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 8/12
+DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 10/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261001T060000Z
@@ -2332,7 +2339,7 @@ DTSTART:20261112T070000Z
 DTEND:20261112T083500Z
 SUMMARY:Mr 
 LOCATION:5/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 22/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 21/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261119T070000Z
@@ -2815,7 +2822,7 @@ DTSTART:20261126T104000Z
 DTEND:20261126T121500Z
 SUMMARY:Pdm (ć)
 LOCATION:6/ 23A
-DESCRIPTION:Podstawy dynamiki maszyn 36\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/4\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 37
+DESCRIPTION:Podstawy dynamiki maszyn 36\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/4\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 37
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261203T104000Z
@@ -2836,7 +2843,7 @@ DTSTART:20261217T104000Z
 DTEND:20261217T121500Z
 SUMMARY:Mr 
 LOCATION:301/ S
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 23/34\nProwadzący: dr inż. Ziubiński Mateusz 24
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 22/34\nProwadzący: dr inż. Ziubiński Mateusz 24
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261224T104000Z
@@ -2997,7 +3004,7 @@ DTSTART:20261001T113000Z
 DTEND:20261001T130500Z
 SUMMARY:Mr 
 LOCATION:6/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 24/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 23/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261008T113000Z
@@ -3032,14 +3039,14 @@ DTSTART:20261210T123000Z
 DTEND:20261210T140500Z
 SUMMARY:Mr 
 LOCATION:5/ 20
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 25/34\nProwadzący: dr inż. Ziubiński Mateusz 24
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 24/34\nProwadzący: dr inż. Ziubiński Mateusz 24
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261217T123000Z
 DTEND:20261217T140500Z
 SUMMARY:Mr 
 LOCATION:2/ 23A
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 26/34\nProwadzący: dr inż. Ziubiński Mateusz 24
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 25/34\nProwadzący: dr inż. Ziubiński Mateusz 24
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261224T123000Z
@@ -3060,7 +3067,7 @@ DTSTART:20260107T123000Z
 DTEND:20260107T140500Z
 SUMMARY:Mr 
 LOCATION:301/ S
-DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 27/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 26/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260114T123000Z
@@ -3068,6 +3075,13 @@ DTEND:20260114T140500Z
 SUMMARY:Uwb (ć)
 LOCATION:
 DESCRIPTION:Uzbrojenie wozów bojowych 80\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 15/16
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260121T123000Z
+DTEND:20260121T140500Z
+SUMMARY:Mr 
+LOCATION:3/ 23A
+DESCRIPTION:Mr\nRodzaj zajęć: -\nNumer zajęć: 27/34\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 23
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260128T123000Z
@@ -3690,7 +3704,7 @@ DTSTART:20261127T070000Z
 DTEND:20261127T083500Z
 SUMMARY:REZ 
 LOCATION:
-DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 9/12
+DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 11/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261204T070000Z
@@ -3767,7 +3781,7 @@ DTSTART:20260430T060000Z
 DTEND:20260430T073500Z
 SUMMARY:ZŻWAT (ć)
 LOCATION:
-DESCRIPTION:Zbiórka żołnierzy WAT 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/3
+DESCRIPTION:Zbiórka żołnierzy WAT 107\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/4
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260528T060000Z
@@ -3830,7 +3844,7 @@ DTSTART:20261127T085000Z
 DTEND:20261127T102500Z
 SUMMARY:REZ 
 LOCATION:
-DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 10/12
+DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 12/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261204T085000Z
@@ -4117,7 +4131,7 @@ DTSTART:20261127T123000Z
 DTEND:20261127T140500Z
 SUMMARY:REZ 
 LOCATION:
-DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 11/12
+DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 13/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261204T123000Z
@@ -4229,7 +4243,7 @@ DTSTART:20261127T150000Z
 DTEND:20261127T163500Z
 SUMMARY:REZ 
 LOCATION:
-DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 12/12
+DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 14/14
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261218T150000Z
@@ -4258,6 +4272,13 @@ DTEND:20260108T163500Z
 SUMMARY:UeiM (ć)
 LOCATION:2/ 23A
 DESCRIPTION:Urządzenia elektryczne i mechatroniczne pojazdów 63\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 8/8
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260115T150000Z
+DTEND:20260115T163500Z
+SUMMARY:Pdm (ć)
+LOCATION:7/ 23A
+DESCRIPTION:Podstawy dynamiki maszyn 36\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/4\nProwadzący: dr hab. inż. (prof. ucz.) Luty Witold 37
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260122T150000Z
