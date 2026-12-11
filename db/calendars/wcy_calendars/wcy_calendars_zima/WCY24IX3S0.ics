@@ -2039,10 +2039,24 @@ LOCATION:316 S
 DESCRIPTION:Interfejsy komputerów\nRodzaj zajęć: Egzamin\nNumer zajęć: 1\nProwadzący: dr inż. Artur Arciuch
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270203T114000
+DTEND;TZID=Europe/Warsaw:20270203T131500
+SUMMARY:IO (E)
+LOCATION:316 S
+DESCRIPTION:Inżynieria oprogramowania\nRodzaj zajęć: Egzamin\nNumer zajęć: 1\nProwadzący: dr inż. Grzegorz Bliźniuk
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270216T080000
 DTEND;TZID=Europe/Warsaw:20270216T093500
 SUMMARY:IK (Ep)
 LOCATION:316 S
 DESCRIPTION:Interfejsy komputerów\nRodzaj zajęć: Egzamin poprawkowy\nNumer zajęć: 1\nProwadzący: dr inż. Artur Arciuch
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270217T114000
+DTEND;TZID=Europe/Warsaw:20270217T131500
+SUMMARY:IO (Ep)
+LOCATION:316 S
+DESCRIPTION:Inżynieria oprogramowania\nRodzaj zajęć: Egzamin poprawkowy\nNumer zajęć: 1\nProwadzący: dr inż. Grzegorz Bliźniuk
 END:VEVENT
 END:VCALENDAR
