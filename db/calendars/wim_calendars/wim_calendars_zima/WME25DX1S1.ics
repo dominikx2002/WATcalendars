@@ -1152,13 +1152,6 @@ LOCATION:9/ 21; 15/ 21; 17a/ 21; 17b/ 21
 DESCRIPTION:Materiały i technologie w budowie pojazdów 21\nRodzaj zajęć: (Zp/lab.)\nNumer zajęć: 1/1\nProwadzący: dr inż. Chrzanowski Wojciech 22
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20260209T123000Z
-DTEND:20260209T140500Z
-SUMMARY:ITrD (Zp. Ćw)
-LOCATION:54/ 62
-DESCRIPTION:Infrastruktura transportu drogowego 10\nRodzaj zajęć: (Zp. Ćw)\nNumer zajęć: 1/1\nProwadzący: dr inż. Wieczorek Marcin 11
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20260216T123000Z
 DTEND:20260216T140500Z
 SUMMARY:ITrD (Zp.)
@@ -1598,6 +1591,13 @@ DTEND:20260210T121500Z
 SUMMARY:Pms 
 LOCATION:
 DESCRIPTION:Pms\nRodzaj zajęć: -\nNumer zajęć: 3/35
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260217T104000Z
+DTEND:20260217T121500Z
+SUMMARY:ITrD (Zp. Ćw)
+LOCATION:8/ 62
+DESCRIPTION:Infrastruktura transportu drogowego 10\nRodzaj zajęć: (Zp. Ćw)\nNumer zajęć: 1/1\nProwadzący: dr inż. Wieczorek Marcin 11
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261007T113000Z

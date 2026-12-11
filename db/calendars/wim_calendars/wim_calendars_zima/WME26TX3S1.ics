@@ -1180,13 +1180,6 @@ LOCATION:301/ S
 DESCRIPTION:Podstawy zarządzania i przedsiębiorczości 32\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/8
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261222T150000Z
-DTEND:20261222T163500Z
-SUMMARY:Ez (ć)
-LOCATION:54/ 62
-DESCRIPTION:Etyka zawodowa 3\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/2\nProwadzący: dr Kasperski Marian 4
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261229T150000Z
 DTEND:20261229T163500Z
 SUMMARY:I 
@@ -2116,6 +2109,13 @@ DTEND:20260107T121500Z
 SUMMARY:Mat2 (w)
 LOCATION:aula/ 135
 DESCRIPTION:Matematyka 2 16\nRodzaj zajęć: Wykład\nNumer zajęć: 17/17\nProwadzący: dr Prusińska Agnieszka 17
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260121T104000Z
+DTEND:20260121T121500Z
+SUMMARY:Ez (ć)
+LOCATION:51/ 62
+DESCRIPTION:Etyka zawodowa 3\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/2\nProwadzący: dr Kasperski Marian 4
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260128T104000Z

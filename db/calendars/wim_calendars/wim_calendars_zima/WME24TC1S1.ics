@@ -74,6 +74,13 @@ LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 2/161
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260118T070000Z
+DTEND:20260118T083500Z
+SUMMARY:App (S)
+LOCATION:5/ 23A
+DESCRIPTION:Aspekty praktyczne projektowania uniwersalnego w obszarze transportu indywidualnego 1\nRodzaj zajęć: Seminarium\nNumer zajęć: 1/4\nProwadzący: dr inż. Ziubiński Mateusz 2
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260125T070000Z
 DTEND:20260125T083500Z
 SUMMARY:But (w)
@@ -512,7 +519,7 @@ DTSTART:20260118T123000Z
 DTEND:20260118T140500Z
 SUMMARY:App (S)
 LOCATION:6/ 23A
-DESCRIPTION:Aspekty praktyczne projektowania uniwersalnego w obszarze transportu indywidualnego 1\nRodzaj zajęć: Seminarium\nNumer zajęć: 1/4\nProwadzący: dr inż. Ziubiński Mateusz 2
+DESCRIPTION:Aspekty praktyczne projektowania uniwersalnego w obszarze transportu indywidualnego 1\nRodzaj zajęć: Seminarium\nNumer zajęć: 2/4\nProwadzący: dr inż. Ziubiński Mateusz 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260125T123000Z
@@ -631,7 +638,7 @@ DTSTART:20260118T150000Z
 DTEND:20260118T163500Z
 SUMMARY:App (S)
 LOCATION:6/ 23A
-DESCRIPTION:Aspekty praktyczne projektowania uniwersalnego w obszarze transportu indywidualnego 1\nRodzaj zajęć: Seminarium\nNumer zajęć: 2/4\nProwadzący: dr inż. Ziubiński Mateusz 2
+DESCRIPTION:Aspekty praktyczne projektowania uniwersalnego w obszarze transportu indywidualnego 1\nRodzaj zajęć: Seminarium\nNumer zajęć: 3/4\nProwadzący: dr inż. Ziubiński Mateusz 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260201T150000Z
@@ -1577,13 +1584,6 @@ DTEND:20261216T121500Z
 SUMMARY:PeUT (ć)
 LOCATION:2/ 23A
 DESCRIPTION:Podstawy eksploatacji urządzeń technicznych 68\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/7
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261223T104000Z
-DTEND:20261223T121500Z
-SUMMARY:App (S)
-LOCATION:6/ 23A
-DESCRIPTION:Aspekty praktyczne projektowania uniwersalnego w obszarze transportu indywidualnego 1\nRodzaj zajęć: Seminarium\nNumer zajęć: 3/4\nProwadzący: dr inż. Ziubiński Mateusz 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261230T104000Z

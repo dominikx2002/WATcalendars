@@ -389,6 +389,13 @@ LOCATION:2/ 23A
 DESCRIPTION:Podstawy automatyki i robotyki 51\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/3\nProwadzący: dr hab. inż.(prof. ucz.) Żardecki Dariusz 52
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20261214T123000Z
+DTEND:20261214T140500Z
+SUMMARY:Kszm1 (ć)
+LOCATION:6/ 62
+DESCRIPTION:Komputerowa symulacja zagadnień mechaniki 1 31\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/5\nProwadzący: dr hab. inż.(prof. ucz.) Krasoń Wiesław 32
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20261221T123000Z
 DTEND:20261221T140500Z
 SUMMARY:Kwpro (L)
@@ -513,6 +520,13 @@ DTEND:20261207T163500Z
 SUMMARY:Kwpro (L)
 LOCATION:6/ 62
 DESCRIPTION:Komputerowe wspomaganie projektowania 38\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6/12\nProwadzący: dr inż. Sybilski Kamil 39
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261214T150000Z
+DTEND:20261214T163500Z
+SUMMARY:Kszm1 (ć)
+LOCATION:6/ 62
+DESCRIPTION:Komputerowa symulacja zagadnień mechaniki 1 31\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/5\nProwadzący: dr hab. inż.(prof. ucz.) Krasoń Wiesław 32
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261221T150000Z
@@ -855,7 +869,7 @@ DTSTART:20261208T085000Z
 DTEND:20261208T102500Z
 SUMMARY:Kszm1 (ć)
 LOCATION:53/ 62
-DESCRIPTION:Komputerowa symulacja zagadnień mechaniki 1 31\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/5\nProwadzący: dr hab. inż.(prof. ucz.) Krasoń Wiesław 32
+DESCRIPTION:Komputerowa symulacja zagadnień mechaniki 1 31\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/5\nProwadzący: dr hab. inż.(prof. ucz.) Krasoń Wiesław 32
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261215T085000Z
@@ -974,7 +988,7 @@ DTSTART:20261201T104000Z
 DTEND:20261201T121500Z
 SUMMARY:Kszm1 (ć)
 LOCATION:53/ 62
-DESCRIPTION:Komputerowa symulacja zagadnień mechaniki 1 31\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/5\nProwadzący: dr hab. inż.(prof. ucz.) Krasoń Wiesław 32
+DESCRIPTION:Komputerowa symulacja zagadnień mechaniki 1 31\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/5\nProwadzący: dr hab. inż.(prof. ucz.) Krasoń Wiesław 32
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261208T104000Z
@@ -1255,20 +1269,6 @@ DTEND:20261124T182500Z
 SUMMARY:App (L)
 LOCATION:7/ 23A; 5/ 23A; 3/ 23A
 DESCRIPTION:Aspekty praktyczne projektowania uniwersalnego w obszarze transportu indywidualnego 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5/11
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261215T165000Z
-DTEND:20261215T182500Z
-SUMMARY:Kszm1 (ć)
-LOCATION:53/ 62
-DESCRIPTION:Komputerowa symulacja zagadnień mechaniki 1 31\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/5\nProwadzący: dr hab. inż.(prof. ucz.) Krasoń Wiesław 32
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261222T165000Z
-DTEND:20261222T182500Z
-SUMMARY:Kszm1 (ć)
-LOCATION:53/ 62
-DESCRIPTION:Komputerowa symulacja zagadnień mechaniki 1 31\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/5\nProwadzący: dr hab. inż.(prof. ucz.) Krasoń Wiesław 32
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261229T165000Z

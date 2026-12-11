@@ -636,9 +636,9 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261212T123000Z
 DTEND:20261212T140500Z
-SUMMARY:Pe,f (ć)
-LOCATION:52/ 62
-DESCRIPTION:Podstawy ekonomii, finanse i rachunkowość 47\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/7
+SUMMARY:MiTwBM (L)
+LOCATION:9/ 21; 17a/ 21; 17b/ 21
+DESCRIPTION:Materiały i technologie w budowie pojazdów 21\nRodzaj zajęć: Laboratorium\nNumer zajęć: 1/4\nProwadzący: dr inż. Napadłek Wojciech 22
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261219T123000Z
@@ -790,9 +790,9 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261212T150000Z
 DTEND:20261212T163500Z
-SUMMARY:Pe,f (ć)
-LOCATION:52/ 62
-DESCRIPTION:Podstawy ekonomii, finanse i rachunkowość 47\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/7
+SUMMARY:MiTwBM (L)
+LOCATION:1/ 21; 9/ 21; 17a/ 21; 17b/ 21
+DESCRIPTION:Materiały i technologie w budowie pojazdów 21\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/4\nProwadzący: dr inż. Napadłek Wojciech 22
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261219T150000Z
@@ -849,13 +849,6 @@ DTEND:20260206T163500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 38/112
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20260213T150000Z
-DTEND:20260213T163500Z
-SUMMARY:ITrD (Zp.)
-LOCATION:54/ 62
-DESCRIPTION:Infrastruktura transportu drogowego 10\nRodzaj zajęć: (Zp.)\nNumer zajęć: 1/1\nProwadzący: dr inż. Wieczorek Marcin 11
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260220T150000Z
@@ -937,16 +930,16 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261212T165000Z
 DTEND:20261212T182500Z
-SUMMARY:MiTwBM (w)
-LOCATION:5/ 20
-DESCRIPTION:Materiały i technologie w budowie pojazdów 21\nRodzaj zajęć: Wykład\nNumer zajęć: 5/10\nProwadzący: dr inż. Napadłek Wojciech 22
+SUMMARY:Pe,f (ć)
+LOCATION:52/ 62
+DESCRIPTION:Podstawy ekonomii, finanse i rachunkowość 47\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/7
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261219T165000Z
 DTEND:20261219T182500Z
-SUMMARY:MiTwBM (L)
-LOCATION:1/ 21; 9/ 21; 17a/ 21; 17b/ 21
-DESCRIPTION:Materiały i technologie w budowie pojazdów 21\nRodzaj zajęć: Laboratorium\nNumer zajęć: 1/4\nProwadzący: dr inż. Napadłek Wojciech 22
+SUMMARY:MiTwBM (w)
+LOCATION:1/ 21
+DESCRIPTION:Materiały i technologie w budowie pojazdów 21\nRodzaj zajęć: Wykład\nNumer zajęć: 5/10\nProwadzący: dr inż. Napadłek Wojciech 22
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261226T165000Z
@@ -1077,16 +1070,16 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261212T184000Z
 DTEND:20261212T201500Z
-SUMMARY:MiTwBM (w)
-LOCATION:5/ 20
-DESCRIPTION:Materiały i technologie w budowie pojazdów 21\nRodzaj zajęć: Wykład\nNumer zajęć: 6/10\nProwadzący: dr inż. Napadłek Wojciech 22
+SUMMARY:Pe,f (ć)
+LOCATION:52/ 62
+DESCRIPTION:Podstawy ekonomii, finanse i rachunkowość 47\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/7
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261219T184000Z
 DTEND:20261219T201500Z
-SUMMARY:MiTwBM (L)
-LOCATION:1/ 21; 9/ 21; 17a/ 21; 17b/ 21
-DESCRIPTION:Materiały i technologie w budowie pojazdów 21\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/4\nProwadzący: dr inż. Napadłek Wojciech 22
+SUMMARY:MiTwBM (w)
+LOCATION:1/ 21
+DESCRIPTION:Materiały i technologie w budowie pojazdów 21\nRodzaj zajęć: Wykład\nNumer zajęć: 6/10\nProwadzący: dr inż. Napadłek Wojciech 22
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261226T184000Z
@@ -1724,6 +1717,13 @@ DTEND:20260207T140500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 86/112
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260214T123000Z
+DTEND:20260214T140500Z
+SUMMARY:ITrD (Zp.)
+LOCATION:8/ 62
+DESCRIPTION:Infrastruktura transportu drogowego 10\nRodzaj zajęć: (Zp.)\nNumer zajęć: 1/1\nProwadzący: dr inż. Wieczorek Marcin 11
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260228T123000Z

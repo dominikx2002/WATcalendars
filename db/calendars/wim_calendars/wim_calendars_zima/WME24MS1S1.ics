@@ -1901,13 +1901,6 @@ LOCATION:55/ 62
 DESCRIPTION:PiN\nRodzaj zajęć: -\nNumer zajęć: 28/40\nProwadzący: dr inż. (prof. ucz.) Żuchowski Andrzej 16
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20260114T070000Z
-DTEND:20260114T083500Z
-SUMMARY:App (S)
-LOCATION:5/ 23A
-DESCRIPTION:Aspekty praktyczne projektowania uniwersalnego w obszarze transportu indywidualnego 1\nRodzaj zajęć: Seminarium\nNumer zajęć: 4/4\nProwadzący: dr inż. Ziubiński Mateusz 2
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20260121T070000Z
 DTEND:20260121T083500Z
 SUMMARY:PiN 
@@ -2158,6 +2151,13 @@ DTEND:20261210T140500Z
 SUMMARY:PiN 
 LOCATION:51/ 62
 DESCRIPTION:PiN\nRodzaj zajęć: -\nNumer zajęć: 33/40\nProwadzący: dr inż. Ziubiński Mateusz 2
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261217T123000Z
+DTEND:20261217T140500Z
+SUMMARY:App (S)
+LOCATION:19/ 23a
+DESCRIPTION:Aspekty praktyczne projektowania uniwersalnego w obszarze transportu indywidualnego 1\nRodzaj zajęć: Seminarium\nNumer zajęć: 4/4\nProwadzący: dr inż. Ziubiński Mateusz 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261224T123000Z

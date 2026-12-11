@@ -536,13 +536,6 @@ LOCATION:55/ 62
 DESCRIPTION:Prawo w logistyce 39\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/9\nProwadzący: dr n.społ. inż. Rogowski Bogusław 40
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261214T150000Z
-DTEND:20261214T163500Z
-SUMMARY:Mil (ć)
-LOCATION:6/ 16
-DESCRIPTION:Metody ilościowe w logistyce 28\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/10\nProwadzący: prof.dr hab. Mitkow Szymon 29
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261221T150000Z
 DTEND:20261221T163500Z
 SUMMARY:PLog. (ć)
@@ -1044,7 +1037,7 @@ DTSTART:20261103T150000Z
 DTEND:20261103T163500Z
 SUMMARY:Mil (ć)
 LOCATION:8/ 16
-DESCRIPTION:Metody ilościowe w logistyce 28\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/10\nProwadzący: prof.dr hab. Mitkow Szymon 29
+DESCRIPTION:Metody ilościowe w logistyce 28\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/10\nProwadzący: prof.dr hab. Mitkow Szymon 29
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261110T150000Z
@@ -1087,6 +1080,13 @@ DTEND:20260105T163500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 31/161
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260112T150000Z
+DTEND:20260112T163500Z
+SUMMARY:Mil (ć)
+LOCATION:6/ 16
+DESCRIPTION:Metody ilościowe w logistyce 28\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/10\nProwadzący: prof.dr hab. Mitkow Szymon 29
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260330T140000Z
