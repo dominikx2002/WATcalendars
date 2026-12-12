@@ -900,32 +900,25 @@ LOCATION:15/ 23A
 DESCRIPTION:Podstawy techniki samochodowej 53\nRodzaj zajęć: Wykład\nNumer zajęć: 10/10\nProwadzący: dr hab. inż.(prof. ucz.) Jackowski Jerzy 54
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20260131T150000Z
-DTEND:20260131T163500Z
-SUMMARY:S.D. (S)
-LOCATION:2/ 23A; 3/ 23A; 6/ 23A; 5/ 23A
-DESCRIPTION:Seminarium Dyplomowe. 55\nRodzaj zajęć: Seminarium\nNumer zajęć: 2/5
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20260221T150000Z
 DTEND:20260221T163500Z
 SUMMARY:S.D. (S)
 LOCATION:2/ 23A; 3/ 23A; 6/ 23A
-DESCRIPTION:Seminarium Dyplomowe. 55\nRodzaj zajęć: Seminarium\nNumer zajęć: 3/5
+DESCRIPTION:Seminarium Dyplomowe. 55\nRodzaj zajęć: Seminarium\nNumer zajęć: 2/5
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260418T140000Z
 DTEND:20260418T153500Z
 SUMMARY:S.D. (S)
 LOCATION:2/ 23A; 3/ 23A; 6/ 23A
-DESCRIPTION:Seminarium Dyplomowe. 55\nRodzaj zajęć: Seminarium\nNumer zajęć: 4/5
+DESCRIPTION:Seminarium Dyplomowe. 55\nRodzaj zajęć: Seminarium\nNumer zajęć: 3/5
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260613T140000Z
 DTEND:20260613T153500Z
 SUMMARY:S.D. (S)
 LOCATION:2/ 23A; 3/ 23A; 6/ 23A
-DESCRIPTION:Seminarium Dyplomowe. 55\nRodzaj zajęć: Seminarium\nNumer zajęć: 5/5
+DESCRIPTION:Seminarium Dyplomowe. 55\nRodzaj zajęć: Seminarium\nNumer zajęć: 4/5
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261122T165000Z
@@ -933,5 +926,12 @@ DTEND:20261122T182500Z
 SUMMARY:Mr. (ć)
 LOCATION:15/ 23A
 DESCRIPTION:Mechanika ruchu samochodów w krytycznych sytuacjach I 27\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/3
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261213T165000Z
+DTEND:20261213T182500Z
+SUMMARY:S.D. (S)
+LOCATION:
+DESCRIPTION:Seminarium Dyplomowe. 55\nRodzaj zajęć: Seminarium\nNumer zajęć: 5/5
 END:VEVENT
 END:VCALENDAR
