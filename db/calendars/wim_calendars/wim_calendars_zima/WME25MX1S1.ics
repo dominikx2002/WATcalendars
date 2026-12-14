@@ -508,6 +508,13 @@ LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 12/154
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20261221T150000Z
+DTEND:20261221T163500Z
+SUMMARY:CAD (L)
+LOCATION:9/ 54; 11/ 54
+DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/12\nProwadzący: dr inż. Grzelak Krzysztof 2
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20261228T150000Z
 DTEND:20261228T163500Z
 SUMMARY:I 
@@ -855,7 +862,7 @@ DTSTART:20261013T075000Z
 DTEND:20261013T092500Z
 SUMMARY:CAD (L)
 LOCATION:29/ 54; 30/ 54
-DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/12\nProwadzący: dr inż. Grzelak Krzysztof 2
+DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3/12\nProwadzący: dr inż. Grzelak Krzysztof 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261020T075000Z
@@ -876,7 +883,7 @@ DTSTART:20261103T085000Z
 DTEND:20261103T102500Z
 SUMMARY:CAD (L)
 LOCATION:29/ 54
-DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3/12
+DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4/12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261110T085000Z
@@ -890,14 +897,14 @@ DTSTART:20261117T085000Z
 DTEND:20261117T102500Z
 SUMMARY:CAD (L)
 LOCATION:9/ 54; 18/ 54
-DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4/12
+DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5/12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261124T085000Z
 DTEND:20261124T102500Z
 SUMMARY:CAD (L)
 LOCATION:9/ 54; 18/ 54
-DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5/12
+DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6/12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261201T085000Z
@@ -912,13 +919,6 @@ DTEND:20261208T102500Z
 SUMMARY:Mkm2 (L)
 LOCATION:14/ 34; 15/ 34; 24/ 34
 DESCRIPTION:Materiały konstrukcyjne w budowie maszyn 2 24\nRodzaj zajęć: Laboratorium\nNumer zajęć: 1/8
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261215T085000Z
-DTEND:20261215T102500Z
-SUMMARY:CAD (L)
-LOCATION:9/ 54; 11/ 54
-DESCRIPTION:CAD dla mechaników 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6/12\nProwadzący: dr inż. Grzelak Krzysztof 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261222T085000Z

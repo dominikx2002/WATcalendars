@@ -669,13 +669,6 @@ LOCATION:7/ 23A; 6/ 23A
 DESCRIPTION:Aspekty praktyczne projektowania uniwersalnego w obszarze transportu indywidualnego 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 1/11
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261130T165000Z
-DTEND:20261130T182500Z
-SUMMARY:App (L)
-LOCATION:7/ 23A; 6/ 23A
-DESCRIPTION:Aspekty praktyczne projektowania uniwersalnego w obszarze transportu indywidualnego 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/11
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261228T165000Z
 DTEND:20261228T182500Z
 SUMMARY:I 
@@ -1164,6 +1157,13 @@ DTEND:20261208T163500Z
 SUMMARY:E-L (L)
 LOCATION:
 DESCRIPTION:E-logistyka 28\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/4\nProwadzący: dr inż. Waśniewski Tomasz 29
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261215T150000Z
+DTEND:20261215T163500Z
+SUMMARY:App (L)
+LOCATION:7/ 23A
+DESCRIPTION:Aspekty praktyczne projektowania uniwersalnego w obszarze transportu indywidualnego 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/11
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261222T150000Z

@@ -634,6 +634,13 @@ LOCATION:
 DESCRIPTION:Rozpoznanie i Armie Innych Państw 63\nRodzaj zajęć: Wykład\nNumer zajęć: 1/4\nProwadzący: kpt. mgr Ślusakowicz Stanisław 64
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260125T150000Z
+DTEND:20260125T163500Z
+SUMMARY:WdI (L)
+LOCATION:53/ 62
+DESCRIPTION:Wprowadzenie do informatyki 94\nRodzaj zajęć: Laboratorium\nNumer zajęć: 1/11
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260329T140000Z
 DTEND:20260329T153500Z
 SUMMARY:P.św 
@@ -883,14 +890,14 @@ DTSTART:20261110T085000Z
 DTEND:20261110T102500Z
 SUMMARY:WdI (L)
 LOCATION:53/ 62
-DESCRIPTION:Wprowadzenie do informatyki 94\nRodzaj zajęć: Laboratorium\nNumer zajęć: 1/11
+DESCRIPTION:Wprowadzenie do informatyki 94\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/11
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261117T085000Z
 DTEND:20261117T102500Z
 SUMMARY:WdI (L)
 LOCATION:53/ 62
-DESCRIPTION:Wprowadzenie do informatyki 94\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/11
+DESCRIPTION:Wprowadzenie do informatyki 94\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3/11
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261124T085000Z
@@ -904,7 +911,7 @@ DTSTART:20261201T085000Z
 DTEND:20261201T102500Z
 SUMMARY:WdI (L)
 LOCATION:53/ 62
-DESCRIPTION:Wprowadzenie do informatyki 94\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3/11
+DESCRIPTION:Wprowadzenie do informatyki 94\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4/11
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261208T085000Z
@@ -912,13 +919,6 @@ DTEND:20261208T102500Z
 SUMMARY:HP (ć)
 LOCATION:55/ 62
 DESCRIPTION:Historia Polski 9\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/3
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261215T085000Z
-DTEND:20261215T102500Z
-SUMMARY:WdI (L)
-LOCATION:53/ 62
-DESCRIPTION:Wprowadzenie do informatyki 94\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4/11
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261222T085000Z

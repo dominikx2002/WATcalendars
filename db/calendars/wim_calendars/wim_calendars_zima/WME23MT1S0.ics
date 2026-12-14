@@ -1747,13 +1747,6 @@ LOCATION:
 DESCRIPTION:Zbiórka żołnierzy WAT 99\nRodzaj zajęć: (i)\nNumer zajęć: 2/3
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261223T070000Z
-DTEND:20261223T083500Z
-SUMMARY:Pt (S)
-LOCATION:20/ 68
-DESCRIPTION:Prawo transportowe 49\nRodzaj zajęć: Seminarium\nNumer zajęć: 2/4\nProwadzący: dr inż. Chojnowski Janusz 50
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261230T070000Z
 DTEND:20261230T083500Z
 SUMMARY:I 
@@ -2661,7 +2654,7 @@ DTSTART:20260114T070000Z
 DTEND:20260114T083500Z
 SUMMARY:Pt (S)
 LOCATION:2/ 68
-DESCRIPTION:Prawo transportowe 49\nRodzaj zajęć: Seminarium\nNumer zajęć: 3/4\nProwadzący: dr inż. Chojnowski Janusz 50
+DESCRIPTION:Prawo transportowe 49\nRodzaj zajęć: Seminarium\nNumer zajęć: 2/4\nProwadzący: dr inż. Chojnowski Janusz 50
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260121T070000Z
@@ -3095,7 +3088,7 @@ DTSTART:20261217T104000Z
 DTEND:20261217T121500Z
 SUMMARY:Pt (S)
 LOCATION:20/ 68
-DESCRIPTION:Prawo transportowe 49\nRodzaj zajęć: Seminarium\nNumer zajęć: 4/4\nProwadzący: dr inż. Chojnowski Janusz 50
+DESCRIPTION:Prawo transportowe 49\nRodzaj zajęć: Seminarium\nNumer zajęć: 3/4\nProwadzący: dr inż. Chojnowski Janusz 50
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261224T104000Z
@@ -4076,6 +4069,13 @@ DTEND:20260101T102500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 102/168
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260108T085000Z
+DTEND:20260108T102500Z
+SUMMARY:Pt (S)
+LOCATION:20/ 68
+DESCRIPTION:Prawo transportowe 49\nRodzaj zajęć: Seminarium\nNumer zajęć: 4/4\nProwadzący: dr inż. Chojnowski Janusz 50
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260115T085000Z

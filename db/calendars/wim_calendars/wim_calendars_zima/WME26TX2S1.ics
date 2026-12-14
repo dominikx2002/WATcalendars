@@ -578,18 +578,11 @@ LOCATION:53/ 62
 DESCRIPTION:Wprowadzenie do informatyki. 39\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3/11
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261215T070000Z
-DTEND:20261215T083500Z
-SUMMARY:Wdi. (L)
-LOCATION:53/ 62
-DESCRIPTION:Wprowadzenie do informatyki. 39\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4/11
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261222T070000Z
 DTEND:20261222T083500Z
 SUMMARY:Wdi. (L)
 LOCATION:53/ 62
-DESCRIPTION:Wprowadzenie do informatyki. 39\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5/11
+DESCRIPTION:Wprowadzenie do informatyki. 39\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4/11
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261229T070000Z
@@ -744,6 +737,13 @@ DTEND:20260112T102500Z
 SUMMARY:Mat2 (ć)
 LOCATION:54/ 62
 DESCRIPTION:Matematyka 2 16\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/17\nProwadzący: dr Prusińska Agnieszka 17
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260119T085000Z
+DTEND:20260119T102500Z
+SUMMARY:Wdi. (L)
+LOCATION:53/ 62
+DESCRIPTION:Wprowadzenie do informatyki. 39\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5/11
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260126T085000Z
