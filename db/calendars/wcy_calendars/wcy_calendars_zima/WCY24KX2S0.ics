@@ -2025,6 +2025,13 @@ LOCATION:314 S
 DESCRIPTION:Podstawy zarządzania i przedsiębiorczości\nRodzaj zajęć: Wykład\nNumer zajęć: 8\nProwadzący: dr hab. inż. Magdalena Rzemieniak
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270201T133000
+DTEND;TZID=Europe/Warsaw:20270201T150500
+SUMMARY:Sck (Zp)
+LOCATION:121 65
+DESCRIPTION:Sieci komputerowe\nRodzaj zajęć: zal popr\nNumer zajęć: 1\nProwadzący: mgr inż. Grzegorz Kropiewnicki
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270202T080000
 DTEND;TZID=Europe/Warsaw:20270202T093500
 SUMMARY:IK (E)
@@ -2037,6 +2044,13 @@ DTEND;TZID=Europe/Warsaw:20270203T131500
 SUMMARY:IO (E)
 LOCATION:316 S
 DESCRIPTION:Inżynieria oprogramowania\nRodzaj zajęć: Egzamin\nNumer zajęć: 1\nProwadzący: dr inż. Grzegorz Bliźniuk
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270215T114000
+DTEND;TZID=Europe/Warsaw:20270215T131500
+SUMMARY:Sck (Zp)
+LOCATION:125 65
+DESCRIPTION:Sieci komputerowe\nRodzaj zajęć: zal popr\nNumer zajęć: 2\nProwadzący: mgr inż. Grzegorz Kropiewnicki
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270216T080000

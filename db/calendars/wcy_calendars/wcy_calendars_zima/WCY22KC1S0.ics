@@ -2010,4 +2010,18 @@ SUMMARY:Dtu (P)
 LOCATION:101 65
 DESCRIPTION:Diagnostyka i tolerowanie uszkodzeń\nRodzaj zajęć: Projekt\nNumer zajęć: 8\nProwadzący: mgr inż. Michał Melaniuk
 END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270201T114000
+DTEND;TZID=Europe/Warsaw:20270201T131500
+SUMMARY:Sr (Zp)
+LOCATION:120 65
+DESCRIPTION:Systemy rozproszone\nRodzaj zajęć: zal popr\nNumer zajęć: 1\nProwadzący: mgr inż. Grzegorz Kropiewnicki
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270215T095000
+DTEND;TZID=Europe/Warsaw:20270215T112500
+SUMMARY:Sr (Zp)
+LOCATION:125 65
+DESCRIPTION:Systemy rozproszone\nRodzaj zajęć: zal popr\nNumer zajęć: 2\nProwadzący: mgr inż. Grzegorz Kropiewnicki
+END:VEVENT
 END:VCALENDAR
