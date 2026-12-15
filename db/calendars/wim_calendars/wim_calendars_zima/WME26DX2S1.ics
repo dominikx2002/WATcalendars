@@ -1859,6 +1859,13 @@ LOCATION:120/ 54
 DESCRIPTION:Podstawy grafiki inżynierskiej 26\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 11/12\nProwadzący: dr inż. Torzewski Janusz 27
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20261217T070000Z
+DTEND:20261217T083500Z
+SUMMARY:M1 (ć)
+LOCATION:54/ 62
+DESCRIPTION:Matematyka 1 10\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 14/19\nProwadzący: dr Klepczarek Michał 11
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20261224T070000Z
 DTEND:20261224T083500Z
 SUMMARY:I 
@@ -1905,21 +1912,21 @@ DTSTART:20261022T075000Z
 DTEND:20261022T092500Z
 SUMMARY:M1 (ć)
 LOCATION:54/ 62
-DESCRIPTION:Matematyka 1 10\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 14/19\nProwadzący: dr Klepczarek Michał 11
+DESCRIPTION:Matematyka 1 10\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 15/19\nProwadzący: dr Klepczarek Michał 11
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261105T085000Z
 DTEND:20261105T102500Z
 SUMMARY:M1 (ć)
 LOCATION:54/ 62
-DESCRIPTION:Matematyka 1 10\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 15/19\nProwadzący: dr Klepczarek Michał 11
+DESCRIPTION:Matematyka 1 10\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 16/19\nProwadzący: dr Klepczarek Michał 11
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261112T085000Z
 DTEND:20261112T102500Z
 SUMMARY:M1 (ć)
 LOCATION:54/ 62
-DESCRIPTION:Matematyka 1 10\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 16/19\nProwadzący: dr Klepczarek Michał 11
+DESCRIPTION:Matematyka 1 10\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 17/19\nProwadzący: dr Klepczarek Michał 11
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261119T085000Z
@@ -1927,13 +1934,6 @@ DTEND:20261119T102500Z
 SUMMARY:PGI (ć)
 LOCATION:29/ 54; 30/ 54
 DESCRIPTION:Podstawy grafiki inżynierskiej 26\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 12/12\nProwadzący: dr inż. Torzewski Janusz 27
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261203T085000Z
-DTEND:20261203T102500Z
-SUMMARY:M1 (ć)
-LOCATION:54/ 62
-DESCRIPTION:Matematyka 1 10\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 17/19\nProwadzący: dr Klepczarek Michał 11
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261210T085000Z

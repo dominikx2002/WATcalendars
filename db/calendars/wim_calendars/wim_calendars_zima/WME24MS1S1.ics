@@ -711,6 +711,13 @@ LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 23/157
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260119T070000Z
+DTEND:20260119T083500Z
+SUMMARY:UeP1 (ć)
+LOCATION:1/ 21
+DESCRIPTION:Urządzenia elektryczne pojazdów 1 90\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/4\nProwadzący: dr inż. Trawiński Grzegorz 91
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260126T070000Z
 DTEND:20260126T083500Z
 SUMMARY:App (w)
@@ -1086,7 +1093,7 @@ DTSTART:20261222T123000Z
 DTEND:20261222T140500Z
 SUMMARY:UeP1 (ć)
 LOCATION:15/ 23A
-DESCRIPTION:Urządzenia elektryczne pojazdów 1 90\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/4
+DESCRIPTION:Urządzenia elektryczne pojazdów 1 90\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/4
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261229T123000Z
@@ -1997,13 +2004,6 @@ DTEND:20260107T102500Z
 SUMMARY:Pkm 
 LOCATION:116/ 54
 DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 27/29\nProwadzący: mgr Zamolska Monika 4
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20260114T085000Z
-DTEND:20260114T102500Z
-SUMMARY:UeP1 (ć)
-LOCATION:42/ 20
-DESCRIPTION:Urządzenia elektryczne pojazdów 1 90\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/4\nProwadzący: dr inż. Trawiński Grzegorz 91
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260121T085000Z

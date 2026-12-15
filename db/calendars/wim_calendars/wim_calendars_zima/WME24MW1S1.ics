@@ -88,6 +88,13 @@ LOCATION:
 DESCRIPTION:REZ\nRodzaj zajęć: -\nNumer zajęć: 1/228
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260118T070000Z
+DTEND:20260118T083500Z
+SUMMARY:Tpt (w)
+LOCATION:108/ 54
+DESCRIPTION:Technologia przetwórstwa tworzyw sztucznych 90\nRodzaj zajęć: Wykład\nNumer zajęć: 1/5\nProwadzący: dr inż. Kluczyński Janusz 91
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260201T070000Z
 DTEND:20260201T083500Z
 SUMMARY:Tou1 (Zp. Ćw)
@@ -386,7 +393,7 @@ DTSTART:20261026T123000Z
 DTEND:20261026T140500Z
 SUMMARY:Tpt (w)
 LOCATION:120/ 54
-DESCRIPTION:Technologia przetwórstwa tworzyw sztucznych 90\nRodzaj zajęć: Wykład\nNumer zajęć: 1/5\nProwadzący: dr inż. Kluczyński Janusz 91
+DESCRIPTION:Technologia przetwórstwa tworzyw sztucznych 90\nRodzaj zajęć: Wykład\nNumer zajęć: 2/5\nProwadzący: dr inż. Kluczyński Janusz 91
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261109T123000Z
@@ -1478,13 +1485,6 @@ DTSTART:20261216T085000Z
 DTEND:20261216T102500Z
 SUMMARY:Tpt (w)
 LOCATION:10/ 54A
-DESCRIPTION:Technologia przetwórstwa tworzyw sztucznych 90\nRodzaj zajęć: Wykład\nNumer zajęć: 2/5\nProwadzący: dr inż. Kluczyński Janusz 91
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261223T085000Z
-DTEND:20261223T102500Z
-SUMMARY:Tpt (w)
-LOCATION:109/ 54
 DESCRIPTION:Technologia przetwórstwa tworzyw sztucznych 90\nRodzaj zajęć: Wykład\nNumer zajęć: 3/5\nProwadzący: dr inż. Kluczyński Janusz 91
 END:VEVENT
 BEGIN:VEVENT

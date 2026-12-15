@@ -480,13 +480,6 @@ LOCATION:108/ 54
 DESCRIPTION:Matematyka 2 16\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/17\nProwadzący: dr Prusińska Agnieszka 17
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261221T123000Z
-DTEND:20261221T140500Z
-SUMMARY:PGI (ć)
-LOCATION:120/ 54
-DESCRIPTION:Podstawy grafiki inżynierskiej 25\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 8/12
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261228T123000Z
 DTEND:20261228T140500Z
 SUMMARY:I 
@@ -505,7 +498,7 @@ DTSTART:20260125T123000Z
 DTEND:20260125T140500Z
 SUMMARY:PGI (ć)
 LOCATION:120/ 54
-DESCRIPTION:Podstawy grafiki inżynierskiej 25\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 9/12
+DESCRIPTION:Podstawy grafiki inżynierskiej 25\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 8/12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260201T123000Z
@@ -862,7 +855,7 @@ DTSTART:20260112T085000Z
 DTEND:20260112T102500Z
 SUMMARY:PGI (ć)
 LOCATION:29/ 54; 30/ 54
-DESCRIPTION:Podstawy grafiki inżynierskiej 25\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 10/12\nProwadzący: dr hab. inż. (prof. ucz.) Hutsaylyuk Volodymyr 26
+DESCRIPTION:Podstawy grafiki inżynierskiej 25\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 9/12\nProwadzący: dr hab. inż. (prof. ucz.) Hutsaylyuk Volodymyr 26
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260119T085000Z
@@ -1590,14 +1583,14 @@ DTSTART:20261028T123000Z
 DTEND:20261028T140500Z
 SUMMARY:PGI (ć)
 LOCATION:120/ 54
-DESCRIPTION:Podstawy grafiki inżynierskiej 25\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 11/12
+DESCRIPTION:Podstawy grafiki inżynierskiej 25\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 10/12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261104T123000Z
 DTEND:20261104T140500Z
 SUMMARY:PGI (ć)
 LOCATION:120/ 54
-DESCRIPTION:Podstawy grafiki inżynierskiej 25\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 12/12
+DESCRIPTION:Podstawy grafiki inżynierskiej 25\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 11/12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261111T123000Z
@@ -1834,7 +1827,7 @@ BEGIN:VEVENT
 DTSTART:20261217T070000Z
 DTEND:20261217T083500Z
 SUMMARY:Mat2 (ć)
-LOCATION:54/ 62
+LOCATION:
 DESCRIPTION:Matematyka 2 16\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 12/17\nProwadzący: dr Prusińska Agnieszka 17
 END:VEVENT
 BEGIN:VEVENT
@@ -2200,6 +2193,13 @@ DTEND:20261231T140500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 67/161
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260114T123000Z
+DTEND:20260114T140500Z
+SUMMARY:PGI (ć)
+LOCATION:01/ 54A
+DESCRIPTION:Podstawy grafiki inżynierskiej 25\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 12/12
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260204T123000Z
