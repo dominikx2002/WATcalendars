@@ -1203,9 +1203,9 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260123T184000Z
 DTEND:20260123T201500Z
-SUMMARY:Qe. (L)
-LOCATION:18/ 54
-DESCRIPTION:Quality engineering in modern production technologies 50\nRodzaj zajęć: Laboratorium\nNumer zajęć: 10/12\nProwadzący: dr inż. Kluczyński Janusz 51
+SUMMARY:ZMwBM (L)
+LOCATION:5/ 62
+DESCRIPTION:Zaawansowane materiały w budowie maszyn 61\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4/4\nProwadzący: dr hab. inż. (prof. ucz.) Wachowski Marcin 62
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260130T184000Z
@@ -1646,7 +1646,7 @@ DTSTART:20261220T104000Z
 DTEND:20261220T121500Z
 SUMMARY:Qe. (L)
 LOCATION:18/ 54
-DESCRIPTION:Quality engineering in modern production technologies 50\nRodzaj zajęć: Laboratorium\nNumer zajęć: 11/12\nProwadzący: dr inż. Kluczyński Janusz 51
+DESCRIPTION:Quality engineering in modern production technologies 50\nRodzaj zajęć: Laboratorium\nNumer zajęć: 10/12\nProwadzący: dr inż. Kluczyński Janusz 51
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261227T104000Z
@@ -1814,7 +1814,7 @@ DTSTART:20261220T123000Z
 DTEND:20261220T140500Z
 SUMMARY:Qe. (L)
 LOCATION:18/ 54
-DESCRIPTION:Quality engineering in modern production technologies 50\nRodzaj zajęć: Laboratorium\nNumer zajęć: 12/12\nProwadzący: dr inż. Kluczyński Janusz 51
+DESCRIPTION:Quality engineering in modern production technologies 50\nRodzaj zajęć: Laboratorium\nNumer zajęć: 11/12\nProwadzący: dr inż. Kluczyński Janusz 51
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261227T123000Z
@@ -1992,13 +1992,6 @@ LOCATION:53/ 62
 DESCRIPTION:Eksperymentalne badania materiałów dla potrzeb modelowania numerycznego 1\nRodzaj zajęć: Laboratorium\nNumer zajęć: 9/11
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20260124T150000Z
-DTEND:20260124T163500Z
-SUMMARY:ZMwBM (L)
-LOCATION:5/ 62
-DESCRIPTION:Zaawansowane materiały w budowie maszyn 61\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4/4\nProwadzący: dr hab. inż. (prof. ucz.) Wachowski Marcin 62
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20260131T150000Z
 DTEND:20260131T163500Z
 SUMMARY:Ebm (L)
@@ -2095,6 +2088,13 @@ DTEND:20260103T182500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 101/112
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260117T165000Z
+DTEND:20260117T182500Z
+SUMMARY:Qe. (L)
+LOCATION:18/ 54
+DESCRIPTION:Quality engineering in modern production technologies 50\nRodzaj zajęć: Laboratorium\nNumer zajęć: 12/12\nProwadzący: dr inż. Kluczyński Janusz 51
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260131T165000Z
