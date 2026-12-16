@@ -1073,13 +1073,6 @@ LOCATION:218 65
 DESCRIPTION:Introduction to Computer Networking\nRodzaj zajęć: Egzamin\nNumer zajęć: 1\nProwadzący: dr inż. Witold Żorski
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20270113T080000
-DTEND;TZID=Europe/Warsaw:20270113T093500
-SUMMARY:Eqc (w)
-LOCATION:078 S
-DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Wykład\nNumer zajęć: 7\nProwadzący: dr inż. Joanna Wiśniewska
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270113T095000
 DTEND;TZID=Europe/Warsaw:20270113T112500
 SUMMARY:Eqc (L)
@@ -1122,6 +1115,20 @@ LOCATION:125 65
 DESCRIPTION:Introduction to Computer Networking\nRodzaj zajęć: Laboratorium\nNumer zajęć: 7\nProwadzący: mgr inż. Sebastian Łeska
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270115T095000
+DTEND;TZID=Europe/Warsaw:20270115T112500
+SUMMARY:Eqc (w)
+LOCATION:078 S
+DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Wykład\nNumer zajęć: 7\nProwadzący: dr inż. Joanna Wiśniewska
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270115T114000
+DTEND;TZID=Europe/Warsaw:20270115T131500
+SUMMARY:Eqc (L)
+LOCATION:078 S
+DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Laboratorium\nNumer zajęć: 7\nProwadzący: dr inż. Joanna Wiśniewska
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270119T114000
 DTEND;TZID=Europe/Warsaw:20270119T131500
 SUMMARY:JEt (L)
@@ -1140,7 +1147,7 @@ DTSTART;TZID=Europe/Warsaw:20270120T095000
 DTEND;TZID=Europe/Warsaw:20270120T112500
 SUMMARY:Eqc (L)
 LOCATION:078 S
-DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Laboratorium\nNumer zajęć: 7\nProwadzący: dr inż. Joanna Wiśniewska
+DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Laboratorium\nNumer zajęć: 8\nProwadzący: dr inż. Joanna Wiśniewska
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270120T114000
@@ -1169,13 +1176,6 @@ DTEND;TZID=Europe/Warsaw:20270122T093500
 SUMMARY:Icn (L)
 LOCATION:125 65
 DESCRIPTION:Introduction to Computer Networking\nRodzaj zajęć: Laboratorium\nNumer zajęć: 8\nProwadzący: mgr inż. Sebastian Łeska
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20270127T095000
-DTEND;TZID=Europe/Warsaw:20270127T112500
-SUMMARY:Eqc (L)
-LOCATION:078 S
-DESCRIPTION:Essential of quantum cryptography\nRodzaj zajęć: Laboratorium\nNumer zajęć: 8\nProwadzący: dr inż. Joanna Wiśniewska
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270128T114000
