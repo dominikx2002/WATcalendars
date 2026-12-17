@@ -1766,13 +1766,6 @@ LOCATION:139 S
 DESCRIPTION:Fizyka 2\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4\nProwadzący: dr inż. Waldemar Larkowski; dr inż. Krzysztof Murawski
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261223T133000
-DTEND;TZID=Europe/Warsaw:20261223T150500
-SUMMARY:Pwd (ć)
-LOCATION:2 45
-DESCRIPTION:Przywództwo w dowodzeniu\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4\nProwadzący: dr Kazimierz Piotrkowski
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270107T080000
 DTEND;TZID=Europe/Warsaw:20270107T093500
 SUMMARY:WF (ć)
@@ -1799,13 +1792,6 @@ DTEND;TZID=Europe/Warsaw:20270107T150500
 SUMMARY:SŁiŚD (ć)
 LOCATION:6 47 5 47 24 47 23 47
 DESCRIPTION:System łączności i środki dowodzenia\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3\nProwadzący: mgr inż. Waldemar Grabiec; dr inż. Tomasz Orżanowski; dr inż. Tadeusz Drozd; dr inż. Zbigniew Kudła
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20270107T160000
-DTEND;TZID=Europe/Warsaw:20270107T173500
-SUMMARY:Pwd (ć)
-LOCATION:307 S
-DESCRIPTION:Przywództwo w dowodzeniu\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5\nProwadzący: dr Kazimierz Piotrkowski
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270108T080000
@@ -1920,6 +1906,13 @@ LOCATION:218 65
 DESCRIPTION:Statystyka matematyczna\nRodzaj zajęć: Laboratorium\nNumer zajęć: 7\nProwadzący: mgr inż. Marta Saniuk
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270113T133000
+DTEND;TZID=Europe/Warsaw:20270113T150500
+SUMMARY:Pwd (ć)
+LOCATION:2 45
+DESCRIPTION:Przywództwo w dowodzeniu\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4\nProwadzący: dr Kazimierz Piotrkowski
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270113T160000
 DTEND;TZID=Europe/Warsaw:20270113T173500
 SUMMARY:Tgs (ć)
@@ -1946,6 +1939,13 @@ DTEND;TZID=Europe/Warsaw:20270114T131500
 SUMMARY:TA (ć)
 LOCATION:AW 7
 DESCRIPTION:TAKTYKA\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3\nProwadzący: por. mgr inż. Artur Kłosiński
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270114T133000
+DTEND;TZID=Europe/Warsaw:20270114T150500
+SUMMARY:Pwd (ć)
+LOCATION:55/ 62
+DESCRIPTION:Przywództwo w dowodzeniu\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5\nProwadzący: dr Kazimierz Piotrkowski
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270115T095000
