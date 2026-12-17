@@ -60,6 +60,13 @@ LOCATION:1947
 DESCRIPTION:Taktyka wojsk łączności 77\nRodzaj zajęć: -\nProwadzący: dr inż. Bajda Artur 78
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20261228T085000Z
+DTEND:20261228T102500Z
+SUMMARY:OPBMR 
+LOCATION:
+DESCRIPTION:Obrona przed bronią masowego rażenia 22\nRodzaj zajęć: -\nProwadzący: ppor. dr hab. Łapińska Anna 23
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260215T085000Z
 DTEND:20260215T102500Z
 SUMMARY:TA 
@@ -170,13 +177,6 @@ DTEND:20260105T083500Z
 SUMMARY:PŁR 
 LOCATION:11747
 DESCRIPTION:Podstawy łączności radiowej 42\nRodzaj zajęć: -\nProwadzący: mgr inż. Adamus Paweł 43
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20260119T070000Z
-DTEND:20260119T083500Z
-SUMMARY:OPBMR 
-LOCATION:
-DESCRIPTION:Obrona przed bronią masowego rażenia 22\nRodzaj zajęć: -\nProwadzący: ppor. dr hab. Łapińska Anna 23
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260126T070000Z
@@ -396,6 +396,13 @@ LOCATION:
 DESCRIPTION:Ochrona informacji niejawnych 24\nRodzaj zajęć: -\nProwadzący: ppłk mgr inż. Grądziel Grzegorz 25
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20261230T070000Z
+DTEND:20261230T083500Z
+SUMMARY:OPW 
+LOCATION:
+DESCRIPTION:Obrona powietrzna 19\nRodzaj zajęć: -\nProwadzący: ppłk mgr inż. Świętochowski Mieczysław 20
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260113T070000Z
 DTEND:20260113T083500Z
 SUMMARY:TWŁ 
@@ -422,13 +429,6 @@ DTEND:20261209T102500Z
 SUMMARY:TA 
 LOCATION:
 DESCRIPTION:TAKTYKA 73\nRodzaj zajęć: -\nProwadzący: ppłk rez. mgr Czarnecki Jarosław 74
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261223T085000Z
-DTEND:20261223T102500Z
-SUMMARY:OPW 
-LOCATION:
-DESCRIPTION:Obrona powietrzna 19\nRodzaj zajęć: -\nProwadzący: ppłk mgr inż. Świętochowski Mieczysław 20
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260113T085000Z
