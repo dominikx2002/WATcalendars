@@ -2314,6 +2314,13 @@ LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 69/168
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260127T150000Z
+DTEND:20260127T163500Z
+SUMMARY:Owp (w)
+LOCATION:42/ 54A
+DESCRIPTION:Organizacja wojskowych prac inżynieryjnych 44\nRodzaj zajęć: Wykład\nNumer zajęć: 13/15\nProwadzący: dr inż. Kuchta Wiesław 45
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260210T150000Z
 DTEND:20260210T163500Z
 SUMMARY:Pms 
@@ -3312,7 +3319,7 @@ DTSTART:20260121T123000Z
 DTEND:20260121T140500Z
 SUMMARY:Owp (w)
 LOCATION:42/ 54A
-DESCRIPTION:Organizacja wojskowych prac inżynieryjnych 44\nRodzaj zajęć: Wykład\nNumer zajęć: 13/15\nProwadzący: dr inż. Kuchta Wiesław 45
+DESCRIPTION:Organizacja wojskowych prac inżynieryjnych 44\nRodzaj zajęć: Wykład\nNumer zajęć: 14/15\nProwadzący: dr inż. Kuchta Wiesław 45
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260128T123000Z
@@ -4243,7 +4250,7 @@ DTSTART:20261113T104000Z
 DTEND:20261113T121500Z
 SUMMARY:Owp (w)
 LOCATION:09/ 54A
-DESCRIPTION:Organizacja wojskowych prac inżynieryjnych 44\nRodzaj zajęć: Wykład\nNumer zajęć: 14/15\nProwadzący: dr inż. Kuchta Wiesław 45
+DESCRIPTION:Organizacja wojskowych prac inżynieryjnych 44\nRodzaj zajęć: Wykład\nNumer zajęć: 15/15\nProwadzący: dr inż. Kuchta Wiesław 45
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261120T104000Z
@@ -4293,13 +4300,6 @@ DTEND:20260101T121500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 104/168
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20260108T104000Z
-DTEND:20260108T121500Z
-SUMMARY:Owp (w)
-LOCATION:09/ 54A
-DESCRIPTION:Organizacja wojskowych prac inżynieryjnych 44\nRodzaj zajęć: Wykład\nNumer zajęć: 15/15\nProwadzący: dr inż. Kuchta Wiesław 45
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260115T104000Z

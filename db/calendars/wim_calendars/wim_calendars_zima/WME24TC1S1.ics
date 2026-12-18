@@ -949,6 +949,13 @@ LOCATION:6/ 23A
 DESCRIPTION:Logistyka usług 32\nRodzaj zajęć: Seminarium\nNumer zajęć: 2/2\nProwadzący: dr Sobczak Iwona 33
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260126T085000Z
+DTEND:20260126T102500Z
+SUMMARY:Otw (ć)
+LOCATION:3/ 23A
+DESCRIPTION:Organizacja transportu wewnętrznego 48\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/5\nProwadzący: dr inż. Pankiewicz Bolesław 49
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260330T075000Z
 DTEND:20260330T092500Z
 SUMMARY:P.św 
@@ -1590,7 +1597,7 @@ DTSTART:20260120T104000Z
 DTEND:20260120T121500Z
 SUMMARY:Otw (ć)
 LOCATION:3/ 23A
-DESCRIPTION:Organizacja transportu wewnętrznego 48\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/5\nProwadzący: dr inż. Pankiewicz Bolesław 49
+DESCRIPTION:Organizacja transportu wewnętrznego 48\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/5\nProwadzący: dr inż. Pankiewicz Bolesław 49
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260210T104000Z
@@ -2017,7 +2024,7 @@ DTSTART:20261126T085000Z
 DTEND:20261126T102500Z
 SUMMARY:Otw (ć)
 LOCATION:3/ 54
-DESCRIPTION:Organizacja transportu wewnętrznego 48\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/5\nProwadzący: dr inż. Pankiewicz Bolesław 49
+DESCRIPTION:Organizacja transportu wewnętrznego 48\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/5\nProwadzący: dr inż. Pankiewicz Bolesław 49
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261203T085000Z
@@ -2144,13 +2151,6 @@ DTEND:20261210T121500Z
 SUMMARY:Ośl (ć)
 LOCATION:42/ 54A
 DESCRIPTION:Ochrona środowiska w logistyce 37\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/5\nProwadzący: dr n. społ. inż. Krupnik Dorota 38
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261217T104000Z
-DTEND:20261217T121500Z
-SUMMARY:Otw (ć)
-LOCATION:42/ 54A
-DESCRIPTION:Organizacja transportu wewnętrznego 48\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/5\nProwadzący: dr inż. Pankiewicz Bolesław 49
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261224T104000Z

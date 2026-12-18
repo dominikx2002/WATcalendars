@@ -865,13 +865,6 @@ LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 19/168
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20260125T150000Z
-DTEND:20260125T163500Z
-SUMMARY:wzbnim (ć)
-LOCATION:9/ 62
-DESCRIPTION:Wybrane zagadnienia bezpieczeństwa narodowego i międzynarodowego 78\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/6
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20260329T140000Z
 DTEND:20260329T153500Z
 SUMMARY:P.św 
@@ -1192,6 +1185,13 @@ DTEND:20260112T102500Z
 SUMMARY:SUiN (L)
 LOCATION:16/ 19; 17/ 19
 DESCRIPTION:System utrzymania i nadzoru nad jakością mps 57\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3/9\nProwadzący: dr inż. (prof. ucz.) Szczawiński Piotr 58
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260119T085000Z
+DTEND:20260119T102500Z
+SUMMARY:wzbnim (ć)
+LOCATION:5/ 23A
+DESCRIPTION:Wybrane zagadnienia bezpieczeństwa narodowego i międzynarodowego 78\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260126T085000Z
