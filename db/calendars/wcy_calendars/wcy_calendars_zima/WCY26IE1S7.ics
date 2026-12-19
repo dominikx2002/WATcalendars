@@ -1031,13 +1031,6 @@ LOCATION:226 S
 DESCRIPTION:Large Language Models\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6\nProwadzący: dr inż. Marcin Mazurek
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20270112T095000
-DTEND;TZID=Europe/Warsaw:20270112T112500
-SUMMARY:CAO (E)
-LOCATION:114 65
-DESCRIPTION:Computer Architecture and Operating Systems\nRodzaj zajęć: Egzamin\nNumer zajęć: 1\nProwadzący: dr inż. Witold Żorski
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270112T114000
 DTEND;TZID=Europe/Warsaw:20270112T131500
 SUMMARY:JEt (L)
@@ -1050,27 +1043,6 @@ DTEND;TZID=Europe/Warsaw:20270112T150500
 SUMMARY:JEt (L)
 LOCATION:011 65
 DESCRIPTION:JavaEE Technologies\nRodzaj zajęć: Laboratorium\nNumer zajęć: 8\nProwadzący: mgr inż. Łukasz Laszko
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20270112T160000
-DTEND;TZID=Europe/Warsaw:20270112T173500
-SUMMARY:Icn (P)
-LOCATION:218 65
-DESCRIPTION:Introduction to Computer Networking\nRodzaj zajęć: Projekt\nNumer zajęć: 9\nProwadzący: dr inż. Witold Żorski
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20270112T175000
-DTEND;TZID=Europe/Warsaw:20270112T192500
-SUMMARY:Icn (P)
-LOCATION:218 65
-DESCRIPTION:Introduction to Computer Networking\nRodzaj zajęć: Projekt\nNumer zajęć: 10\nProwadzący: dr inż. Witold Żorski
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20270112T194000
-DTEND;TZID=Europe/Warsaw:20270112T211500
-SUMMARY:Icn (E)
-LOCATION:218 65
-DESCRIPTION:Introduction to Computer Networking\nRodzaj zajęć: Egzamin\nNumer zajęć: 1\nProwadzący: dr inż. Witold Żorski
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270113T095000
@@ -1176,6 +1148,34 @@ DTEND;TZID=Europe/Warsaw:20270122T093500
 SUMMARY:Icn (L)
 LOCATION:125 65
 DESCRIPTION:Introduction to Computer Networking\nRodzaj zajęć: Laboratorium\nNumer zajęć: 8\nProwadzący: mgr inż. Sebastian Łeska
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270126T080000
+DTEND;TZID=Europe/Warsaw:20270126T093500
+SUMMARY:Icn (P)
+LOCATION:219 65
+DESCRIPTION:Introduction to Computer Networking\nRodzaj zajęć: Projekt\nNumer zajęć: 9\nProwadzący: dr inż. Witold Żorski
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270126T095000
+DTEND;TZID=Europe/Warsaw:20270126T112500
+SUMMARY:Icn (P)
+LOCATION:219 65
+DESCRIPTION:Introduction to Computer Networking\nRodzaj zajęć: Projekt\nNumer zajęć: 10\nProwadzący: dr inż. Witold Żorski
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270126T114000
+DTEND;TZID=Europe/Warsaw:20270126T131500
+SUMMARY:Icn (E)
+LOCATION:011 65
+DESCRIPTION:Introduction to Computer Networking\nRodzaj zajęć: Egzamin\nNumer zajęć: 1\nProwadzący: dr inż. Witold Żorski
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270127T080000
+DTEND;TZID=Europe/Warsaw:20270127T093500
+SUMMARY:CAO (E)
+LOCATION:09 65
+DESCRIPTION:Computer Architecture and Operating Systems\nRodzaj zajęć: Egzamin\nNumer zajęć: 1\nProwadzący: dr inż. Witold Żorski
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270128T114000

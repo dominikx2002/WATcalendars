@@ -1591,6 +1591,13 @@ LOCATION:
 DESCRIPTION:Wychowanie fizyczne\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 21\nProwadzący: mgr Magdalena Uzarska
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20261222T095000
+DTEND;TZID=Europe/Warsaw:20261222T112500
+SUMMARY:Ssws (s)
+LOCATION:316 S
+DESCRIPTION:Spotkanie w sprawie wyboru specjalności\nRodzaj zajęć: Spotkanie organizacy\nNumer zajęć: 1\nProwadzący: dr inż. Rafał Kasprzyk
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20261222T114000
 DTEND;TZID=Europe/Warsaw:20261222T131500
 SUMMARY:Wek (w)

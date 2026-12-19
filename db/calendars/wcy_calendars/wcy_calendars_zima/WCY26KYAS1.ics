@@ -1129,18 +1129,11 @@ LOCATION:218 65
 DESCRIPTION:Introduction to Computer Science\nRodzaj zajęć: Laboratorium\nNumer zajęć: 8\nProwadzący: mgr inż. Marcin Paź
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261223T114000
-DTEND;TZID=Europe/Warsaw:20261223T131500
-SUMMARY:Pret (w)
-LOCATION:313 S
-DESCRIPTION:Professional ethics\nRodzaj zajęć: Wykład\nNumer zajęć: 5\nProwadzący: dr hab. Krzysztof Sołoducha
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270107T080000
 DTEND;TZID=Europe/Warsaw:20270107T093500
 SUMMARY:Pret (w)
 LOCATION:307 S
-DESCRIPTION:Professional ethics\nRodzaj zajęć: Wykład\nNumer zajęć: 6\nProwadzący: dr hab. Krzysztof Sołoducha
+DESCRIPTION:Professional ethics\nRodzaj zajęć: Wykład\nNumer zajęć: 5\nProwadzący: dr hab. Krzysztof Sołoducha
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270107T095000
@@ -1238,7 +1231,7 @@ DTSTART;TZID=Europe/Warsaw:20270114T095000
 DTEND;TZID=Europe/Warsaw:20270114T112500
 SUMMARY:Pret (w)
 LOCATION:307 S
-DESCRIPTION:Professional ethics\nRodzaj zajęć: Wykład\nNumer zajęć: 7\nProwadzący: dr hab. Krzysztof Sołoducha
+DESCRIPTION:Professional ethics\nRodzaj zajęć: Wykład\nNumer zajęć: 6\nProwadzący: dr hab. Krzysztof Sołoducha
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270114T114000
@@ -1253,6 +1246,13 @@ DTEND;TZID=Europe/Warsaw:20270114T150500
 SUMMARY:Math1 (ć)
 LOCATION:317 S
 DESCRIPTION:Mathematics 1\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 16\nProwadzący: dr Justyna Ogorzały
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270114T160000
+DTEND;TZID=Europe/Warsaw:20270114T173500
+SUMMARY:Pret (w)
+LOCATION:313 S
+DESCRIPTION:Professional ethics\nRodzaj zajęć: Wykład\nNumer zajęć: 7\nProwadzący: dr hab. Krzysztof Sołoducha
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270114T175000
