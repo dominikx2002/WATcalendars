@@ -1369,13 +1369,6 @@ LOCATION:3d/ 19
 DESCRIPTION:Podstawy tribologii 74\nRodzaj zajęć: Laboratorium\nNumer zajęć: 8/8\nProwadzący: prof. dr hab. inż. Kałdoński Tadeusz 75
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261223T070000Z
-DTEND:20261223T083500Z
-SUMMARY:Brd (w)
-LOCATION:6/ 23A
-DESCRIPTION:Bezpieczeństwo ruchu drogowego 23\nRodzaj zajęć: Wykład\nNumer zajęć: 6/7\nProwadzący: dr inż. (prof. ucz.) Żuchowski Andrzej 24
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261230T070000Z
 DTEND:20261230T083500Z
 SUMMARY:I 
@@ -1569,7 +1562,7 @@ DTSTART:20261216T104000Z
 DTEND:20261216T121500Z
 SUMMARY:Brd (w)
 LOCATION:6/ 23A
-DESCRIPTION:Bezpieczeństwo ruchu drogowego 23\nRodzaj zajęć: Wykład\nNumer zajęć: 7/7\nProwadzący: dr inż. (prof. ucz.) Żuchowski Andrzej 24
+DESCRIPTION:Bezpieczeństwo ruchu drogowego 23\nRodzaj zajęć: Wykład\nNumer zajęć: 6/7\nProwadzący: dr inż. (prof. ucz.) Żuchowski Andrzej 24
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261223T104000Z
@@ -2263,6 +2256,13 @@ DTEND:20260114T163500Z
 SUMMARY:Tpt (ć)
 LOCATION:30/ 54
 DESCRIPTION:Technologia przetwórstwa tworzyw sztucznych 90\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/5\nProwadzący: dr inż. Kluczyński Janusz 91
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260121T150000Z
+DTEND:20260121T163500Z
+SUMMARY:Brd (w)
+LOCATION:6/ 23A
+DESCRIPTION:Bezpieczeństwo ruchu drogowego 23\nRodzaj zajęć: Wykład\nNumer zajęć: 7/7\nProwadzący: dr inż. (prof. ucz.) Żuchowski Andrzej 24
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260211T150000Z

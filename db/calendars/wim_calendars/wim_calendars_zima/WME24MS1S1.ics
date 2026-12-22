@@ -452,6 +452,13 @@ LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 11/157
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260111T123000Z
+DTEND:20260111T140500Z
+SUMMARY:UeP1 (L)
+LOCATION:41/ 20
+DESCRIPTION:Urządzenia elektryczne pojazdów 1 90\nRodzaj zajęć: Laboratorium\nNumer zajęć: 1/7
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260118T123000Z
 DTEND:20260118T140500Z
 SUMMARY:Pkm 
@@ -512,7 +519,7 @@ DTSTART:20261221T150000Z
 DTEND:20261221T163500Z
 SUMMARY:UeP1 (L)
 LOCATION:38/ 20; 41/ 20
-DESCRIPTION:Urządzenia elektryczne pojazdów 1 90\nRodzaj zajęć: Laboratorium\nNumer zajęć: 1/6
+DESCRIPTION:Urządzenia elektryczne pojazdów 1 90\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/7\nProwadzący: dr inż. Trawiński Grzegorz 91
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261228T150000Z
@@ -1156,7 +1163,7 @@ DTSTART:20261103T150000Z
 DTEND:20261103T163500Z
 SUMMARY:UeP1 (L)
 LOCATION:40/ 20; 38/ 20
-DESCRIPTION:Urządzenia elektryczne pojazdów 1 90\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/6\nProwadzący: dr inż. Trawiński Grzegorz 91
+DESCRIPTION:Urządzenia elektryczne pojazdów 1 90\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3/7\nProwadzący: dr inż. Trawiński Grzegorz 91
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261110T150000Z
@@ -1170,7 +1177,7 @@ DTSTART:20261117T150000Z
 DTEND:20261117T163500Z
 SUMMARY:UeP1 (L)
 LOCATION:40/ 20; 4/ 23A
-DESCRIPTION:Urządzenia elektryczne pojazdów 1 90\nRodzaj zajęć: Laboratorium\nNumer zajęć: 3/6
+DESCRIPTION:Urządzenia elektryczne pojazdów 1 90\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4/7
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261124T150000Z
@@ -1184,7 +1191,7 @@ DTSTART:20261208T150000Z
 DTEND:20261208T163500Z
 SUMMARY:UeP1 (L)
 LOCATION:4/ 23A; 38/ 20
-DESCRIPTION:Urządzenia elektryczne pojazdów 1 90\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4/6
+DESCRIPTION:Urządzenia elektryczne pojazdów 1 90\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5/7
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261215T150000Z
@@ -1198,7 +1205,7 @@ DTSTART:20261222T150000Z
 DTEND:20261222T163500Z
 SUMMARY:UeP1 (L)
 LOCATION:38/ 20; 29/ 20
-DESCRIPTION:Urządzenia elektryczne pojazdów 1 90\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5/6\nProwadzący: dr inż. Trawiński Grzegorz 91
+DESCRIPTION:Urządzenia elektryczne pojazdów 1 90\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6/7\nProwadzący: dr inż. Trawiński Grzegorz 91
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261229T150000Z
@@ -1353,13 +1360,6 @@ DTEND:20261216T083500Z
 SUMMARY:Dp (w)
 LOCATION:42/ 20
 DESCRIPTION:Diagnostyka pojazdów 22\nRodzaj zajęć: Wykład\nNumer zajęć: 7/11\nProwadzący: dr inż. Trawiński Grzegorz 23
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261223T070000Z
-DTEND:20261223T083500Z
-SUMMARY:Brd (w)
-LOCATION:6/ 23A
-DESCRIPTION:Bezpieczeństwo ruchu drogowego 15\nRodzaj zajęć: Wykład\nNumer zajęć: 6/7\nProwadzący: dr inż. (prof. ucz.) Żuchowski Andrzej 16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261230T070000Z
@@ -1548,7 +1548,7 @@ DTSTART:20261216T104000Z
 DTEND:20261216T121500Z
 SUMMARY:Brd (w)
 LOCATION:6/ 23A
-DESCRIPTION:Bezpieczeństwo ruchu drogowego 15\nRodzaj zajęć: Wykład\nNumer zajęć: 7/7\nProwadzący: dr inż. (prof. ucz.) Żuchowski Andrzej 16
+DESCRIPTION:Bezpieczeństwo ruchu drogowego 15\nRodzaj zajęć: Wykład\nNumer zajęć: 6/7\nProwadzący: dr inż. (prof. ucz.) Żuchowski Andrzej 16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261223T104000Z
@@ -2101,7 +2101,7 @@ DTSTART:20260121T104000Z
 DTEND:20260121T121500Z
 SUMMARY:UeP1 (L)
 LOCATION:41/ 20; 29/ 20
-DESCRIPTION:Urządzenia elektryczne pojazdów 1 90\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6/6
+DESCRIPTION:Urządzenia elektryczne pojazdów 1 90\nRodzaj zajęć: Laboratorium\nNumer zajęć: 7/7
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260204T104000Z
@@ -2242,6 +2242,13 @@ DTEND:20260107T163500Z
 SUMMARY:PiN 
 LOCATION:51/ 62
 DESCRIPTION:PiN\nRodzaj zajęć: -\nNumer zajęć: 35/40\nProwadzący: dr inż. Ziubiński Mateusz 2
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260121T150000Z
+DTEND:20260121T163500Z
+SUMMARY:Brd (w)
+LOCATION:6/ 23A
+DESCRIPTION:Bezpieczeństwo ruchu drogowego 15\nRodzaj zajęć: Wykład\nNumer zajęć: 7/7\nProwadzący: dr inż. (prof. ucz.) Żuchowski Andrzej 16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260211T150000Z

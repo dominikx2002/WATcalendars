@@ -67,6 +67,13 @@ LOCATION:
 DESCRIPTION:Ochrona środowiska 44\nRodzaj zajęć: Wykład\nNumer zajęć: 1/3\nProwadzący: por. mgr inż. Mikulski Erik 45
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260118T070000Z
+DTEND:20260118T083500Z
+SUMMARY:Pkm 
+LOCATION:109/ 54
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 1/30\nProwadzący: por. mgr inż. Filipow Mateusz 40
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260125T070000Z
 DTEND:20260125T083500Z
 SUMMARY:ZaMe (ć)
@@ -134,7 +141,7 @@ DTSTART:20260928T075000Z
 DTEND:20260928T092500Z
 SUMMARY:Pkm 
 LOCATION:116/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 1/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 2/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261005T075000Z
@@ -218,7 +225,7 @@ DTSTART:20260201T085000Z
 DTEND:20260201T102500Z
 SUMMARY:Pkm 
 LOCATION:3/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 2/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 3/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260208T085000Z
@@ -246,7 +253,7 @@ DTSTART:20260301T085000Z
 DTEND:20260301T102500Z
 SUMMARY:Pkm 
 LOCATION:3/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 3/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 4/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260308T085000Z
@@ -1019,11 +1026,18 @@ LOCATION:14/ 23A
 DESCRIPTION:Podstawy automatyki i robotyki 56\nRodzaj zajęć: Laboratorium\nNumer zajęć: 2/3
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260126T070000Z
+DTEND:20260126T083500Z
+SUMMARY:Mfd (ć)
+LOCATION:42/ 54A
+DESCRIPTION:Maszyny fortyfikacyjno-drogowe 26\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/5
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260202T070000Z
 DTEND:20260202T083500Z
 SUMMARY:Pkm 
 LOCATION:Zp/lab; 120/ 54; 9/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 4/30\nProwadzący: prof. dr hab. inż. Śnieżek Lucjan 75
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 5/30\nProwadzący: prof. dr hab. inż. Śnieżek Lucjan 75
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260209T070000Z
@@ -1142,7 +1156,7 @@ DTSTART:20261208T085000Z
 DTEND:20261208T102500Z
 SUMMARY:Pkm 
 LOCATION:120/ 54; 9/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 5/30\nProwadzący: prof. dr hab. inż. Śnieżek Lucjan 75
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 6/30\nProwadzący: prof. dr hab. inż. Śnieżek Lucjan 75
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261215T085000Z
@@ -1156,7 +1170,7 @@ DTSTART:20261222T085000Z
 DTEND:20261222T102500Z
 SUMMARY:Pkm 
 LOCATION:116/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 6/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 7/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261229T085000Z
@@ -1359,14 +1373,14 @@ DTSTART:20260119T104000Z
 DTEND:20260119T121500Z
 SUMMARY:Mfd (ć)
 LOCATION:09/ 54A
-DESCRIPTION:Maszyny fortyfikacyjno-drogowe 26\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 1/5
+DESCRIPTION:Maszyny fortyfikacyjno-drogowe 26\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/5
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260126T104000Z
 DTEND:20260126T121500Z
 SUMMARY:Mfd (ć)
 LOCATION:09/ 54A
-DESCRIPTION:Maszyny fortyfikacyjno-drogowe 26\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/5
+DESCRIPTION:Maszyny fortyfikacyjno-drogowe 26\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/5
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260209T104000Z
@@ -1583,7 +1597,7 @@ DTSTART:20261117T150000Z
 DTEND:20261117T163500Z
 SUMMARY:Pkm 
 LOCATION:120/ 54; 9/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 7/30\nProwadzący: dr inż. Sobczyk Zbigniew 4
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 8/30\nProwadzący: dr inż. Sobczyk Zbigniew 4
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261229T150000Z
@@ -2027,13 +2041,6 @@ LOCATION:109/ 54
 DESCRIPTION:Działania taktyczne wojsk 14\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/12\nProwadzący: dr inż. Muszyński Tomasz 27
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261223T085000Z
-DTEND:20261223T102500Z
-SUMMARY:Mfd (ć)
-LOCATION:01/ 54A
-DESCRIPTION:Maszyny fortyfikacyjno-drogowe 26\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 3/5
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261230T085000Z
 DTEND:20261230T102500Z
 SUMMARY:I 
@@ -2052,7 +2059,7 @@ DTSTART:20260113T085000Z
 DTEND:20260113T102500Z
 SUMMARY:Pkm 
 LOCATION:3/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 8/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 9/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260120T085000Z
@@ -2895,6 +2902,13 @@ LOCATION:109/ 54
 DESCRIPTION:Działania taktyczne wojsk 14\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 8/12\nProwadzący: dr inż. Muszyński Tomasz 27
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260128T070000Z
+DTEND:20260128T083500Z
+SUMMARY:Mfd (ć)
+LOCATION:42/ 54A
+DESCRIPTION:Maszyny fortyfikacyjno-drogowe 26\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/5
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260204T070000Z
 DTEND:20260204T083500Z
 SUMMARY:Mfd (Zp.Pr)
@@ -2948,7 +2962,7 @@ DTSTART:20261015T075000Z
 DTEND:20261015T092500Z
 SUMMARY:Pkm 
 LOCATION:116/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 9/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 10/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261022T075000Z
@@ -2997,7 +3011,7 @@ DTSTART:20261210T085000Z
 DTEND:20261210T102500Z
 SUMMARY:Pkm 
 LOCATION:116/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 10/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 11/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261217T085000Z
@@ -3354,14 +3368,14 @@ DTSTART:20261001T113000Z
 DTEND:20261001T130500Z
 SUMMARY:Pkm 
 LOCATION:116/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 11/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 12/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261008T113000Z
 DTEND:20261008T130500Z
 SUMMARY:Pkm 
 LOCATION:116/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 12/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 13/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261015T113000Z
@@ -3382,21 +3396,21 @@ DTSTART:20261029T123000Z
 DTEND:20261029T140500Z
 SUMMARY:Pkm 
 LOCATION:108/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 13/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 14/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261105T123000Z
 DTEND:20261105T140500Z
 SUMMARY:Pkm 
 LOCATION:120/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 14/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 15/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261112T123000Z
 DTEND:20261112T140500Z
 SUMMARY:Pkm 
 LOCATION:108/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 15/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 16/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261126T123000Z
@@ -3410,14 +3424,14 @@ DTSTART:20261203T123000Z
 DTEND:20261203T140500Z
 SUMMARY:Pkm 
 LOCATION:116/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 16/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 17/30\nProwadzący: kpt. mgr inż. Kalinko Dariusz 28
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261210T123000Z
 DTEND:20261210T140500Z
 SUMMARY:Mfd (ć)
 LOCATION:01/ 54A
-DESCRIPTION:Maszyny fortyfikacyjno-drogowe 26\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/5
+DESCRIPTION:Maszyny fortyfikacyjno-drogowe 26\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/5
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261217T123000Z
@@ -3774,35 +3788,35 @@ DTSTART:20261016T060000Z
 DTEND:20261016T073500Z
 SUMMARY:Pkm 
 LOCATION:116/ 54; 108/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 17/30\nProwadzący: por. mgr inż. Filipow Mateusz 40
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 18/30\nProwadzący: por. mgr inż. Filipow Mateusz 40
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261023T060000Z
 DTEND:20261023T073500Z
 SUMMARY:Pkm 
 LOCATION:116/ 54; 108/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 18/30\nProwadzący: por. mgr inż. Filipow Mateusz 40
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 19/30\nProwadzący: por. mgr inż. Filipow Mateusz 40
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261030T070000Z
 DTEND:20261030T083500Z
 SUMMARY:Pkm 
 LOCATION:116/ 54; 108/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 19/30\nProwadzący: por. mgr inż. Filipow Mateusz 40
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 20/30\nProwadzący: por. mgr inż. Filipow Mateusz 40
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261106T070000Z
 DTEND:20261106T083500Z
 SUMMARY:Pkm 
 LOCATION:116/ 54; 108/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 20/30\nProwadzący: por. mgr inż. Filipow Mateusz 40
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 21/30\nProwadzący: por. mgr inż. Filipow Mateusz 40
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261113T070000Z
 DTEND:20261113T083500Z
 SUMMARY:Pkm 
 LOCATION:116/ 54; 108/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 21/30\nProwadzący: por. mgr inż. Filipow Mateusz 40
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 22/30\nProwadzący: por. mgr inż. Filipow Mateusz 40
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261120T070000Z
@@ -3837,7 +3851,7 @@ DTSTART:20261218T070000Z
 DTEND:20261218T083500Z
 SUMMARY:Pkm 
 LOCATION:120/ 54; 9/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 22/30\nProwadzący: prof. dr hab. inż. Śnieżek Lucjan 75
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 23/30\nProwadzący: prof. dr hab. inż. Śnieżek Lucjan 75
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261225T070000Z
@@ -3854,13 +3868,6 @@ LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 66/140
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20260108T070000Z
-DTEND:20260108T083500Z
-SUMMARY:Mfd (ć)
-LOCATION:09/ 54A
-DESCRIPTION:Maszyny fortyfikacyjno-drogowe 26\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/5
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20260115T070000Z
 DTEND:20260115T083500Z
 SUMMARY:Dtw (ć)
@@ -3872,7 +3879,7 @@ DTSTART:20260205T070000Z
 DTEND:20260205T083500Z
 SUMMARY:Pkm 
 LOCATION:116/ 54; 108/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 23/30\nProwadzący: por. mgr inż. Filipow Mateusz 40
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 24/30\nProwadzący: por. mgr inż. Filipow Mateusz 40
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260212T070000Z
@@ -4054,7 +4061,7 @@ DTSTART:20261120T085000Z
 DTEND:20261120T102500Z
 SUMMARY:Pkm 
 LOCATION:116/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 24/30\nProwadzący: por. mgr inż. Filipow Mateusz 40
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 25/30\nProwadzący: por. mgr inż. Filipow Mateusz 40
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261127T085000Z
@@ -4327,7 +4334,7 @@ DTSTART:20261218T104000Z
 DTEND:20261218T121500Z
 SUMMARY:Pkm 
 LOCATION:116/ 54; 108/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 25/30\nProwadzący: por. mgr inż. Filipow Mateusz 40
+DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 26/30\nProwadzący: por. mgr inż. Filipow Mateusz 40
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261225T104000Z
@@ -4342,13 +4349,6 @@ DTEND:20260101T121500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 72/140
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20260108T104000Z
-DTEND:20260108T121500Z
-SUMMARY:Pkm 
-LOCATION:116/ 54; 120/ 54
-DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 26/30\nProwadzący: por. mgr inż. Filipow Mateusz 40
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260115T104000Z

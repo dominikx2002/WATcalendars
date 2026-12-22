@@ -1411,13 +1411,6 @@ LOCATION:109/ 54
 DESCRIPTION:Pkm\nRodzaj zajęć: -\nNumer zajęć: 19/28\nProwadzący: mgr inż. Malesa Piotr 24
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261223T070000Z
-DTEND:20261223T083500Z
-SUMMARY:Brd (w)
-LOCATION:6/ 23A
-DESCRIPTION:Bezpieczeństwo ruchu drogowego 15\nRodzaj zajęć: Wykład\nNumer zajęć: 6/7\nProwadzący: dr inż. (prof. ucz.) Żuchowski Andrzej 16
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261230T070000Z
 DTEND:20261230T083500Z
 SUMMARY:I 
@@ -1653,7 +1646,7 @@ DTSTART:20261216T104000Z
 DTEND:20261216T121500Z
 SUMMARY:Brd (w)
 LOCATION:6/ 23A
-DESCRIPTION:Bezpieczeństwo ruchu drogowego 15\nRodzaj zajęć: Wykład\nNumer zajęć: 7/7\nProwadzący: dr inż. (prof. ucz.) Żuchowski Andrzej 16
+DESCRIPTION:Bezpieczeństwo ruchu drogowego 15\nRodzaj zajęć: Wykład\nNumer zajęć: 6/7\nProwadzący: dr inż. (prof. ucz.) Żuchowski Andrzej 16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261223T104000Z
@@ -2319,6 +2312,13 @@ DTEND:20261231T163500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 70/157
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260121T150000Z
+DTEND:20260121T163500Z
+SUMMARY:Brd (w)
+LOCATION:6/ 23A
+DESCRIPTION:Bezpieczeństwo ruchu drogowego 15\nRodzaj zajęć: Wykład\nNumer zajęć: 7/7\nProwadzący: dr inż. (prof. ucz.) Żuchowski Andrzej 16
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260211T150000Z
