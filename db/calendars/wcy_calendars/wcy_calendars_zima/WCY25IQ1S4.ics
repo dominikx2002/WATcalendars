@@ -1017,13 +1017,6 @@ LOCATION:128 47
 DESCRIPTION:Wprowadzenie do telekomunikacj optycznej\nRodzaj zajęć: Laboratorium\nNumer zajęć: 4\nProwadzący: mgr inż. Bartłomiej Grzelak
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20270119T080000
-DTEND;TZID=Europe/Warsaw:20270119T093500
-SUMMARY:Weok (L)
-LOCATION:228 S
-DESCRIPTION:Wybrane elementy obliczeń kwantowych\nRodzaj zajęć: Laboratorium\nNumer zajęć: 7\nProwadzący: dr inż. Joanna Wiśniewska
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270119T095000
 DTEND;TZID=Europe/Warsaw:20270119T112500
 SUMMARY:ak (P)
@@ -1050,6 +1043,13 @@ DTEND;TZID=Europe/Warsaw:20270119T173500
 SUMMARY:Wto (L)
 LOCATION:128 47
 DESCRIPTION:Wprowadzenie do telekomunikacj optycznej\nRodzaj zajęć: Laboratorium\nNumer zajęć: 6\nProwadzący: mgr inż. Bartłomiej Grzelak
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270120T114000
+DTEND;TZID=Europe/Warsaw:20270120T131500
+SUMMARY:Weok (L)
+LOCATION:239 S
+DESCRIPTION:Wybrane elementy obliczeń kwantowych\nRodzaj zajęć: Laboratorium\nNumer zajęć: 7\nProwadzący: dr inż. Joanna Wiśniewska
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270120T133000
@@ -1101,13 +1101,6 @@ LOCATION:227 S
 DESCRIPTION:Fizyczne podstawy informatyki kwantowej\nRodzaj zajęć: Projekt\nNumer zajęć: 7\nProwadzący: prof. dr hab. inż. Andrzej Walczak
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20270126T080000
-DTEND;TZID=Europe/Warsaw:20270126T093500
-SUMMARY:ak (L)
-LOCATION:228 S
-DESCRIPTION:Algorytmy kwantowe\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5\nProwadzący: dr inż. Joanna Wiśniewska
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270126T095000
 DTEND;TZID=Europe/Warsaw:20270126T112500
 SUMMARY:ak (P)
@@ -1120,6 +1113,13 @@ DTEND;TZID=Europe/Warsaw:20270126T131500
 SUMMARY:ak (P)
 LOCATION:228 S
 DESCRIPTION:Algorytmy kwantowe\nRodzaj zajęć: Projekt\nNumer zajęć: 8\nProwadzący: dr inż. Joanna Wiśniewska
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270126T133000
+DTEND;TZID=Europe/Warsaw:20270126T150500
+SUMMARY:ak (L)
+LOCATION:228 S
+DESCRIPTION:Algorytmy kwantowe\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5\nProwadzący: dr inż. Joanna Wiśniewska
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270127T080000
