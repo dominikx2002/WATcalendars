@@ -1612,13 +1612,6 @@ LOCATION:314 S
 DESCRIPTION:Międzynarodowe prawo humanitarne konfliktów zbrojnych\nRodzaj zajęć: Wykład\nNumer zajęć: 5\nProwadzący: dr Andrzej Strychalski
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Warsaw:20261223T133000
-DTEND;TZID=Europe/Warsaw:20261223T150500
-SUMMARY:Ao (w)
-LOCATION:317 S
-DESCRIPTION:Algorytmy optymalizacji\nRodzaj zajęć: Wykład\nNumer zajęć: 8\nProwadzący: dr hab. inż. Ryszard Antkiewicz
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270107T080000
 DTEND;TZID=Europe/Warsaw:20270107T093500
 SUMMARY:Ps (ć)
@@ -1715,6 +1708,13 @@ DTEND;TZID=Europe/Warsaw:20270113T093500
 SUMMARY:ZŻWAT (i)
 LOCATION:
 DESCRIPTION:Zbiórka żołnierzy WAT\nRodzaj zajęć: Inne\nNumer zajęć: 2
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270113T160000
+DTEND;TZID=Europe/Warsaw:20270113T173500
+SUMMARY:Ao (w)
+LOCATION:309 S
+DESCRIPTION:Algorytmy optymalizacji\nRodzaj zajęć: Wykład\nNumer zajęć: 8\nProwadzący: dr hab. inż. Ryszard Antkiewicz
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Warsaw:20270114T080000
