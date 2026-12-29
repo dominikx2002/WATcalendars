@@ -1184,4 +1184,60 @@ SUMMARY:mST (P)
 LOCATION:106 65
 DESCRIPTION:Modelowanie systemów teleinformatycznych\nRodzaj zajęć: Projekt\nNumer zajęć: 8\nProwadzący: mgr inż. Łukasz Laszko
 END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270201T095000
+DTEND;TZID=Europe/Warsaw:20270201T112500
+SUMMARY:Zt (E)
+LOCATION:101 65
+DESCRIPTION:Zarządzanie sieciami teleinformatycznymi\nRodzaj zajęć: Egzamin\nNumer zajęć: 1\nProwadzący: dr inż. Tomasz Malinowski
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270202T133000
+DTEND;TZID=Europe/Warsaw:20270202T150500
+SUMMARY:Aip (E)
+LOCATION:101 65
+DESCRIPTION:Analiza i projektowanie systemów teleinformatycznych\nRodzaj zajęć: Egzamin\nNumer zajęć: 1\nProwadzący: dr inż. Andrzej Stasiak
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270202T160000
+DTEND;TZID=Europe/Warsaw:20270202T173500
+SUMMARY:PsbI (E)
+LOCATION:101 65
+DESCRIPTION:Projektowanie systemów bezpieczeństwa informacji\nRodzaj zajęć: Egzamin\nNumer zajęć: 1\nProwadzący: mgr inż. Łukasz Giro
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270204T080000
+DTEND;TZID=Europe/Warsaw:20270204T093500
+SUMMARY:Zbi (E)
+LOCATION:101 65
+DESCRIPTION:Zarządzanie bezpieczeństwem informacji\nRodzaj zajęć: Egzamin\nNumer zajęć: 1\nProwadzący: mgr inż. Mieczysław Kania
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270216T133000
+DTEND;TZID=Europe/Warsaw:20270216T150500
+SUMMARY:Aip (Ep)
+LOCATION:101 65
+DESCRIPTION:Analiza i projektowanie systemów teleinformatycznych\nRodzaj zajęć: Egzamin poprawkowy\nNumer zajęć: 1\nProwadzący: dr inż. Andrzej Stasiak
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270216T160000
+DTEND;TZID=Europe/Warsaw:20270216T173500
+SUMMARY:PsbI (Ep)
+LOCATION:101 65
+DESCRIPTION:Projektowanie systemów bezpieczeństwa informacji\nRodzaj zajęć: Egzamin poprawkowy\nNumer zajęć: 1\nProwadzący: mgr inż. Łukasz Giro
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270217T114000
+DTEND;TZID=Europe/Warsaw:20270217T131500
+SUMMARY:Zbi (Ep)
+LOCATION:101 65
+DESCRIPTION:Zarządzanie bezpieczeństwem informacji\nRodzaj zajęć: Egzamin poprawkowy\nNumer zajęć: 1\nProwadzący: mgr inż. Mieczysław Kania
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270217T133000
+DTEND;TZID=Europe/Warsaw:20270217T150500
+SUMMARY:Zt (Ep)
+LOCATION:101 65
+DESCRIPTION:Zarządzanie sieciami teleinformatycznymi\nRodzaj zajęć: Egzamin poprawkowy\nNumer zajęć: 1\nProwadzący: dr inż. Tomasz Malinowski
+END:VEVENT
 END:VCALENDAR

@@ -855,4 +855,32 @@ SUMMARY:Tal (P)
 LOCATION:223 S
 DESCRIPTION:Techniki algorytmiczne\nRodzaj zajęć: Projekt\nNumer zajęć: 3\nProwadzący: mgr inż. Jarosław Napiórkowski
 END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270206T133000
+DTEND;TZID=Europe/Warsaw:20270206T150500
+SUMMARY:Mnk (E)
+LOCATION:316 S
+DESCRIPTION:Metody numeryczne w kryptologii\nRodzaj zajęć: Egzamin\nNumer zajęć: 1\nProwadzący: dr hab. Ewa Czuchry
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270207T080000
+DTEND;TZID=Europe/Warsaw:20270207T093500
+SUMMARY:Dtu (E)
+LOCATION:203 65
+DESCRIPTION:Diagnostyka i tolerowanie uszkodzeń\nRodzaj zajęć: Egzamin\nNumer zajęć: 1\nProwadzący: dr hab. inż. Zbigniew Zielinski
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270220T133000
+DTEND;TZID=Europe/Warsaw:20270220T150500
+SUMMARY:Mnk (Ep)
+LOCATION:316 S
+DESCRIPTION:Metody numeryczne w kryptologii\nRodzaj zajęć: Egzamin poprawkowy\nNumer zajęć: 1\nProwadzący: dr hab. Ewa Czuchry
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270221T080000
+DTEND;TZID=Europe/Warsaw:20270221T093500
+SUMMARY:Dtu (Ep)
+LOCATION:203 65
+DESCRIPTION:Diagnostyka i tolerowanie uszkodzeń\nRodzaj zajęć: Egzamin poprawkowy\nNumer zajęć: 1\nProwadzący: dr hab. inż. Zbigniew Zielinski
+END:VEVENT
 END:VCALENDAR

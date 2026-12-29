@@ -827,4 +827,18 @@ SUMMARY:Tal (P)
 LOCATION:252 S
 DESCRIPTION:Techniki algorytmiczne\nRodzaj zajęć: Projekt\nNumer zajęć: 3\nProwadzący: mgr inż. Jarosław Napiórkowski
 END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270206T080000
+DTEND;TZID=Europe/Warsaw:20270206T093500
+SUMMARY:Msk. (E)
+LOCATION:307 S
+DESCRIPTION:Metody i techniki symulacji komputerowej\nRodzaj zajęć: Egzamin\nNumer zajęć: 1\nProwadzący: dr inż. Dariusz Pierzchała
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270220T080000
+DTEND;TZID=Europe/Warsaw:20270220T093500
+SUMMARY:Msk. (Ep)
+LOCATION:307 S
+DESCRIPTION:Metody i techniki symulacji komputerowej\nRodzaj zajęć: Egzamin poprawkowy\nNumer zajęć: 1\nProwadzący: dr inż. Dariusz Pierzchała
+END:VEVENT
 END:VCALENDAR

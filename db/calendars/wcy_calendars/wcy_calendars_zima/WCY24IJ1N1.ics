@@ -806,4 +806,32 @@ SUMMARY:NET (L)
 LOCATION:237 S
 DESCRIPTION:Metody programowania .NET\nRodzaj zajęć: Laboratorium\nNumer zajęć: 5\nProwadzący: mgr inż. Kamil Małysz
 END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270206T095000
+DTEND;TZID=Europe/Warsaw:20270206T112500
+SUMMARY:Med (E)
+LOCATION:252 S
+DESCRIPTION:Metody eksploracji danych\nRodzaj zajęć: Egzamin\nNumer zajęć: 1\nProwadzący: dr inż. Romuald Hoffmann
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270206T114000
+DTEND;TZID=Europe/Warsaw:20270206T131500
+SUMMARY:Gk (E)
+LOCATION:308 S
+DESCRIPTION:Grafika komputerowa\nRodzaj zajęć: Egzamin\nNumer zajęć: 1\nProwadzący: dr inż. Marek Salamon
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270220T095000
+DTEND;TZID=Europe/Warsaw:20270220T112500
+SUMMARY:Med (Ep)
+LOCATION:252 S
+DESCRIPTION:Metody eksploracji danych\nRodzaj zajęć: Egzamin poprawkowy\nNumer zajęć: 1\nProwadzący: dr inż. Romuald Hoffmann
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Warsaw:20270220T114000
+DTEND;TZID=Europe/Warsaw:20270220T131500
+SUMMARY:Gk (Ep)
+LOCATION:308 S
+DESCRIPTION:Grafika komputerowa\nRodzaj zajęć: Egzamin poprawkowy\nNumer zajęć: 1\nProwadzący: dr inż. Marek Salamon
+END:VEVENT
 END:VCALENDAR
