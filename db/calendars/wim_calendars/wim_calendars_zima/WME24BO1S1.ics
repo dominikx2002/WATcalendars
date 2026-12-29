@@ -1719,13 +1719,6 @@ LOCATION:
 DESCRIPTION:Technika mikrofalowa 66\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 4/4
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261223T085000Z
-DTEND:20261223T102500Z
-SUMMARY:PeK (w)
-LOCATION:
-DESCRIPTION:Podstawy elektroniki kwantowej 53\nRodzaj zajęć: Wykład\nNumer zajęć: 6/9\nProwadzący: prof. dr hab. inż. Żendzian Waldemar 54
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261230T085000Z
 DTEND:20261230T102500Z
 SUMMARY:I 
@@ -2256,6 +2249,13 @@ DTEND:20261231T083500Z
 SUMMARY:I 
 LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 58/154
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260107T070000Z
+DTEND:20260107T083500Z
+SUMMARY:PeK (w)
+LOCATION:
+DESCRIPTION:Podstawy elektroniki kwantowej 53\nRodzaj zajęć: Wykład\nNumer zajęć: 6/9\nProwadzący: prof. dr hab. inż. Żendzian Waldemar 54
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260114T070000Z

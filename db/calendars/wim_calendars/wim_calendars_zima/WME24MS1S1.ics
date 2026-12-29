@@ -1222,6 +1222,13 @@ LOCATION:
 DESCRIPTION:I\nRodzaj zajęć: -\nNumer zajęć: 31/157
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20260112T150000Z
+DTEND:20260112T163500Z
+SUMMARY:PiN 
+LOCATION:54/ 62
+DESCRIPTION:PiN\nRodzaj zajęć: -\nNumer zajęć: 17/40\nProwadzący: dr inż. Ziubiński Mateusz 2
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20260330T140000Z
 DTEND:20260330T153500Z
 SUMMARY:P.św 
@@ -1380,14 +1387,14 @@ DTSTART:20260113T070000Z
 DTEND:20260113T083500Z
 SUMMARY:PiN 
 LOCATION:52/ 62
-DESCRIPTION:PiN\nRodzaj zajęć: -\nNumer zajęć: 17/40\nProwadzący: dr inż. Ziubiński Mateusz 2
+DESCRIPTION:PiN\nRodzaj zajęć: -\nNumer zajęć: 18/40\nProwadzący: dr inż. Ziubiński Mateusz 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260120T070000Z
 DTEND:20260120T083500Z
 SUMMARY:PiN 
 LOCATION:
-DESCRIPTION:PiN\nRodzaj zajęć: -\nNumer zajęć: 18/40\nProwadzący: dr hab. inż.(prof. ucz.) Jackowski Jerzy 73; dr inż. Ziubiński Mateusz 2
+DESCRIPTION:PiN\nRodzaj zajęć: -\nNumer zajęć: 19/40\nProwadzący: dr hab. inż.(prof. ucz.) Jackowski Jerzy 73; dr inż. Ziubiński Mateusz 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260203T070000Z
@@ -1478,7 +1485,7 @@ DTSTART:20261223T085000Z
 DTEND:20261223T102500Z
 SUMMARY:PiN 
 LOCATION:51/ 62
-DESCRIPTION:PiN\nRodzaj zajęć: -\nNumer zajęć: 19/40\nProwadzący: mgr inż. Chodkiewicz Arkadiusz 35
+DESCRIPTION:PiN\nRodzaj zajęć: -\nNumer zajęć: 20/40\nProwadzący: mgr inż. Chodkiewicz Arkadiusz 35
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261230T085000Z
@@ -1506,7 +1513,7 @@ DTSTART:20260120T085000Z
 DTEND:20260120T102500Z
 SUMMARY:PiN 
 LOCATION:
-DESCRIPTION:PiN\nRodzaj zajęć: -\nNumer zajęć: 20/40\nProwadzący: dr hab. inż.(prof. ucz.) Jackowski Jerzy 73; dr inż. Ziubiński Mateusz 2
+DESCRIPTION:PiN\nRodzaj zajęć: -\nNumer zajęć: 21/40\nProwadzący: dr hab. inż.(prof. ucz.) Jackowski Jerzy 73; dr inż. Ziubiński Mateusz 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260210T085000Z
@@ -1520,14 +1527,14 @@ DTSTART:20261028T104000Z
 DTEND:20261028T121500Z
 SUMMARY:PiN 
 LOCATION:5/ 23A
-DESCRIPTION:PiN\nRodzaj zajęć: -\nNumer zajęć: 21/40\nProwadzący: dr inż. Ziubiński Mateusz 2
+DESCRIPTION:PiN\nRodzaj zajęć: -\nNumer zajęć: 22/40\nProwadzący: dr inż. Ziubiński Mateusz 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261104T104000Z
 DTEND:20261104T121500Z
 SUMMARY:PiN 
 LOCATION:1/ 19
-DESCRIPTION:PiN\nRodzaj zajęć: -\nNumer zajęć: 22/40\nProwadzący: dr inż. Ziubiński Mateusz 2
+DESCRIPTION:PiN\nRodzaj zajęć: -\nNumer zajęć: 23/40\nProwadzący: dr inż. Ziubiński Mateusz 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261111T104000Z
@@ -1549,13 +1556,6 @@ DTEND:20261216T121500Z
 SUMMARY:Brd (w)
 LOCATION:6/ 23A
 DESCRIPTION:Bezpieczeństwo ruchu drogowego 15\nRodzaj zajęć: Wykład\nNumer zajęć: 6/7\nProwadzący: dr inż. (prof. ucz.) Żuchowski Andrzej 16
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261223T104000Z
-DTEND:20261223T121500Z
-SUMMARY:PiN 
-LOCATION:1/ 21
-DESCRIPTION:PiN\nRodzaj zajęć: -\nNumer zajęć: 23/40\nProwadzący: dr inż. Ziubiński Mateusz 2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261230T104000Z

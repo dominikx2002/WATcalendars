@@ -452,13 +452,6 @@ LOCATION:7/ 16
 DESCRIPTION:Usługi logistyczne 54\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 5/9\nProwadzący: dr Sobczak Iwona 55
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261221T123000Z
-DTEND:20261221T140500Z
-SUMMARY:Mil (ć)
-LOCATION:8/ 16
-DESCRIPTION:Metody ilościowe w logistyce 28\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/10\nProwadzący: prof.dr hab. Mitkow Szymon 29
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261228T123000Z
 DTEND:20261228T140500Z
 SUMMARY:I 
@@ -737,6 +730,13 @@ DTEND:20260112T083500Z
 SUMMARY:Lm. (w)
 LOCATION:51/ 62
 DESCRIPTION:Logistyka miejska 18\nRodzaj zajęć: Wykład\nNumer zajęć: 1/10\nProwadzący: dr inż. Orłowski Krzysztof 19
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260119T070000Z
+DTEND:20260119T083500Z
+SUMMARY:Mil (ć)
+LOCATION:8/ 16
+DESCRIPTION:Metody ilościowe w logistyce 28\nRodzaj zajęć: Ćwiczenia\nNumer zajęć: 2/10\nProwadzący: prof.dr hab. Mitkow Szymon 29
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20260330T060000Z
